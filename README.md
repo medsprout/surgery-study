@@ -19,7 +19,7 @@ The script checks the questions (five options, one answer, a reason for each wro
 
 ## Counter
 
-On `medsprout.github.io` the site counts users (each browser once), visits and people here now, through the free Abacus service. It sends no names, answers or progress. Only the owner's device shows the numbers.
+On `medsprout.github.io` the site counts users (each browser once), visits and people here now, through the free Abacus service. It sends no names, answers or progress. Only the owner's devices show the numbers, and they are never counted. Opening the site with `#v-off` at the end of the address hides the numbers on a device and keeps it uncounted.
 
 ## Run it
 

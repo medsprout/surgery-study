@@ -427,12 +427,15 @@ const order2=r=>{const [a,b,c]=r.split("/"),i=a==="exam"?99:a==="cards"?97:a==="
    "users" counts each device once, and "users-<date>" once a day; "visits" counts every opening.
    The numbers are drawn only on a device that opened the owner link (#v-code) here or on the pathology site. Only the hash of the code is kept here. */
 const LNS=location.hostname==="medsprout.github.io"?"sv-h3n8r5c2j9d6":"",LAPI="https://abacus.jasoncameron.dev",LT=30e3,LO=15e3,LH="682eaf6f89c67ffcacbf94377d8b0dad44e6c98abde6e329dd855d9004a8b3d2",SEEN="surgStudy.seen.v1",OWN="surgStudy.owner.v1",OWN0="pathoStudy.owner.v1",LB="surgStudy.beat.v1",USR="surgStudy.user.v1";
-let own=false,lvT=0,lvAt=0,lvIn=false,lvS=Date.now(),lvBad=false,lvLog=[],lvNow=null,lvDay=null,lvAll=null,usDay=null,usAll=null,usBusy=false;
+let own=false,lvT=0,lvAt=0,lvIn=false,lvS=Date.now(),lvBad=false,lvLog=[],lvNow=null,lvDay=null,lvAll=null,usDay=null,usAll=null,usBusy=false,lvOff=false;
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}return null};
 const lvCall=(m,k)=>fetch(LAPI+"/"+m+"/"+LNS+"/"+k,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer"}).then(r=>r.ok?r.json():r.status===404?{value:0}:Promise.reject(r.status)).then(j=>Number.isFinite(+j.value)?+j.value:Promise.reject());
+/* the owner's devices are never counted, also after #v-off, which only hides the numbers */
+const mine=()=>own||ls(OWN)!=null||ls(OWN0)!=null;
 const dayKey=()=>"day-"+new Date(Date.now()+108e5).toISOString().slice(0,10); /* Baghdad date */
-function livePaint(){let e=app.querySelector("[data-live]");const b=app.querySelector(".next.mock");if(!own||!b){e&&e.remove();return}
+function livePaint(){let e=app.querySelector("[data-live]");const b=app.querySelector(".next.mock");if(!(own||lvOff)||!b){e&&e.remove();return}
  if(!e){e=document.createElement("section");e.className="live";e.dataset.live="";b.parentNode.after(e)}
+ if(!own){e.innerHTML="<p>هذا الجهاز لا يُحسب، والأرقام مخفية فيه.</p>";return}
  const n=x=>`<b class="lt">${x==null?"…":x.toLocaleString("en")}</b>`;
  const box=(t,a,b)=>`<div><h3>${t}</h3><p><span>اليوم</span>${n(a)}</p><p><span>المجموع</span>${n(b)}</p></div>`;
  e.innerHTML=lvBad?"<p>تعذّر الوصول إلى العدّاد الآن.</p>":`<p class="on">في الموقع الآن: ${lvNow==null&&lvAll!=null?"<b>يُحسب…</b>":n(lvNow)}</p><div class="two">${box("المستخدمون",usDay,usAll)}${box("الزيارات",lvDay,lvAll)}</div><p class="me">يظهر لك فقط، ولا يحسب جهازك.</p>`}
@@ -447,13 +450,13 @@ function person(){const d=dayKey().slice(4),u=ls(USR);if(usBusy||u===d)return;if
 /* visitor: a visit is a new opening, or coming back after 30 minutes away */
 function here(){const t=Date.now();person();if(!lvIn){if(t-(+ls(SEEN)||0)<18e5)lvIn=true;else lvCall("hit","visits").then(()=>{lvIn=true;ls(SEEN,Date.now());return lvCall("hit",dayKey())}).catch(()=>{})}else ls(SEEN,t);
  try{sessionStorage.setItem(LB,t)}catch(e){}lvCall("hit","beat").catch(()=>{})}
-function tick(){clearTimeout(lvT);lvT=0;const t=Date.now(),T=own?LO:LT;if(document.hidden||t-lvS>(own?18e5:6e5))return;
+function tick(){clearTimeout(lvT);lvT=0;if(!own&&mine())return;const t=Date.now(),T=own?LO:LT;if(document.hidden||t-lvS>(own?18e5:6e5))return;
  const w=T-(t-lvAt);if(w>50&&w<=T){lvT=setTimeout(tick,w);return}
  lvAt=t;lvT=setTimeout(tick,T);own?watch():here()}
 const wake=()=>{const t=Date.now();if(t-lvS>18e5)lvIn=false;lvS=t;if(!lvT&&!document.hidden)tick()};
 async function ownLink(){const m=location.hash.match(/^#v-([a-z0-9]{3,40})$/);if(!m)return false;try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}
  let ok=false;if(m[1]!=="off")try{ok=[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(m[1])))].map(x=>x.toString(16).padStart(2,"0")).join("")===LH}catch(e){}
- if(ok||m[1]==="off"){own=ok;ls(OWN,ok?"1":"0");lvLog=[];lvNow=null;lvAt=0}return true}
+ if(ok||m[1]==="off"){own=ok;lvOff=!ok;ls(OWN,ok?"1":"0");lvLog=[];lvNow=null;lvAt=0}return true}
 async function liveOn(){if(!LNS)return;own=ls(OWN)==="1"||(ls(OWN)==null&&ls(OWN0)==="1");try{const b=+sessionStorage.getItem(LB);if(!own&&b&&b<=Date.now())lvAt=b}catch(e){}
  if(ls(SEEN)&&Date.now()-ls(SEEN)<18e5)lvIn=true;
  await ownLink();livePaint();
