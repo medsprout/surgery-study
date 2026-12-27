@@ -424,23 +424,28 @@ const order2=r=>{const [a,b,c]=r.split("/"),i=a==="exam"?99:a==="cards"?97:a==="
 
 /* ---------- visits: a free counter service gets "one more visit" and "still here", nothing about answers or progress ----------
    Each open, visible page adds 1 to "beat" every 30 s, so what "beat" grew by in the last 30 s is the number of people here now.
+   "users" counts each device once, and "users-<date>" once a day; "visits" counts every opening.
    The numbers are drawn only on a device that opened the owner link (#v-code) here or on the pathology site. Only the hash of the code is kept here. */
-const LNS=location.hostname==="medsprout.github.io"?"sv-h3n8r5c2j9d6":"",LAPI="https://abacus.jasoncameron.dev",LT=30e3,LO=15e3,LH="682eaf6f89c67ffcacbf94377d8b0dad44e6c98abde6e329dd855d9004a8b3d2",SEEN="surgStudy.seen.v1",OWN="surgStudy.owner.v1",OWN0="pathoStudy.owner.v1",LB="surgStudy.beat.v1";
-let own=false,lvT=0,lvAt=0,lvIn=false,lvS=Date.now(),lvBad=false,lvLog=[],lvNow=null,lvDay=null,lvAll=null;
+const LNS=location.hostname==="medsprout.github.io"?"sv-h3n8r5c2j9d6":"",LAPI="https://abacus.jasoncameron.dev",LT=30e3,LO=15e3,LH="682eaf6f89c67ffcacbf94377d8b0dad44e6c98abde6e329dd855d9004a8b3d2",SEEN="surgStudy.seen.v1",OWN="surgStudy.owner.v1",OWN0="pathoStudy.owner.v1",LB="surgStudy.beat.v1",USR="surgStudy.user.v1";
+let own=false,lvT=0,lvAt=0,lvIn=false,lvS=Date.now(),lvBad=false,lvLog=[],lvNow=null,lvDay=null,lvAll=null,usDay=null,usAll=null,usBusy=false;
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}return null};
 const lvCall=(m,k)=>fetch(LAPI+"/"+m+"/"+LNS+"/"+k,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer"}).then(r=>r.ok?r.json():r.status===404?{value:0}:Promise.reject(r.status)).then(j=>Number.isFinite(+j.value)?+j.value:Promise.reject());
 const dayKey=()=>"day-"+new Date(Date.now()+108e5).toISOString().slice(0,10); /* Baghdad date */
 function livePaint(){let e=app.querySelector("[data-live]");const b=app.querySelector(".next.mock");if(!own||!b){e&&e.remove();return}
- if(!e){e=document.createElement("p");e.className="live";e.dataset.live="";b.parentNode.after(e)}
+ if(!e){e=document.createElement("section");e.className="live";e.dataset.live="";b.parentNode.after(e)}
  const n=x=>`<b class="lt">${x==null?"…":x.toLocaleString("en")}</b>`;
- e.innerHTML=lvBad?"<span>تعذّر الوصول إلى عدّاد الزوار الآن.</span>":`<span class="on">في الموقع الآن: ${lvNow==null&&lvAll!=null?"<b>يُحسب…</b>":n(lvNow)}</span><span>زيارات اليوم: ${n(lvDay)}</span><span>كل الزيارات: ${n(lvAll)}</span><span class="me">يظهر لك فقط، ولا يحسب جهازك</span>`}
+ const box=(t,a,b)=>`<div><h3>${t}</h3><p><span>اليوم</span>${n(a)}</p><p><span>المجموع</span>${n(b)}</p></div>`;
+ e.innerHTML=lvBad?"<p>تعذّر الوصول إلى العدّاد الآن.</p>":`<p class="on">في الموقع الآن: ${lvNow==null&&lvAll!=null?"<b>يُحسب…</b>":n(lvNow)}</p><div class="two">${box("المستخدمون",usDay,usAll)}${box("الزيارات",lvDay,lvAll)}</div><p class="me">يظهر لك فقط، ولا يحسب جهازك.</p>`}
 /* owner: read only, never counted */
 function watch(){const t=Date.now();
- Promise.all(["beat","visits",dayKey()].map(k=>lvCall("get",k))).then(([b,a,d])=>{lvBad=false;lvAll=a;lvDay=d;
+ Promise.all(["beat","visits",dayKey(),"users","users-"+dayKey().slice(4)].map(k=>lvCall("get",k))).then(([b,a,d,ua,ud])=>{lvBad=false;lvAll=a;lvDay=d;usAll=ua;usDay=ud;
   lvLog=lvLog.filter(x=>t-x[0]<LT*1.6);const p=lvLog.find(x=>t-x[0]<LT*1.2);if(p&&t-p[0]>LT*.9)lvNow=Math.max(0,Math.round((b-p[1])*LT/(t-p[0])));else if(!lvLog.length)lvNow=null;
   lvLog.push([t,b]);livePaint()}).catch(()=>{lvBad=true;lvLog=[];lvNow=null;livePaint()})}
+/* a user is one browser on one device: counted once in all, and once each day. A browser that keeps nothing is left out, or it would count every time */
+function person(){const d=dayKey().slice(4),u=ls(USR);if(usBusy||u===d)return;if(!u){ls(USR,"new");if(ls(USR)!=="new")return}
+ usBusy=true;(u&&u!=="new"?Promise.resolve():lvCall("hit","users").then(()=>ls(USR,"in"))).then(()=>lvCall("hit","users-"+d)).then(()=>ls(USR,d)).catch(()=>{}).then(()=>{usBusy=false})}
 /* visitor: a visit is a new opening, or coming back after 30 minutes away */
-function here(){const t=Date.now();if(!lvIn){if(t-(+ls(SEEN)||0)<18e5)lvIn=true;else lvCall("hit","visits").then(()=>{lvIn=true;ls(SEEN,Date.now());return lvCall("hit",dayKey())}).catch(()=>{})}else ls(SEEN,t);
+function here(){const t=Date.now();person();if(!lvIn){if(t-(+ls(SEEN)||0)<18e5)lvIn=true;else lvCall("hit","visits").then(()=>{lvIn=true;ls(SEEN,Date.now());return lvCall("hit",dayKey())}).catch(()=>{})}else ls(SEEN,t);
  try{sessionStorage.setItem(LB,t)}catch(e){}lvCall("hit","beat").catch(()=>{})}
 function tick(){clearTimeout(lvT);lvT=0;const t=Date.now(),T=own?LO:LT;if(document.hidden||t-lvS>(own?18e5:6e5))return;
  const w=T-(t-lvAt);if(w>50&&w<=T){lvT=setTimeout(tick,w);return}

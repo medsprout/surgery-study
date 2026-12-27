@@ -17,6 +17,10 @@ Lessons and questions are plain text in `src/`. After a change:
 
 The script checks the questions (five options, one answer, a reason for each wrong option, slide inside the part) and writes `data/*.js`. Drawings are in `js/art.js`, the app in `js/app.js`, styles in `css/app.css`. After changing the list of files, raise the version in `sw.js`.
 
+## Counter
+
+On `medsprout.github.io` the site counts users (each browser once), visits and people here now, through the free Abacus service. It sends no names, answers or progress. Only the owner's device shows the numbers.
+
 ## Run it
 
     python3 -m http.server
