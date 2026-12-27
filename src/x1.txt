@@ -1,0 +1,381 @@
+@ x1 | Paper 1 | الورقة الأولى | exam
+Q C1 s01:9 ~ A 71-year-old man with {advanced unresectable} carcinoma of the head of the pancreas has persistent vomiting. A bypass operation is performed {only to relieve his symptoms}. According to PURPOSE, this operation is classified as:
+- Curative // يحتاج إلى إزالة الـ tumour كاملًا
+- Diagnostic // التشخيص معروف
+- Exploratory // للبحث عن المشكلة
++ Palliative
+- Transplant // لا يوجد donor organ
+= الهدف تخفيف الـ symptoms فقط ← ==palliative==.
+Q C3 s06:5-6 ~ A 26-year-old soldier is brought to the emergency department after a blast injury. He has {spurting arterial bleeding} from the left thigh and {noisy, gurgling breathing}. What is the FIRST step in management?
++ Apply packs and direct pressure to the bleeding wound
+- Clear the airway by suction and insert an oropharyngeal airway // مهم، لكنه بعد إيقاف النزف
+- Give high-flow oxygen and insert an intercostal chest drain // هذه خطوة B
+- Insert two large-bore cannulae and send blood for cross-match // هذه خطوة C بعد إيقاف النزف الظاهر
+- Obtain a CT scan from head to pelvis with IV contrast // بعد الـ primary survey
+= في ==cABCDE== النزف الخارجي الشديد يأتي قبل الـ airway.
+Q X1 s02:13 ~ Regarding the {pro-inflammatory cytokines} (IL-1, TNF-α, IL-6 and IL-8) released after major injury, which of the following statements is {FALSE}?
+- They act on the hypothalamus to cause pyrexia // صحيح: تسبب fever
+- They act on skeletal muscle to induce proteolysis // صحيح: تسبب proteolysis
+- They are produced within the first 24 hours // صحيح: خلال أول 24 h
+- They induce acute phase protein production in the liver // صحيح: الـ liver يصنع acute phase proteins
++ They suppress the hypothalamic stress response
+= الـ cytokines ==تنشّط== الـ hypothalamic stress response، ولا تثبطها.
+Q C2 s11:17 ~ A 48-year-old {obese, muscular} man is prepared for open cholecystectomy. Which incision gives the best exposure of the {gallbladder and biliary tract}?
+- Lower midline incision // تصل إلى الـ lower abdomen
+- McBurney's (grid-iron) incision // للـ appendix
++ Right Kocher's subcostal incision
+- Pfannenstiel incision // للـ pelvis
+- Right paramedian incision // أقل مناسبة، وتسبب rectus atrophy
+= ==Right Kocher== تصل إلى الـ gallbladder، ومفيدة في الـ obese والـ muscular.
+Q C2 s05:15+25 ~ A 73-year-old woman {cannot swallow} safely after a stroke. Her gastrointestinal tract is {functioning normally} and she is expected to need nutritional support for {about 3 months}. What is the most appropriate route of feeding?
+- Fine-bore nasogastric tube // مناسب لمدة قصيرة
++ Percutaneous endoscopic gastrostomy (PEG)
+- Peripheral parenteral nutrition // الـ GIT يعمل، فلا نحتاج إليه
+- Sip feeding // لا تستطيع البلع بأمان
+- Total parenteral nutrition through the subclavian vein // الـ GIT يعمل، فلا نحتاج إليه
+= الـ gut سليم والمدة أكثر من ==4–6 weeks== ← ==PEG==.
+Q D1 s07:10 ~ The tensile strength of a healing skin wound becomes {maximal} at about the:
+- 3rd week, reaching 30% of uninjured skin strength // الـ collagen لا يزال type III
+- 3rd week, reaching 100% of uninjured skin strength // لا يصل الجرح إلى 100%
+- 6th week, reaching 50% of uninjured skin strength // الوقت مبكر، والقوة تزيد بعده
++ 12th week, reaching 80% of uninjured skin strength
+- 12th week, reaching 100% of uninjured skin strength // لا يصل الجرح إلى 100%
+= أقصى قوة في ==12th week== وتساوي ==80%== من الجلد السليم.
+Q C2 s02:4-5 ~ A 35-year-old man is examined on the {first day} after an uncomplicated elective operation of {intermediate severity}. His temperature is 37.7 °C, pulse 88/min and WBC count 11.5 × 10⁹/L. He is {comfortable} and the wound is clean. What is the best interpretation of these findings?
+- Compensatory anti-inflammatory response syndrome // تأتي متأخرة مع ضعف مناعة
+- Ebb phase of severe injury // فيها برودة وhypovolaemia
+- Multiple organ dysfunction // لا يوجد فشل في organ
+- Systemic inflammatory response syndrome // الاستجابة بسيطة بعد عملية متوسطة، والمريض مرتاح
++ Transient and modest metabolic response to surgery
+= ارتفاع بسيط ومؤقت بعد عملية متوسطة = ==modest and transient response==.
+Q C3 s04:21+23,s05:38 ~ A 64-year-old man with chronic lung disease receives total parenteral nutrition in which glucose is the {only source of energy}. His arterial blood gases show a {progressive rise in PaCO₂}. What is the most appropriate change to his feeding regimen?
++ Give the energy as a mixture of glucose and fat
+- Increase the amino acid content // تسبب acidosis وuraemia
+- Increase the glucose infusion rate and add insulin // تزيد الـ CO2 أكثر
+- Replace all the glucose with fat // الـ fat وحده زائد وله complications، ونحتاج إلى بعض glucose
+- Stop the vitamins and trace elements // لا علاقة لها بالـ CO2
+= الـ glucose الزائد يزيد الـ CO2. الحل ==glucose + fat==.
+Q D1 s09:3-5 ~ Which of the following is a {FALSE cyst}?
+- Branchial cyst // له epithelial lining
+- Dermoid cyst // له epithelial lining
+- Epidermoid cyst // له epithelial lining
++ Fluid walled off by adherent coils of intestine in tuberculous peritonitis
+- Thyroglossal cyst // له epithelial lining
+= السائل محاط بالـ intestine ==بلا epithelial lining== = false cyst.
+Q C2 s06:26 ~ Following a road traffic accident, a 19-year-old man opens his eyes {only in response to pain}, makes {incomprehensible sounds} and {withdraws} his arm from a painful stimulus. What is his Glasgow Coma Scale score?
+- 6 // أقل بدرجتين
+- 7 // لو كانت M3
++ 8
+- 9 // لو كانت M5
+- 10 // لو كانت M6 أو E4
+= ==E2 + V2 + M4 = 8==.
+Q C2 s08:4-5 ~ A 23-year-old man with a closed fracture of the tibia develops severe leg pain which {increases on passive movement} of the toes. The dorsalis pedis pulse is palpable and the compartment pressure is {38 mmHg}. What is the most appropriate management?
+- Arteriography of the affected limb // تأخير، والـ pulse موجود
++ Immediate fasciotomy
+- Limb elevation, analgesia and reassessment after 6 hours // تأخير خطر
+- Fasciotomy only if the distal pulse disappears // فقدان الـ pulse علامة ==متأخرة==
+- Immobilisation in a complete plaster cast // يزيد الضغط
+= الـ pressure أكثر من ==30 mmHg== مع علامات واضحة ← ==fasciotomy== الآن.
+Q C3 s03:19 ~ A 40-year-old man with severe sepsis has a net urinary loss of {10 g of nitrogen} in one day. This is equivalent to the breakdown of approximately how much {wet weight} lean tissue?
+- 36 g // هذا لكل 1 g nitrogen
+- 100 g // لا يوافق الحساب
+- 140 g // لا يوافق الحساب
++ 360 g
+- 700 g // ضعف الرقم الصحيح تقريبًا
+= 1 g nitrogen = ==36 g== wet lean tissue، إذن 10 g = ==360 g==.
+Q C2 s10:34+46 ~ A 70-year-old farmer has a biopsy-proven {squamous cell carcinoma}, {3 cm} in diameter, on the dorsum of the hand. There are no enlarged lymph nodes. What is the recommended clearance margin for surgical excision?
+- 4 mm // إذا كان أقل من 2 cm
+- 5 mm // ليس الرقم المذكور للـ SCC
++ 1 cm
+- 2 cm // للـ melanoma الأعمق من 1 mm
+- 3 cm // أكبر من المطلوب
+= SCC أكبر من ==2 cm== ← margin ==1 cm==.
+Q D1 s11:3+5 ~ A 22-year-old woman is to have a benign lump excised from her cheek. To obtain the {best scar}, the incision should be placed:
++ Parallel to Langer's lines
+- At a right angle to Langer's lines // scar أسوأ بسبب الـ tension
+- Across the nearest skin crease // عبور الـ crease يسبب contracture
+- Directly over a bony prominence // الـ bony prominence نتجنبها
+- Vertically, regardless of skin tension // الـ tension هي العامل الأهم
+= موازية لـ ==Langer's lines== ← tension أقل وscar أفضل.
+Q C2 s05:35 ~ A central venous catheter is inserted through the {right subclavian vein} to give total parenteral nutrition. Which of the following is essential {before feeding is started}?
+- Blood culture from the catheter // عند الشك بـ sepsis فقط
++ Chest X-ray
+- Electrocardiography // ليس الشرط الأساسي
+- Plain abdominal X-ray // للـ fine-bore feeding tube
+- Serum albumin measurement // لا يؤثر في بدء التغذية
+= ==CXR== لاستبعاد الـ pneumothorax والتأكد من مكان الـ tip.
+Q C2 s06:17-18 ~ A 34-year-old pedestrian is {struck by a car}. His BP is {80/50 mmHg} and pulse 132/min, with no external bleeding. While the source of haemorrhage is being identified, which of the following should be applied and {NOT removed until a fracture} has been excluded?
+- Abdominal pressure dressing // لا يثبت الـ pelvis
+- Bilateral intercostal drains // عند haemothorax أو pneumothorax
+- Proximal thigh tourniquet // للنزف الخارجي من الـ limb، ولا يوجد هنا
+- Skin traction to both legs // ليست للنزف من الـ pelvis
++ Pelvic binder
+= ==Pelvic binder== لكل unstable blunt trauma، حتى نستبعد الـ pelvic fracture.
+Q M2 s07:8-10 ~ Tissue taken from an open leg wound on the {10th day} shows numerous {fibroblasts}, new capillary loops and {type III collagen} arranged in a random fashion. The wound is in which stage of healing?
+- Early inflammatory phase // أول ساعات، وفيها platelets
+- Late inflammatory phase // حتى اليوم 3 تقريبًا، وفيها macrophages
++ Proliferative phase
+- Remodelling phase // يصبح الـ collagen type I ومرتبًا
+- Mature scar // شبه acellular وقليل الـ vessels
+= من اليوم 3 إلى الأسبوع 3: fibroblasts وvessels وtype III = ==proliferative phase==.
+Q C2 s09:16 ~ A 24-year-old woman known to have an ovarian cyst presents with {sudden severe} lower abdominal pain and vomiting. At operation the cyst is dark and swollen because its {venous and arterial supply is cut off}. Which complication has occurred?
+- Calcification // بطيء وبلا ألم حاد
+- Haemorrhage into the cyst // يكبر الـ cyst فجأة، لكن الدم لا ينقطع
+- Infection // يحتاج إلى أيام مع fever
+- Rupture // يصغر الـ cyst
++ Torsion
+= دوران الـ cyst حول الـ pedicle يقطع الدم ← ==torsion==.
+Q D3 s04:4,s02:20-22 ~ Which of the following is a feature of {simple starvation} but {NOT of the flow phase} following major trauma?
+- Hepatic gluconeogenesis // في الاثنين
+- High plasma glucagon // في الاثنين
+- Mobilisation of fat stores // في الاثنين
++ Reduction in resting energy expenditure
+- Protein catabolism // في الاثنين
+= في الـ ==starvation== الجسم يوفر الطاقة فيقل الـ REE. في الـ flow phase ==يزيد==.
+Q X1 s01:15-18 ~ Regarding preparation of a patient for elective surgery, all of the following are correct {EXCEPT}:
+- Hair at the operating field is clipped off // صحيح
+- The operating field is cleaned with an antiseptic such as povidone-iodine // صحيح
+- The patient is kept NPO for 6–8 hours to reduce the risk of aspiration // صحيح
+- The surgeon's hands and forearms are washed for at least 4 minutes // صحيح
++ Spinal anaesthesia renders the patient unconscious
+= الـ ==spinal anaesthesia== تخدر جزءًا من الجسم فقط، والمريض يبقى واعيًا.
+Q M3 s11:28 ~ Two days after an arterial anastomosis sutured with a {braided material}, a 60-year-old man develops small {ischaemic patches on his toes}. The anastomosis is patent. Which property of the suture is most likely responsible?
+- Hydrolysis of the suture in the tissues // لا تسبب emboli
++ Platelet adherence to the braided surface
+- Poor knot security // الـ anastomosis سليمة
+- Rapid loss of tensile strength // الـ anastomosis سليمة
+- Stone formation around the suture // في الـ biliary والـ urinary tract
+= الـ ==platelets== تلتصق بالـ braided suture ثم تتحرك كـ emboli إلى الـ toes.
+Q C2 s02:6 ~ A 45-year-old man survives the initial inflammatory response to major trauma. In the {second week} he develops {repeated infections}, and investigations show {suppressed immunity}. Which of the following best describes his condition?
++ Compensatory anti-inflammatory response syndrome
+- Acute phase of the neuroendocrine response to injury // تأتي أولًا وليس فيها ضعف مناعة
+- Anabolic phase of recovery // مرحلة بناء وتحسن
+- Ebb phase // أول ساعات بعد الإصابة
+- Systemic inflammatory response syndrome // هذه المرحلة الأولى، والآن المناعة ضعيفة
+= بعد الـ SIRS يأتي ==CARS==: مناعة ضعيفة وinfections.
+Q C3 s06:31-33 ~ During laparotomy for blunt abdominal trauma, a 31-year-old man has a bleeding liver laceration and a perforated sigmoid colon. His temperature is {34 °C}, arterial {pH 7.15} and the {blood is not clotting}. What is the most appropriate surgical plan?
+- Close the abdomen immediately without any procedure // النزف والتلوث يستمران
+- Continue the operation while giving large volumes of crystalloid // يزيد الـ coagulopathy
++ Pack the liver, remove the contamination and defer reconstruction
+- Perform definitive repair of the liver and colon in the same session // عملية طويلة على مريض غير مستقر
+- Perform formal liver resection and primary colonic anastomosis // أطول وأخطر
+= ==Triad of death== ← ==damage control==: أوقف النزف، أزل التلوث، أجّل الباقي.
+Q D1 s08:23 ~ A paraplegic patient has an ischial pressure sore with {full-thickness skin loss}. The underlying {fascia is intact}. This pressure sore is:
+- Stage 1 // erythema فقط
+- Stage 2 // partial-thickness
++ Stage 3
+- Stage 4 // يعبر الـ fascia
+- Stage 5 // لا يوجد stage 5 في المحاضرة
+= Full-thickness ==لا يعبر الـ fascia== = ==stage 3==.
+Q C2 s03:21+29-30 ~ A 60-year-old woman is planned for elective colectomy. Which of the following perioperative plans will {best limit the surgical stress response}?
++ Laparoscopic surgery, epidural analgesia, short fasting and early mobilisation
+- Laparoscopic surgery, epidural analgesia, prolonged fasting and early mobilisation // الـ prolonged fasting يزيد الـ stress
+- Laparoscopic surgery, epidural analgesia, short fasting and strict bed rest // الـ bed rest يزيد فقدان الـ muscle
+- Open surgery, epidural analgesia, prolonged fasting and early mobilisation // open surgery وfasting طويل
+- Open surgery, epidural analgesia, short fasting and strict bed rest // open surgery وbed rest
+= كل العناصر الصحيحة معًا: ==minimal access, epidural, short fasting, early mobilisation==.
+Q C2 s09:33+39,s10:6 ~ Seven weeks after a midline laparotomy, a 44-year-old man has a {persistently discharging} opening in the scar. A probe passes 2 cm and touches a non-absorbable {suture knot}. What is the most appropriate definitive treatment?
+- Closure of the skin opening // يحبس الـ infection داخل الجرح
+- Daily dressing until it dries // السبب لا يزال موجودًا
+- Prolonged course of broad-spectrum oral antibiotics // السبب لا يزال موجودًا
++ Removal of the retained suture and drainage
+- Topical antiseptic with observation // السبب لا يزال موجودًا
+= السبب ==foreign body==. لا يُشفى الـ sinus حتى ==نزيل الـ suture==.
+Q C2 s04:6-7 ~ A 57-year-old man with gastric carcinoma weighed {70 kg five months ago} and {now weighs 60 kg} without dieting. His BMI is 21, serum albumin 36 g/L and haemoglobin 12.5 g/dL. Which finding is the most significant indicator of poor outcome?
+- His age // ليس المؤشر الأهم هنا
+- His BMI // الـ BMI طبيعي
+- His haemoglobin level // طبيعي تقريبًا
+- His serum albumin level // قريب من الطبيعي، ولا يقيس الـ nutrition وحده
++ His weight loss
+= فقد ==14%== من وزنه خلال 5 أشهر. فقدان ==أكثر من 10%== غير مقصود = نتيجة سيئة.
+Q C3 s07:29 ~ A 29-year-old worker has a {crushed, contaminated} forearm wound caused by a machine. During debridement, which of the following {should be excised}?
+- Bruised median nerve in continuity // الـ nerve لا يُزال
+- Contused radial artery // الـ artery لا يُزال
++ Dark muscle that does not bleed or contract
+- Exposed flexor tendon with a bruised sheath // الـ tendon لا يُزال
+- Swollen ulnar nerve // الـ nerve لا يُزال
+= الـ muscle الميت: لون غامق، ==بلا نزف ولا contraction== ← نزيله. الـ nerves والـ vessels والـ tendons نحافظ عليها.
+Q X1 s06:19-21 ~ Regarding resuscitation of a patient with major traumatic haemorrhage, all of the following are TRUE {EXCEPT}:
+- Blood and blood products must be warmed // صحيح
+- Excessive crystalloid increases coagulopathy // صحيح
+- Packed red cells, fresh frozen plasma and platelets are given in a 1:1:1 ratio // صحيح
+- Tranexamic acid should be given within 3 hours of injury // صحيح
++ Tranexamic acid acts as a fibrinolytic drug
+= الـ TXA هو ==antifibrinolytic==، أي عكس fibrinolytic.
+Q C2 s11:28+32 ~ After exploration of the {common bile duct}, the surgeon needs to close the opening in the duct. Which suture material is the most suitable?
+- Nylon // non-absorbable ← stones
++ Polydioxanone (PDS)
+- Polypropylene // non-absorbable ← stones
+- Silk // non-absorbable ← stones
+- Stainless steel // non-absorbable ← stones
+= في الـ biliary tract نستعمل ==absorbable== لمنع الـ stones ← ==PDS==.
+Q D2 s05:38-39 ~ A patient receiving total parenteral nutrition develops {hyperchloraemic metabolic acidosis}, {hypercalcaemia and uraemia}. Which component of the regimen is being given in excess?
++ Amino acids
+- Fat emulsion // يسبب hyperlipidaemia وlipoprotein X
+- Glucose // يسبب hyperglycaemia وhepatic steatosis
+- Trace elements // لا تسبب هذه الصورة
+- Vitamins // لا تسبب هذه الصورة
+= هذه الثلاثة من ==amino acids== الزائدة.
+Q C3 s08:8 ~ A 30-year-old painter accidentally injects paint into the tip of his index finger with a {high-pressure spray gun}. There is only a {tiny puncture wound} with mild swelling. What is the most appropriate management?
+- Cleaning of the puncture and discharge home // يترك المادة على الـ fascial planes
++ Wide surgical exposure, removal of the paint and debridement
+- Limb elevation and oral antibiotics with review after 48 hours // تأخير، والعلاج جراحي
+- Needle aspiration of the injected paint // المادة منتشرة ولا تُسحب
+- Suturing of the puncture and splintage // يغلق على المادة
+= الجرح صغير والضرر كبير ← ==wide exposure== وإزالة الـ paint.
+Q M3 s02:16-17 ~ {Two hours after} a severe crush injury, a 28-year-old man is {cold and hypotensive}, with reduced cardiac output and lactic acidosis. Which group of hormones mainly regulates this phase of the metabolic response?
+- ADH, oxytocin and prolactin // ليست المجموعة الرئيسية
++ Catecholamines, cortisol and aldosterone
+- Growth hormone, prolactin and testosterone // ليست المجموعة الرئيسية
+- Insulin, thyroxine and sex hormones // ليست المجموعة الرئيسية
+- Thyroxine, glucagon and growth hormone // ليست المجموعة الرئيسية
+= هذه ==ebb phase==: ==catecholamines, cortisol, aldosterone==.
+Q D1 s09:5 ~ A 7-year-old boy has a midline neck swelling diagnosed as a {thyroglossal cyst}. According to the classification of cysts, this is:
+- A cyst of embryonic remnant // مثل urachus وvitellointestinal duct
+- An implantation dermoid // بعد trauma، وacquired
+- A retention cyst // انسداد duct لغدة
+- A sequestration dermoid // dermoid على خطوط التحام الـ skin
++ A tubulo-embryonic cyst
+= الـ thyroglossal duct جزء من الـ embryonic tubes ← ==tubulo-embryonic==.
+Q M3 s10:47 ~ A 42-year-old woman has a {stage I} malignant melanoma excised from her back. Which feature of the primary tumour {correlates best} with her survival?
++ Breslow thickness
+- Colour of the lesion // ليس المؤشر الأفضل
+- Mitotic index // مهم، لكنه ليس الأفضل في stage I
+- Presence of ulceration // مهم، لكنه أقل
+- Surface diameter // العمق أهم من العرض
+= في ==stage I== أفضل مؤشر هو ==Breslow thickness==.
+Q C2 s06:34-35 ~ A 27-year-old man with a closed femoral shaft fracture has been resuscitated. His pulse is 86/min, BP 124/78 mmHg, urine output 45 mL/h, temperature 36.8 °C and venous {lactate 1.5 mmol/L}, with {normal coagulation}. What is the most appropriate next step?
+- Continue resuscitation because he is under-resuscitated // هو resuscitated
+- Give a massive transfusion before any surgery // لا يوجد نزف نشط
+- Limit surgery to temporary splintage of the fracture // للمريض غير المستقر
++ Proceed to definitive fixation of the fracture
+- Postpone fixation for at least two weeks // لا سبب للتأخير
+= كل الأرقام جيدة وlactate ==< 2== ← ==early total care==.
+Q D1 s03:7 ~ During the catabolic phase following major injury, which of the following muscles appears to be {mostly spared} from protein loss?
+- Diaphragm // respiratory muscle، ويتأثر
+- Intercostal muscles // respiratory muscle، ويتأثر
++ Cardiac muscle
+- Quadriceps femoris // peripheral muscle، ويتأثر أولًا
+- Smooth muscle of the gut // يتأثر أيضًا
+= الـ ==cardiac muscle== محمي غالبًا.
+Q X1 s11:7+14 ~ All of the following are advantages of the {midline} abdominal incision {EXCEPT}:
+- It can be extended the full length of the abdomen // ميزة صحيحة
+- It is almost bloodless // ميزة صحيحة
+- It is quick to make and to close // ميزة صحيحة
+- It does not divide muscle fibres // ميزة صحيحة
++ It has fewer respiratory complications than a transverse incision
+= الـ ==transverse== هي التي لها respiratory complications أقل.
+Q C2 s05:6+10 ~ A 36-year-old woman with Crohn's disease undergoes resection of {130 cm of ileum}. Which of the following will she need regularly in the long term?
+- Intravenous albumin // لا يعوض فقد الـ ileum
+- Oral iron // الـ iron لا يُمتص في الـ ileum
+- Oral vitamin C // ليست مشكلة الـ ileum
++ Parenteral vitamin B12
+- Total parenteral nutrition // بقي bowel كافٍ عادةً
+= أكثر من ==100 cm== من الـ ileum ← ==parenteral B12== دائمًا.
+Q C2 s07:19 ~ {Ten days} after repair of a divided {flexor tendon} in the hand, a 25-year-old carpenter asks to remove the splint and return to work because {the skin has healed}. What is the best advice?
+- Remove the splint, because skin healing indicates that the tendon has also healed // الـ skin لا يدل على الـ tendon
++ Continue splintage, because the tendon lacks tensile strength for 3–6 weeks
+- Remove the splint and begin strengthening against resistance // خطر rupture
+- Re-explore the wound to exclude a neuroma // لا علامات neuroma
+- Remove the splint, because tendons heal without fibrous adhesions // الـ adhesions جزء من الـ healing
+= الـ skin يلتئم قبل الـ tendon. الـ tendon ضعيف ==3–6 weeks==.
+Q C2 s06:8 ~ An unconscious motorcyclist arrives with his cervical spine immobilised and receiving high-flow oxygen. Blood {has been suctioned} from his mouth but he still has {snoring respiration}. What is the next step?
+- Insertion of a cuffed endotracheal tube // بعد فشل الخطوات البسيطة
+- CT scan of the cervical spine // الـ airway أولًا
+- Extension of the neck after removing the collar // خطر على الـ cervical spine
++ Jaw thrust manoeuvre
+- Insertion of an intercostal chest drain // هذه خطوة B
+= بعد الـ suction يأتي ==jaw thrust==، وهو آمن للـ cervical spine.
+Q M3 s02:11 ~ A 50-year-old woman has been in the intensive care unit for {5 weeks} after severe sepsis and shows {progressive wasting}. Which neuroendocrine pattern is expected at this stage?
+- Actively secreting pituitary with high cortisol and glucagon // هذا في الـ acute phase
++ Hypothalamic suppression with low levels of target organ hormones
+- Isolated excess of antidiuretic hormone // ليس النمط المتوقع
+- Normal hypothalamic and pituitary function // غير متوقع بعد 5 أسابيع من sepsis
+- Raised thyroid and gonadal hormones // الهرمونات تنخفض
+= في الـ chronic phase: ==hypothalamic suppression== وhormones منخفضة.
+Q C2 s04:24 ~ A {60-kg} patient with {major burns} is hypermetabolic. What is the approximate daily nitrogen requirement?
+- 3–5 g // أقل من الحاجة الطبيعية
+- 6–9 g // للـ patient العادي (0.10–0.15 g/kg)
++ 12–15 g
+- 20–25 g // أكثر من الحاجة
+- 30–36 g // أكثر من الحاجة
+= الـ hypermetabolic: ==0.20–0.25 g/kg== × 60 = ==12–15 g==.
+Q D1 s01:27+31 ~ Surgical uniting of two bones at a joint ({joint fusion}) is called:
++ Arthrodesis
+- Arthroplasty // reconstruction للـ joint
+- Arthroscopy // نظر داخل الـ joint بـ scope
+- Arthrotomy // فتح الـ joint
+- Osteotomy // قطع الـ bone
+= ==-desis== = تثبيت أو fusion ← ==arthrodesis==.
+Q X1 s09:27 ~ The ideal dressing for an ulcer should have all of the following characteristics {EXCEPT}:
++ Keeps the wound surface completely dry
+- Absorbs excess exudate // صفة مطلوبة
+- Is impermeable to micro-organisms // صفة مطلوبة
+- Is non-adherent // صفة مطلوبة
+- Permits gaseous exchange // صفة مطلوبة
+= المطلوب ==humidity عالية==، لا جرح جاف.
+Q X1 s08:31+33-34,s10:22 ~ Regarding necrotising fasciitis, which of the following statements is {NOT TRUE}?
+- Fever is often absent // صحيح
+- It is usually a polymicrobial infection // صحيح
++ Focal skin gangrene is an early sign
+- Oedema extends beyond the area of erythema // صحيح
+- Treatment includes urgent surgical debridement // صحيح
+= الـ ==focal skin gangrene== علامة ==متأخرة==.
+Q C2 s08:41+43 ~ Eight months after excision of a forearm lesion through an incision {across the lines of skin tension}, a 20-year-old woman has a raised, itchy scar that remains {within the boundary} of the original wound. What is the most likely diagnosis?
+- Atrophic scar // pale and flat
+- Contracture // scar عبر joint يمنع الحركة
+- Keloid scar // يتجاوز حدود الجرح
++ Hypertrophic scar
+- Marjolin's ulcer // SCC في scar، وفيه ulcer
+= داخل حدود الجرح ← ==hypertrophic==.
+Q C2 s04:12+15 ~ A 52-year-old man with prolonged postoperative ileus is losing {1.5 L daily} through the {nasogastric tube}. Which intravenous fluid is the most appropriate to replace these losses?
+- 4% dextrose in 0.18% saline // sodium قليل جدًا
+- 5% dextrose // بلا electrolytes
+- Gelofusine // colloid، ولا يعوض الـ electrolytes
+- Hetastarch 6% // colloid، ولا يعوض الـ electrolytes
++ Normal saline with supplemental potassium
+= الـ gastric losses فيها sodium وchloride وpotassium ← ==normal saline + K==.
+Q C3 s07:38+40 ~ A {car wheel passes over} the leg of a 10-year-old boy. X-ray shows no fracture. The skin is not lacerated, but it is pale and {moves loosely over the underlying fascia}. What is the most appropriate management?
++ Examination under anaesthesia with excision of all non-bleeding skin
+- Compression bandage and discharge home // الجلد الميت يبقى
+- Immediate split-skin graft over the affected area // الجلد الميت يجب أن يُزال أولًا
+- Intravenous antibiotics alone // لا تزيل الجلد الميت
+- Limb elevation and observation until the damaged skin separates // تأخير، والـ necrosis تزيد
+= ==Closed degloving== ← فحص تحت anaesthesia وإزالة الجلد ==الذي لا ينزف==.
+Q C2 s11:37+39 ~ Which of the following needles is the most suitable for a {small bowel anastomosis}?
+- Compound curvature cutting needle // cutting، والشكل للـ oral cavity
++ Half-circle round-bodied needle
+- Half-circle triangular cutting needle // الـ cutting يقطع جدار الـ bowel
+- J-shaped cutting needle // cutting، والشكل للـ vagina
+- Quarter-circle cutting needle // cutting، والشكل للـ eye
+= الـ gut: ==round-bodied== تفصل الـ fibres، و==half circle== للـ GIT.
+E p1 | Skin lesions and ulcers | For each patient below, select the SINGLE most likely diagnosis from the list of options.
+o Acral lentiginous melanoma // macule على الـ soles and palms
+o Basal cell carcinoma // rolled edge على الـ upper face
+o Erysipelas // أحمر بحدود واضحة على الـ face
+o Hidradenitis suppurativa // axillae and groins
+o Impetigo // honey-coloured crust
+o Marjolin's ulcer // SCC في scar أو ulcer قديم
+o Neuropathic ulcer // painless في الـ foot
+o Pyoderma gangrenosum // purple undermined edges
+o Tuberculous ulcer // undermined + apple-jelly
+o Venous ulcer // مع varicose veins
+i C1 s09:22-25,s10:27 ~ A 68-year-old fisherman has a slowly growing circular ulcer {near the inner angle of the eye}. It has a {rolled edge} and the regional lymph nodes are not enlarged. = Basal cell carcinoma ; ==Rolled edge== على الـ upper face، والـ nodes سليمة = BCC.
+i C2 s10:15 ~ A 34-year-old woman with inflammatory bowel disease has an ulcer on the leg with {purple undermined edges}. It improves after {steroid} treatment. = Pyoderma gangrenosum ; ==Purple edges + IBD + steroids== = pyoderma gangrenosum.
+i C2 s09:23-24 ~ A 38-year-old man has a chronic ulcer on the side of the neck with an {undermined edge}, watery discharge and {apple-jelly} granulations in its floor. = Tuberculous ulcer ; ==Undermined + watery + apple-jelly== = TB.
+i C1 s10:30,s09:23+25 ~ A 52-year-old man was {burned on the leg in childhood}. He now has an ulcer with an {everted edge} in the old scar, and the inguinal lymph nodes are hard and enlarged. = Marjolin's ulcer ; ==SCC في scar قديم== = Marjolin's ulcer.
+i C1 s10:13 ~ A 32-year-old {obese woman who smokes} has recurrent tender nodules, discharging sinuses and scarring in both {axillae}. = Hidradenitis suppurativa ; ==Axillae + obesity + smoking== = hidradenitis suppurativa.
+E p2 | Underlying mechanisms | For each patient below, select the SINGLE most likely mechanism from the list of options.
+o Adaptive ketogenesis // في الـ prolonged starvation
+o Depletion of the bile salt pool // بعد ileal resection
+o Gastric hypersecretion // يسبب peptic ulcer
+o Increased absorption of oxalate in the colon // يسبب renal stones
+o Increased capillary permeability // يسبب oedema
+o Insulin resistance // glucose عالٍ مع insulin عالٍ
+o Release of ADH and aldosterone // oliguria طبيعية بعد العملية
+o Release of myoglobin from dead muscle // renal failure بعد late fasciotomy
+i C2 s05:6+10 ~ A 47-year-old man passes bulky, {greasy stools} two months after resection of {100 cm of ileum} for mesenteric ischaemia. = Depletion of the bile salt pool ; فقد الـ ileum ← الـ ==bile salt pool== ينقص ← steatorrhoea.
+i C2 s05:11 ~ A 39-year-old woman with {short bowel syndrome} and an intact colon presents with left loin pain. CT scan shows a {renal stone}. = Increased absorption of oxalate in the colon ; الـ colon يمتص ==oxalate== أكثر ← hyperoxaluria ← renal stone.
+i C2 s03:13-15,s02:21-22 ~ A 55-year-old {non-diabetic} man has a blood glucose of 240 mg/dL four days after major upper abdominal surgery, although his {plasma insulin is raised}. = Insulin resistance ; insulin عالٍ مع glucose عالٍ = ==insulin resistance==.
+i M3 s03:22-24 ~ A 41-year-old woman passes a small volume of {concentrated urine} on the {first day after laparotomy}. Her pulse, BP and renal function are normal. = Release of ADH and aldosterone ; ==ADH and aldosterone== يحفظان الماء والملح ← oliguria طبيعية.
+i M3 s08:7 ~ A 33-year-old man was trapped under a wall. Fasciotomy is performed {4 days later}, after which his {urine becomes dark} and his serum creatinine rises. = Release of myoglobin from dead muscle ; ==Late fasciotomy== ← myoglobin ← renal failure.

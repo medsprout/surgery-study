@@ -1,0 +1,331 @@
+@ s03 | Key Catabolic Elements of the Flow Phase | ماذا يفقد الجسم بعد الإصابة | metab
+> 4 أجزاء: الـ muscle wasting، ثم الـ liver والـ insulin resistance، ثم تركيب الجسم، ثم العوامل التي نستطيع منعها.
+# p1 | Hypermetabolism وفقدان الـ skeletal muscle | 2-8
+## الفكرة {2-3}
+الجسم يأخذ الـ protein من الـ peripheral tissues ويرسله إلى الأهم: ==liver, immune system and wounds==. الـ amino acids المنقولة أهمها ==glutamine and alanine==.
+## Hypermetabolism {4}
+أغلب مرضى الـ trauma يصرفون طاقة أعلى من الـ resting بمقدار ==15–25%==.
+## الـ muscle في الوضع الطبيعي {5}
+- الـ turnover: ==1–2% per day==، والـ synthesis يساوي الـ breakdown.
+- ما يزيد الـ muscle protein: ==feeding and exercise==.
+## في الـ catabolic phase {6-7}
+- ==زيادة الـ degradation + نقص الـ synthesis== ← muscle wasting.
+| المكان | النتيجة
+| ==Peripheral skeletal muscle== | المكان الرئيسي لفقدان الـ protein
+| Respiratory muscles | hypoventilation و==chest infections==
+| Gut | نقص الـ motility
+| ==Cardiac muscle== | ==mostly spared==
+## ما يشعر به المريض {8}
+Asthenia, fatigue، ونقص القدرة على العمل والـ quality of life، وزيادة خطر الـ morbidity and mortality.
+=> الـ skeletal muscle يدفع الثمن، والـ heart محمي غالبًا.
+N زيادة الـ energy expenditure عند أغلب مرضى الـ trauma ; 15–25% ; 4
+N Turnover الـ skeletal muscle protein ; 1–2% per day ; 5
+Q M1 2 ~ After injury, protein metabolism is {reprioritised} away from peripheral tissues and towards the:
++ Liver, immune system and wounds
+- Brain, skin, bone and kidneys // ليست الـ central tissues المذكورة
+- Skeletal muscle and fat // هذه الـ peripheral tissues التي تفقد الـ protein
+- Heart, lungs, spleen and pancreas // ليست المجموعة المذكورة
+- Kidneys and gonads // ليست المجموعة المذكورة
+= الوجهة: ==liver, immune system, wounds==.
+Q D1 4 ~ The energy expenditure of most {trauma patients} is above resting values by about:
++ 15–25%
+- 1–2% // هذه نسبة الـ muscle turnover
+- 5–10% // أقل من المذكور
+- 50–60% // أعلى من المذكور
+- 100% // أعلى بكثير من المذكور
+= ==15–25%== فوق الـ resting values.
+Q C2 7 ~ A malnourished patient develops {chest infection} one week after major trauma. Which effect of catabolism most directly explains this?
++ Wasting of the respiratory muscles
+- Wasting of the cardiac muscle // الـ cardiac muscle محمي غالبًا
+- Reduced gut motility // يسبب distension وتأخر الأكل
+- Increased hepatic protein synthesis // لا يسبب chest infection
+- Loss of body fat // لا يؤثر مباشرة في الـ ventilation
+= ضعف الـ ==respiratory muscles== ← hypoventilation ← chest infection.
+Q D2 7 ~ Which muscle is {mostly spared} from protein loss during the catabolic phase?
++ Cardiac muscle
+- Quadriceps muscle // skeletal muscle، وهو المكان الرئيسي للفقدان
+- Diaphragm // من الـ respiratory muscles، ويتأثر
+- Intercostal muscles // من الـ respiratory muscles، وتتأثر
+- Smooth muscle of the gut // يتأثر وتقل الـ motility
+= ==Cardiac muscle appears to be mostly spared==.
+Q M2 6 ~ Muscle wasting in the catabolic phase results from:
++ Increased protein degradation and decreased synthesis
+- Decreased protein degradation and decreased synthesis // الـ degradation يزيد
+- Increased protein degradation and increased synthesis // الـ synthesis يقل
+- Normal degradation with loss of muscle water // السبب هو الـ protein
+- Decreased turnover of all body proteins // الـ liver proteins يزيد إنتاج بعضها
+= شيئان معًا: ==degradation يزيد وsynthesis يقل==.
+Q D2 5 ~ Which two {physiological stimuli} promote net muscle protein accretion?
++ Feeding and exercise
+- Fasting and bed rest // كلاهما يزيد الـ wasting
+- Cortisol and glucagon // هرمونات catabolic
+- Hypothermia and pain // تزيد الـ stress response
+- IL-6 and TNFα // تسبب proteolysis
+= ==Feeding and exercise== يبنيان الـ muscle. لذلك نبدأ الأكل والحركة مبكرًا.
+Q M2 3 ~ Which amino acids are mainly {released from peripheral tissues} to supply the liver and the immune system after injury?
++ Glutamine and alanine
+- Tryptophan and lysine // ليستا المذكورتين في الرسم
+- Arginine and cysteine // ليستا المذكورتين في الرسم
+- Glycine and proline // مهمتان للـ collagen، ولم تُذكرا هنا
+- Leucine and valine // لم تُذكرا في الرسم
+= الرسم في السلايد 3: ==Gln and Ala== من الـ muscle إلى الـ liver والـ immune system والـ wound.
+# p2 | الـ liver والـ insulin resistance | 9-15
+## الـ muscle مقابل الـ liver {9}
+معًا يمثلان أكثر من ==50%== من الـ daily protein turnover.
+^ Skeletal muscle ; large mass ; n ; turnover بطيء: ==1–2% per day==.
+^ Liver ; 1.5 kg ; ok ; turnover سريع: ==10–20% per day==.
+## ماذا يصنع الـ liver؟ {10}
+- نصف الإنتاج structural proteins، ونصفه export proteins (==50:50==).
+- الـ ==albumin== هو الـ major export protein، ويتجدد بنسبة ==10% per day==.
+## Acute phase response {11-12}
+- بعد surgery, trauma, sepsis, cancer أو autoimmune conditions، تفرز الـ mononuclear cells: IL-1, IL-6, TNFα.
+- ==IL-6== خصوصًا يحفز الـ liver على صنع ==fibrinogen and CRP==.
+- هي ==double-edged sword==: تفيد الـ recovery، لكن على حساب الـ lean tissue والـ energy.
+## Insulin resistance {13-15}
+- الـ hyperglycaemia بعد العملية = ==زيادة إنتاج الـ glucose + نقص دخوله إلى الأنسجة==.
+- السبب: الـ cytokines، وضعف استجابة الـ ==insulin-regulated glucose transporters==.
+- شدتها تتناسب مع الإصابة. بعد upper abdominal surgery تستمر ==2 weeks==.
+- المريض يصبح مثل ==type II diabetes==.
+- العلاج الأساسي: ==IV insulin infusion==.
+! IL-6 ← CRP and fibrinogen. Insulin resistance ← IV insulin infusion.
+=> الـ liver يصنع acute phase proteins من protein الـ muscle، والـ glucose يرتفع بسبب insulin resistance.
+N Turnover الـ liver protein ; 10–20% per day ; 9
+N وزن الـ liver ; 1.5 kg ; 9
+N تجدد الـ albumin ; 10% per day ; 10
+N Insulin resistance بعد upper abdominal surgery تستمر ; 2 weeks ; 15
+Q M1 12 ~ Which cytokine {in particular} promotes hepatic synthesis of {CRP and fibrinogen}?
++ IL-6
+- IL-8 // لم يُذكر لهذا الدور
+- TNFα // proinflammatory، لكن الأبرز هنا IL-6
+- IL-1 // proinflammatory، لكن الأبرز هنا IL-6
+- IL-1Ra // antagonist
+= السلايد: ==cytokines, in particular IL-6==، تحفز الـ positive acute phase proteins.
+Q C2 15 ~ A 54-year-old man, {not known to be diabetic}, has a blood glucose of 260 mg/dL on the third day after gastrectomy. What is the {mainstay} of management?
++ Intravenous insulin infusion
+- Oral metformin // ليس العلاج المذكور للمريض الجراحي
+- Dietary restriction alone // لا تكفي، والمريض يحتاج إلى التغذية
+- Intravenous steroids // ترفع الـ glucose أكثر
+- Observation without treatment // الـ hyperglycaemia تحتاج إلى علاج
+= هذه ==insulin resistance== بعد العملية، والعلاج الأساسي ==IV insulin infusion==.
+Q D2 9 ~ Compared with skeletal muscle, the {liver} has a:
++ Smaller mass and a higher protein turnover rate
+- Smaller mass and a lower protein turnover rate // الـ turnover أعلى: 10–20%
+- Larger mass and a higher protein turnover rate // كتلته 1.5 kg فقط
+- Larger mass and a lower protein turnover rate // عكس الصحيح في الاثنين
+- Similar mass and a similar protein turnover rate // يختلفان في الاثنين
+= الـ liver صغير (==1.5 kg==) لكن الـ turnover عالٍ (==10–20% per day==).
+Q D1 10 ~ The {major export protein} produced by the liver is:
++ Albumin
+- Fibrinogen // acute phase protein، وليس الأكبر كمية
+- CRP // يرتفع في الالتهاب فقط
+- Transferrin // لم يُذكر كالأكبر
+- Immunoglobulin G // تصنعه الـ plasma cells
+= ==Albumin==، ويتجدد بنسبة 10% يوميًا.
+Q M2 13 ~ Postoperative {hyperglycaemia} develops because of:
++ Increased glucose production and decreased peripheral uptake
+- Decreased glucose production and increased peripheral uptake // هذا يسبب hypoglycaemia
+- Increased renal glucose excretion // يخفض الـ glucose
+- Increased insulin sensitivity of muscle // الـ sensitivity تقل
+- Complete absence of insulin // الـ insulin موجود، لكن يوجد resistance
+= ==إنتاج أكثر + دخول أقل إلى الأنسجة==.
+Q M2 12 ~ The acute phase protein response is called a {"double-edged sword"} because it:
++ Aids recovery but consumes lean tissue and energy
+- Raises albumin but lowers fibrinogen // الـ fibrinogen يرتفع
+- Improves immunity but causes hypoglycaemia // يحدث hyperglycaemia
+- Builds muscle but damages the liver // لا يبني الـ muscle
+- Stops bleeding but causes hypothermia // ليس المعنى المقصود
+= مفيد للـ ==recovery and repair==، لكن الثمن هو ==lean tissue and energy reserves==.
+Q D2 15 ~ After routine {upper abdominal surgery}, insulin resistance usually persists for about:
++ 2 weeks
+- 24 hours // أقصر من المذكور
+- 3 days // أقصر من المذكور
+- 3 months // أطول من المذكور
+- 1 year // أطول بكثير من المذكور
+= ==2 weeks==، وتتناسب شدتها مع حجم الإصابة.
+Q M3 14 ~ Which mechanism has been suggested for {insulin resistance} after injury?
++ Decreased responsiveness of insulin-regulated glucose transporters
+- Autoimmune destruction of the insulin-producing pancreatic islets // هذا type I diabetes
+- Increased renal clearance of insulin // لم يُذكر
+- Reduced hepatic glucose production // الإنتاج يزيد
+- Antibodies against insulin // لم تُذكر
+= آليتان: ==cytokines==، وضعف استجابة ==glucose transporter proteins==.
+# p3 | تركيب الجسم وفقدان الـ nitrogen | 16-19
+## رجل وزنه 70 kg {18}
+| المكوّن | الكمية
+| ==Fat== | ==13 kg==
+| ==Lean body mass== | ==57 kg==
+| ↳ Water | ==42 kg==: intracellular 28 L, extracellular 14 L
+| ↳ Protein | ==12 kg==: skeletal muscle 4 kg, visceral 8 kg
+| ↳ Minerals | 3 kg، أغلبها في الـ bone
+## مخازن الجسم {19}
+^ Fat ; energy reserve ; ok ; المخزن الأول للطاقة. نقصه لا يضر الوظيفة كثيرًا.
+^ Skeletal muscle ; protein reserve ; bad ; المخزن الأول للـ protein. نقصه يسبب wasting ونقص الـ visceral protein.
+## حساب الـ nitrogen {19}
+- ==1 g nitrogen في الـ urine = 36 g lean tissue==.
+- الأكل الطبيعي: ==70–100 g protein== يوميًا ← يخرج ==14 g N/day== كـ urea and ammonia.
+? 57 = 42 + 12 + 3. احفظ الـ water أولًا، فهو الأكبر.
+=> اضرب الـ net nitrogen loss في 36 لتعرف كم فقد المريض من lean tissue.
+N 1 g urinary nitrogen تساوي ; 36 g lean tissue ; 19
+N Fat في رجل 70 kg ; 13 kg ; 18
+N Lean body mass في رجل 70 kg ; 57 kg ; 18
+N Protein في رجل 70 kg ; 12 kg ; 18
+N Total body water في رجل 70 kg ; 42 L (28 + 14) ; 18
+N الـ nitrogen الطبيعي في الـ urine يوميًا ; 14 g ; 19
+Q C2 19 ~ A 35-year-old man with severe burns has a {net loss of 5 g of nitrogen} in the urine in one day. How much lean tissue has he broken down?
++ 180 g
+- 36 g // هذا يقابل 1 g فقط
+- 90 g // نصف الجواب الصحيح
+- 72 g // يقابل 2 g
+- 360 g // يقابل 10 g
+= ==5 × 36 = 180 g== من الـ lean tissue.
+Q D1 19 ~ The main {labile protein reserve} in the body is:
++ Skeletal muscle
+- Adipose tissue // هذا مخزن الـ energy
+- Liver // كتلته صغيرة: 1.5 kg
+- Bone // يخزن الـ minerals
+- Plasma albumin // كميته محدودة
+= ==Skeletal muscle== للـ protein، و==fat== للـ energy.
+Q D2 18 ~ In an average {70 kg} man, the total body {water} is about:
++ 42 litres
+- 14 litres // هذا الـ extracellular فقط
+- 28 litres // هذا الـ intracellular فقط
+- 57 litres // هذه الـ lean body mass
+- 13 litres // هذه كتلة الـ fat
+= ==28 intracellular + 14 extracellular = 42==.
+Q M2 19 ~ Loss of which tissue can occur {without major detriment to function}?
++ Fat
+- Skeletal muscle // يسبب weakness وwasting
+- Visceral protein // نقصه يضر وظائف الأعضاء
+- Extracellular water // نقصه يسبب hypovolaemia
+- Bone mineral // نقصه يضعف الـ bone
+= ==Fat mass== يمكن أن تنقص بلا ضرر كبير. أما الـ protein فلا.
+Q D2 19 ~ In a normal adult on an ordinary diet, the approximate daily excretion of {nitrogen} in the urine is:
++ 14 g
+- 1 g // أقل بكثير من المذكور
+- 36 g // هذا رقم الـ lean tissue لكل 1 g nitrogen
+- 70 g // هذا مقدار الـ protein في الأكل
+- 100 g // هذا مقدار الـ protein أو الـ glucose
+= 70–100 g protein ← ==14 g N/day== كـ urea and ammonia.
+# p4 | عوامل نستطيع منعها | 20-30
+## 5 عوامل تزيد الاستجابة {21}
+==Volume loss, hypothermia, tissue oedema, starvation, immobility==.
+## 1. Volume loss {22-24}
+- الـ ==pressor receptors== (carotid artery, aortic arch) والـ ==volume receptors== (left atrium) ← ==ADH and aldosterone==.
+- الـ ==ADH==: يعمل على الـ kidney مباشرة ← fluid retention. الـ pain يحفزه أيضًا.
+- نقص الـ pulse pressure ← ==juxtaglomerular apparatus== ← renin–angiotensin ← ==aldosterone== ← sodium reabsorption.
+- النتيجة: ==natural oliguria== بعد العملية.
+- الزيادة تسبب oedema حتى في الـ stomach ← تأخر الـ gastric emptying والأكل، وبقاء أطول في المستشفى.
+## 2. Hypothermia {25}
+- تزيد الـ adrenal steroids والـ catecholamines.
+- حتى الـ mild تزيد الـ ==cardiac arrhythmias مرتين إلى ثلاث مرات==.
+- الـ normothermia تقلل: ==wound infection, cardiac complications, bleeding==.
+## 3. Tissue oedema {26}
+- fluid and proteins and cells تخرج من الـ vessels بسبب ==cytokines, prostanoids, bradykinin, nitric oxide==.
+- النتيجة: نقص ==alveolar oxygen diffusion== ونقص الـ renal function.
+## 4. Starvation {27-28}
+الـ brain يحتاج إلى ==100 g glucose/day==. من أين؟
+%fig fuel
+- أول 24 h: ==glycogen==.
+- بعدها: hepatic ==gluconeogenesis== من amino acids, glycerol, lactate.
+- لاحقًا: الـ liver يحول الـ free fatty acids إلى ==ketone bodies==، فيستعملها الـ brain ويقل فقدان الـ lean tissue.
+- باقي الأنسجة تعيش على الـ fat، بشرط ==انخفاض الـ insulin==.
+## 5. Immobility {29}
+محفز قوي للـ ==muscle wasting==. الحل: ==early mobilisation==.
+## كيف نمنع الاستجابة الزائدة؟ {30}
+- ==Minimal access techniques==.
+- منع الـ pain signals: ==epidural, spinal, wound catheters==.
+- أقصر مدة starvation، وearly mobilisation.
+=> خمسة عوامل قابلة للمنع: السوائل، الحرارة، الـ oedema، الجوع، قلة الحركة.
+N حاجة الـ brain إلى الـ glucose ; 100 g/day ; 27
+N Mild hypothermia تزيد الـ cardiac arrhythmias ; 2–3 times ; 25
+N الـ glycogen يكفي ; 24 hours ; 27
+Q M2 24 ~ A healthy woman passes only {small volumes of urine on the first night} after surgery. Her blood pressure is normal. The most likely explanation is:
++ Release of ADH and aldosterone
+- Acute glomerulonephritis // لا دليل عليها
+- Complete ureteric obstruction // لا دليل عليها، والسبب الطبيعي أشيع
+- Release of insulin and glucagon // لا يفسر الـ oliguria
+- Inhibition of the renin–angiotensin system // هذا يزيد الـ urine
+= الـ ==natural oliguria== بعد العملية نتيجة ADH and aldosterone.
+Q M2 23 ~ A fall in {pulse pressure} directly stimulates which structure to activate the renin–angiotensin system?
++ Juxtaglomerular apparatus
+- Carotid body // حساس للأكسجين
+- Left atrial receptors // volume receptors ترسل إلى الـ CNS
+- Posterior pituitary gland // تفرز الـ ADH
+- Adrenal medulla // تفرز الـ adrenaline
+= ==Juxtaglomerular apparatus== في الـ kidney ← renin ← angiotensin ← aldosterone.
+Q C2 25 ~ A patient's temperature falls to 35.2°C during a long operation. Even this {mild hypothermia} increases the risk of which complication two- to three-fold?
++ Postoperative cardiac arrhythmias
+- Postoperative constipation // لم تُذكر
+- Deep vein thrombosis // لم تُذكر في هذا السياق
+- Hypoglycaemia // الـ catecholamines ترفع الـ glucose
+- Pulmonary fibrosis // لم تُذكر
+= ==Mild hypothermia== تزيد الـ cardiac arrhythmias مرتين إلى ثلاث مرات، وتزيد الـ catabolism.
+Q M2 27 ~ During the {first 24 hours} of starvation, the brain's glucose need is met mainly by:
++ Mobilisation of glycogen stores
+- Ketone bodies made by the liver // تأتي لاحقًا
+- Gluconeogenesis from glycerol only // يأتي بعد نفاد الـ glycogen
+- Direct use of free fatty acids // الـ brain لا يعتمد عليها
+- Breakdown of plasma albumin // ليس المصدر المذكور
+= أول 24 h: ==glycogen==، ثم gluconeogenesis، ثم ketone bodies.
+Q M3 28 ~ In {prolonged} starvation, the loss of lean tissue slows down because:
++ The brain uses ketone bodies instead of glucose
+- The liver stores more glycogen // المخزون نفد
+- Insulin levels rise and block the use of body fat // الـ insulin ينخفض
+- Muscle converts lactate to protein // لا يحدث
+- The kidneys stop excreting nitrogen // الـ excretion يستمر
+= الـ ==ketone bodies== تعوض عن الـ glucose في الـ brain، فتقل الحاجة إلى amino acids.
+Q M2 28 ~ Fat mobilisation during starvation depends mainly on:
++ A fall in circulating insulin
+- A rise in circulating insulin // يمنع الـ lipolysis
+- A fall in circulating glucagon // يرتفع في الـ starvation
+- A rise in thyroid hormone // لم يُذكر
+- A fall in body temperature // ليس العامل المذكور
+= ==انخفاض الـ insulin== هو المفتاح لتحريك الـ fat.
+Q C2 30 ~ Which plan best {reduces unnecessary surgical stress} in a patient having elective bowel surgery?
++ Laparoscopy, epidural analgesia, short fasting and early walking
+- Open surgery, long fasting and bed rest for one week // كلها تزيد الاستجابة
+- Laparoscopy, 24-hour fasting and bed rest // الـ fasting والـ bed rest يضران
+- Epidural analgesia, liberal fluids, late feeding and strict bed rest // السوائل الزائدة تسبب gut oedema
+- Open surgery, no analgesia and early walking // الـ pain يحفز الـ stress response
+= أربعة أشياء: ==minimal access, block pain, minimal starvation, early mobilisation==.
+Q M2 24 ~ Excess {salt and water} after surgery delays the return to normal diet mainly by causing:
++ Oedema of the stomach with slow gastric emptying
+- Dehydration of the bowel wall with rapid absorption // يحدث العكس: oedema
+- Bile duct obstruction // لا علاقة لها
+- Rapid gastric emptying // الـ emptying يبطؤ
+- Loss of taste // لم يُذكر
+= ==Visceral oedema== ← gastric emptying أبطأ ← تأخر الأكل وبقاء أطول في المستشفى.
+Q X2 26 ~ Increased {capillary leak} during systemic inflammation is mediated by all of the following, EXCEPT:
++ Aldosterone
+- Cytokines // من الـ mediators
+- Bradykinin // من الـ mediators
+- Nitric oxide // من الـ mediators
+- Prostanoids // من الـ mediators
+= الأربعة: cytokines, prostanoids, bradykinin, nitric oxide. الـ ==aldosterone== يحفظ الـ sodium فقط.
+Q M2 22 ~ The {volume receptors} that sense blood loss are located in the:
++ Wall of the left atrium
+- Aortic arch // هذه pressor receptors
+- Carotid artery // هذه pressor receptors
+- Renal medulla // لم تُذكر
+- Hypothalamus // يستقبل الإشارة، وليس مكان الـ volume receptors
+= ==Volume receptors: left atrium==. أما الـ pressor receptors ففي الـ carotid والـ aortic arch.
+Q C1 29 ~ A 70-year-old man remains in bed for ten days after hip surgery and loses muscle bulk. Which measure would best have {prevented the wasting}?
++ Early active mobilisation
+- Longer bed rest // هو السبب
+- High-dose steroids // تزيد الـ catabolism
+- Restriction of protein // يزيد الـ wasting
+- Cooling the limbs // الـ hypothermia تزيد الـ catabolism
+= الـ immobility محفز قوي للـ wasting، والوقاية ==early active mobilisation==.
+E p4 | Mediators and effects | For each situation, select the SINGLE most responsible factor.
+o ADH and aldosterone // تحبس الماء والـ sodium
+o Early mobilisation // تمنع الـ muscle wasting
+o Hypothermia // تزيد الـ catecholamines والـ arrhythmias
+o IL-6 // يحفز acute phase proteins
+o Insulin resistance // تسبب hyperglycaemia
+o Ketone bodies // وقود بديل للـ brain
+o Nitric oxide and bradykinin // تزيد الـ capillary leak
+i C2 12 ~ A 47-year-old man has a {CRP of 180} mg/L two days after a colectomy without infection. = IL-6 ; الـ ==IL-6== يحفز الـ liver على صنع CRP and fibrinogen.
+i C2 24 ~ A 36-year-old woman has {oliguria} and mild ankle oedema on the day after an uncomplicated operation. = ADH and aldosterone ; ==ADH and aldosterone== يحبسان الماء والـ sodium ← natural oliguria.
+i C2 28 ~ A man has not eaten for {three weeks}, but his brain function is normal and his muscle loss has slowed. = Ketone bodies ; الـ brain يستعمل ==ketone bodies== بدل الـ glucose.
+i C2 13 ~ A non-diabetic woman needs {insulin infusion for a week} after a pancreatic operation. = Insulin resistance ; بعد العملية تحدث ==insulin resistance== مؤقتة.
+i C2 26 ~ A patient with systemic inflammation develops {swelling of the lungs} because plasma leaks from the capillaries. = Nitric oxide and bradykinin ; الـ capillary leak سببه ==cytokines, prostanoids, bradykinin, nitric oxide==.

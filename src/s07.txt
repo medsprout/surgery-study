@@ -1,0 +1,349 @@
+@ s07 | Wounds, Healing & Tissue Repair | كيف يلتئم الجرح وكيف نعالجه | wound
+> 4 أجزاء: مراحل الـ healing، ثم الـ bone والـ nerve والـ tendon، ثم طرق الإغلاق والعلاج، ثم الـ specific wounds.
+# p1 | العوامل والـ phases الثلاث | 2-10
+## ما هو الـ wound healing؟ {2}
+محاولة الجسم إعادة ==integrity== الجزء المصاب.
+## عوامل تؤثر في الـ healing {3-4}
+| Local | Systemic
+| Site، structures، mechanism (incision, crush, avulsion) | ==Malnutrition==، نقص vitamins and minerals
+| ==Contamination==، loss of tissue | ==Diabetes==، immune deficiency (chemotherapy, AIDS)
+| ==Vascular insufficiency==، radiation، pressure | ==Steroids==، ==smoking==
+## 3 phases {5-10}
+%fig heal
+## 1. Inflammatory: 2–3 days {6-7}
+- Vasoconstriction وthrombus ← الـ ==platelets== تطلق ==ADP== فتتجمع وتملأ الجرح.
+- ==Histamine, serotonin, prostaglandins== ← زيادة الـ vascular permeability.
+- ==Macrophages== تنظف الـ dead tissue والـ microorganisms.
+- أول دعامة للـ cells هي ==fibrin==.
+## 2. Proliferative: 3rd day – 3rd week {8-9}
+- ==Fibroblasts== تصنع collagen (تحتاج إلى ==vitamin C==).
+- ==Angioneogenesis==، و==re-epithelialisation==.
+- في بدايتها: ==granulation tissue==.
+- الـ collagen هنا ==type III== وغير مرتب. الجرح ==ينكمش== (contraction).
+## 3. Remodelling {10}
+- ==Type I يحل محل type III== حتى تصبح النسبة ==4:1==.
+- الـ fibres تترتب مع خطوط الـ tension، وتقل الـ vascularity.
+- أقصى قوة في ==12th week== = ==80%== من الجلد السليم.
+! في محاضرة الـ scars الرقم هو 60–80%. هنا 80% في الأسبوع 12.
+? type III أولًا ثم type I. الأقوى يأتي أخيرًا.
+=> التهاب (2–3 أيام)، ثم بناء (حتى 3 أسابيع)، ثم ترتيب وقوة (أسبوع 12).
+N مدة الـ inflammatory phase ; 2–3 days ; 6
+N الـ proliferative phase ; day 3 – week 3 ; 8
+N أقصى tensile strength ; 12th week = 80% ; 10
+N نسبة collagen type I : III بعد الـ remodelling ; 4 : 1 ; 10
+Q D2 9 ~ The collagen deposited {first} in a healing wound is mainly:
++ Type III
+- Type I // يأتي لاحقًا في الـ remodelling
+- Type II // في الـ cartilage
+- Type IV // في الـ basement membrane
+- Type V // ليس المذكور
+= ==Type III== وغير مرتب، ثم يحل محله type I.
+Q M2 10 ~ During {remodelling}, the ratio of type I to type III collagen becomes:
++ 4 : 1
+- 1 : 4 // معكوسة
+- 1 : 1 // ليست النهائية
+- 2 : 1 // ليست المذكورة
+- 10 : 1 // ليست المذكورة
+= ==Type I : type III = 4:1==.
+Q C2 4 ~ A 59-year-old man on long-term {prednisolone} has a wound that heals slowly. Which type of factor is this?
++ Systemic factor
+- Local vascular factor // مثل arterial insufficiency
+- Contamination factor // مثل foreign bodies وbacteria
+- Mechanical factor // مثل pressure
+- Site of the wound // عامل local
+= ==Medications (steroids)== من الـ systemic factors.
+Q M2 7 ~ Which cells {remove devitalised tissue and microorganisms} in the inflammatory phase?
++ Macrophages
+- Fibroblasts // تصنع collagen
+- Platelets // تكوّن الـ thrombus
+- Keratinocytes // للـ re-epithelialisation
+- Osteoblasts // للـ bone
+= ==Macrophages== هي خلايا التنظيف.
+Q M2 6 ~ Platelets stuck to the damaged endothelium release a substance that causes {further platelet aggregation}. It is:
++ ADP
+- Vitamin C // يحتاجه الـ fibroblast
+- Fibrinogen // يتحول إلى fibrin
+- Collagen type III // تصنعه الـ fibroblasts
+- Hydroxyapatite // في الـ bone
+= ==ADP== ← thrombocytic aggregates تملأ الجرح.
+Q C2 8 ~ A patient with severe {vitamin C deficiency} has a weak wound. Which cell function is directly affected?
++ Collagen production by fibroblasts
+- Phagocytosis by tissue macrophages // لم تُربط بالـ vitamin C
+- ADP release by platelets // لم تُربط بالـ vitamin C
+- Histamine release // لم يُربط بالـ vitamin C
+- Fibrin formation // يعتمد على الـ fibrinogen
+= ==Fibroblasts require vitamin C== لصنع الـ collagen.
+Q M2 7 ~ The {initial framework} that supports cells in a fresh wound is formed by:
++ Fibrin
+- Type I collagen // يأتي لاحقًا
+- Elastin // لم يُذكر
+- Callus // في الـ bone
+- Keratin // في الـ epidermis
+= ==Fibrin== من الـ fibrinogen هو أول دعامة.
+Q M2 10 ~ {Wound contraction} in the remodelling phase is due to the activity of:
++ Fibroblasts and myofibroblasts
+- Macrophages and neutrophils // للتنظيف
+- Platelets and endothelium // للـ haemostasis
+- Keratinocytes and melanocytes // خلايا الـ epidermis
+- Osteoblasts and osteoclasts // خلايا الـ bone
+= ==Fibroblast and myofibroblast activity==.
+Q X2 10 ~ Features of the {remodelling phase} include all of the following, EXCEPT:
++ Increased wound vascularity
+- Maturation of collagen // من صفاتها
+- Realignment of fibres along tension lines // من صفاتها
+- Increasing tensile strength // من صفاتها
+- Wound contraction // من صفاتها
+= الـ vascularity ==تقل== في الـ remodelling، لذلك يصبح الـ scar شاحبًا.
+Q M2 7 ~ Histamine, serotonin and prostaglandins released after wounding cause:
++ Increased vascular permeability
+- Decreased vascular permeability // العكس
+- Collagen cross-linking // في الـ remodelling
+- Immediate epithelial closure // تأتي لاحقًا
+- Mineralisation of osteoid // في الـ bone
+= ==Vasoactive amines== ← زيادة الـ vascular permeability.
+# p2 | Healing في الـ bone والـ nerve والـ tendon | 11-19
+## Bone {12-15}
+- الـ periosteum والـ endosteum يكوّنان ==callus== = immature bone من ==osteoid== يعدّنه ==hydroxyapatite==.
+- في الـ remodelling تعود الـ cortex والـ medullary cavity.
+^ Fixed and opposed ; primary healing ; ok ; ==callus قليل== جدًا.
+^ Gap ; secondary healing ; bad ; خطر ==delayed union, nonunion, malunion==.
+## Nerve {16-17}
+- ==Distal== للجرح: ==Wallerian degeneration==.
+- ==Proximal==: degeneration حتى ==آخر node of Ranvier==.
+- الـ regeneration: fibres جديدة تنبت من الـ ==proximal end==.
+- إذا كان التقريب سيئًا ← ==neuroma==.
+## Tendon {19}
+- ==Intrinsic==: vincular blood flow and synovial diffusion.
+- ==Extrinsic==: ==fibrous adhesions== بين الـ tendon والـ sheath.
+- بلا tensile strength لمدة ==3–6 weeks== ← نحتاج إلى ==splintage==.
+=> Bone: callus. Nerve: ينبت من الـ proximal. Tendon: splint لمدة 3–6 أسابيع.
+N الـ tendon ضعيف لمدة ; 3–6 weeks ; 19
+Q M2 14 ~ A tibial fracture is {accurately reduced and rigidly fixed} with a plate. What kind of bone healing is expected?
++ Primary healing with minimal callus
+- Secondary healing with a large callus // مع الـ gap
+- Fibrous nonunion // مع gap أو fixation سيئ
+- Malunion // مع وضع خاطئ
+- Healing by cartilage only // ليس الوصف المذكور
+= ==Accurately opposed and fixed== ← callus قليل ← primary healing.
+Q D2 16 ~ After a nerve is cut, {Wallerian degeneration} occurs:
++ Distal to the wound
+- Proximal to the wound for its whole length // الـ proximal يتأثر حتى آخر node فقط
+- In the cell body only // ليس المكان
+- In the muscle only // ليست degeneration للـ nerve
+- At the site of the scar only // يشمل كل الـ distal segment
+= ==Distal = Wallerian==. الـ proximal: حتى آخر node of Ranvier.
+Q C2 17 ~ Months after a poorly repaired finger nerve injury, a man has a {painful swelling at the cut end}. The most likely cause is:
++ Neuroma
+- Keloid // في الـ skin scar
+- Callus // في الـ bone
+- Ganglion of the tendon sheath // لم يُذكر، ولا يرتبط بقطع الـ nerve
+- Haematoma // يظهر مبكرًا
+= ==Overgrowth مع poor approximation== ← neuroma.
+Q D2 16 ~ New nerve fibres during regeneration {sprout from} the:
++ Cut proximal end
+- Cut distal end // الـ distal يتحلل
+- Surrounding muscle // لا ينتج nerve fibres
+- Tendon sheath // لا ينتج nerve fibres
+- Skin edges // لا تنتج nerve fibres
+= ==Proximal end== لأنه متصل بالـ cell body.
+Q C2 19 ~ A flexor tendon was repaired {two weeks} ago. The patient removes the splint and lifts a heavy bag. What is the main risk?
++ Rupture of the repair
+- Neuroma formation // للـ nerve
+- Wallerian degeneration // للـ nerve
+- Malunion // للـ bone
+- Gas gangrene // عدوى، وليست بسبب الحركة
+= الـ tendon ضعيف لمدة ==3–6 weeks== ← splint لمنع الـ ==rupture==.
+Q M2 19 ~ The {extrinsic} mechanism of tendon healing depends on:
++ Fibrous adhesions between the tendon and its sheath
+- Vincular blood flow and diffusion from synovial fluid // intrinsic
+- Synovial diffusion // intrinsic
+- Callus formation // في الـ bone
+- Re-epithelialisation // في الـ skin
+= ==Extrinsic = adhesions==. ==Intrinsic = vincular flow + synovial diffusion==.
+Q D2 12 ~ {Callus} is best described as:
++ Immature bone made of osteoid
+- Mature cortical bone // يأتي بعد الـ remodelling
+- Dense fibrous scar // ليس bone
+- Hyaline cartilage without mineral // ليس الوصف المذكور
+- Infected dead bone // هذا sequestrum
+= ==Immature bone = osteoid mineralised by hydroxyapatite==، تصنعه الـ osteoblasts.
+Q X2 15 ~ A {gap} at a fracture site may lead to all of the following, EXCEPT:
++ Primary bone healing
+- Delayed union // من النتائج
+- Nonunion // من النتائج
+- Malunion // من النتائج
+- Secondary healing // هذا ما يحدث مع الـ gap
+= الـ ==primary healing== تحتاج إلى أطراف متلامسة ومثبتة.
+# p3 | أنواع الإغلاق وعلاج الـ acute wound | 20-31
+## 3 طرق للـ healing {21}
+^ Primary intention ; edges opposed ; ok ; ==minimal scar==.
+^ Secondary intention ; left open ; bad ; granulation, contraction, epithelialisation ← ==poor scar==.
+^ Delayed primary (tertiary) ; open, then closed ; warn ; نتركه مفتوحًا، ثم نغلقه عندما تتحسن الظروف.
+## Tidy مقابل untidy {24}
+| ==Tidy== | ==Untidy==
+| Incised | Crushed or avulsed
+| Clean | Contaminated
+| Healthy tissues | Devitalised tissues
+| Seldom tissue loss | Often tissue loss
+هدف الجراح: ==تحويل الـ untidy إلى tidy== بإزالة كل contaminated and devitalised tissue.
+## خطوات العلاج {27-31}
+- أولًا: افحص ==المريض كله== حسب ATLS.
+- ==1. Cleansing==: copious ==saline== irrigation.
+- ==2. Exploration==: مع analgesia أو anaesthesia. الـ bleeding: ارفع الطرف واضغط. في الـ hand: ==tourniquet== للرؤية.
+- ==3. Debridement==: كل الـ devitalised tissue ==ما عدا nerves, vessels and tendons==.
+- ==4. Repair==: الـ nerve تحت magnification بـ ==8/0 or 10/0 nylon== monofilament.
+- ==5. Replacement== للـ tissue المفقود عند الحاجة.
+- ==6. Skin closure بلا tension==. إذا لم نستطع: ==graft or flap==.
+## هل الـ muscle حي؟ {29}
+==Colour, bleeding pattern, contractility==.
+=> نظّف، استكشف، أزل الميت، أصلح، ثم أغلق بلا tension.
+N خيط إصلاح الـ nerve ; 8/0 or 10/0 nylon ; 30
+Q C2 21 ~ A {contaminated} abdominal wound is packed and left open. {Five days later} it looks clean and is sutured. This is healing by:
++ Delayed primary intention
+- Primary intention // يُغلق مباشرة
+- Secondary intention // يبقى مفتوحًا حتى يلتئم
+- Skin grafting // لم يُستعمل graft
+- Regeneration // ليس نوع إغلاق
+= ==Open first, closed later== = delayed primary (tertiary) intention.
+Q C2 21 ~ A large leg wound is {left open and heals by granulation, contraction and epithelialisation}. Compared with primary closure, the result is:
++ More inflammation and a poorer scar
+- Less inflammation and a better scar // هذا للـ primary
+- No scar at all // يوجد scar
+- Faster healing // أبطأ
+- No wound contraction // الـ contraction أساسي هنا
+= ==Secondary intention==: التهاب وتكاثر أكثر، وscar أسوأ.
+Q X2 29 ~ During {debridement}, all devitalised tissue is excised, with the exception of:
++ Tendons, nerves and vessels
+- Subcutaneous fat and fascia // يُزال إذا كان ميتًا
+- Contaminated skin edges // تُزال إذا كانت ميتة
+- Crushed subcutaneous tissue // يُزال إذا كان ميتًا
+- Muscle that does not bleed // ميت، ويجب أن يُزال
+= الاستثناء الواضح: ==nerves, vessels and tendons==، لأن فقدها يضر الوظيفة.
+Q D2 24 ~ Which feature makes a wound {untidy}?
++ Crushed and devitalised tissue
+- Clean and straight incised edges // tidy
+- Healthy tissues // tidy
+- No tissue loss // tidy
+- A sharp knife cut // tidy
+= ==Crushed, avulsed, contaminated, devitalised== = untidy.
+Q D2 28 ~ The recommended first step in {local care} of an acute wound is:
++ Copious saline irrigation
+- Immediate skin closure // قبل التنظيف خطر
+- Skin graft // خطوة أخيرة
+- Tendon transfer // reconstructive
+- Silicone gel sheeting // للـ hypertrophic scar
+= ==Cleansing== بكمية كبيرة من الـ saline أولًا.
+Q D2 30 ~ Which suture is suitable for {repairing a divided nerve} under magnification?
++ 10/0 monofilament nylon
+- 2/0 silk // سميك جدًا
+- 1 polyglactin // سميك جدًا
+- Plain catgut // يسبب reaction، وليس المذكور
+- Stainless steel wire // ليس للـ nerve
+= ==8/0 or 10/0 monofilament nylon== مع loupes أو microscope.
+Q C2 31 ~ After debridement of a leg wound, the skin edges {can be closed only under tension}. What is the best option?
++ Cover the wound with a graft or flap
+- Close it tightly with thick sutures // الـ tension تقطع الـ blood supply
+- Leave it without any dressing // يزيد الـ infection
+- Remove the tendons to gain length // الـ tendons لا تُزال
+- Close it and apply a tight bandage // الـ oedema يزيد الـ tension
+= الإغلاق ==always without tension== ← ==flap or graft== إذا لزم.
+Q C2 27 ~ A man has a deep forearm wound after a road accident. What should be done {before} focusing on the wound?
++ Examine the whole patient according to ATLS principles
+- Take a wound swab // ليست الأولوية
+- Close the skin // قبل التقييم خطر
+- Give a tetanus injection and close the wound in theatre // لا تكفي، ولم تُذكر كأول خطوة
+- X-ray the forearm // بعد تقييم المريض
+= ==المريض كله أولًا==، ثم الجرح.
+Q D2 28 ~ Why is a {tourniquet} useful when exploring a {hand} wound?
++ It allows clear vision of all structures
+- It prevents bacterial infection of the wound // ليست وظيفته
+- It provides analgesia // يحتاج إلى anaesthesia
+- It speeds up epithelialisation // لا يؤثر فيها
+- It replaces debridement // لا يعوض عنه
+= ==Facilitates visualisation== لأن المكان يصبح بلا دم.
+# p4 | Specific wounds: bites وdegloving وغيرها | 32-40
+## Bites {33}
+- نوعان: ==puncture or avulsion==. الـ small animals شائعة عند الأطفال.
+- الـ ==human bites==: ==ear, tip of nose, lower lip==.
+- تحتاج إلى prophylaxis ضد الـ ==aerobic and anaerobic==، لأن عدد الـ bacteria كبير وvirulent.
+## Puncture wounds {35}
+- Needle stick: حسب protocol بسبب ==hepatitis and HIV==.
+- ==X-ray== لاستبعاد retained foreign body.
+## Haematoma {37}
+نفرغه (incision or aspiration) إذا كان: ==large, painful, or causing neural deficit==. إذا تُرك فقد ==يتكلس==.
+## Degloving {38-40}
+الـ skin والـ subcutaneous fat ==ينفصلان عن الـ fascia==، فتنكشف الـ structures.
+^ Open ; ring avulsion ; warn ; فقدان جلد الـ finger.
+^ Closed ; rollover injury ; bad ; عجلة سيارة على الـ limb. الضرر ==أكبر بكثير مما يبدو==.
+! Closed degloving: ==examination under anaesthetic== وإزالة كل ==nonbleeding skin==.
+=> الجلد الذي لا ينزف ميت. أزله تحت anaesthesia.
+Q C2 40 ~ A {car wheel rolls over} the thigh of a 12-year-old girl. The skin is intact, but it moves abnormally over the fascia. This injury is called:
++ Closed degloving
+- Open degloving // الجلد سليم من الخارج
+- Simple contusion // الجلد منفصل عن الـ fascia
+- Compartment syndrome // ألم شديد مع passive movement
+- Haematoma only // لا يفسر انفصال الجلد
+= ==Rollover injury== = closed degloving.
+Q C1 39 ~ A man's {ring catches on a gate} and strips the skin from his finger. This is an example of:
++ Open degloving
+- Closed degloving // الجلد يبقى مغلقًا
+- Puncture wound // جرح من أداة حادة
+- Incised wound // جرح من سكين
+- Pressure sore // ضغط طويل
+= ==Ring avulsion== = open degloving with loss of finger skin.
+Q C2 33 ~ A 25-year-old man has a {human bite} on his ear. Which prophylaxis is required?
++ Cover for aerobic and anaerobic organisms
+- Cover for aerobic organisms only, for one day // الـ anaerobes مهمة أيضًا
+- Antifungal cover only // ليست المشكلة
+- No prophylaxis // عدد الـ bacteria كبير
+- Antiviral cream only // لا يكفي
+= الـ bites: ==high virulent bacterial counts== ← aerobic + anaerobic.
+Q D2 33 ~ Which site is {typical} for a human bite?
++ Tip of the nose
+- Back of the knee // ليس نموذجيًا
+- Scalp // ليس نموذجيًا
+- Sole of the foot // ليس نموذجيًا
+- Lumbar region // ليس نموذجيًا
+= ==Ear, tip of nose, lower lip==.
+Q C2 35 ~ A child {steps on a broken needle}. The wound is tiny and the needle is not visible. Which investigation is needed?
++ X-ray of the foot
+- Wound biopsy // لا تُظهر الـ foreign body
+- Venous Doppler // للـ veins
+- Nerve conduction study // ليست الأولوية
+- No investigation // قد توجد قطعة في العمق
+= ==X-ray== لاستبعاد retained foreign body.
+Q X2 37 ~ Indications for {releasing a haematoma} include all of the following, EXCEPT:
++ Small, painless swelling
+- Large size // indication
+- Severe pain // indication
+- Neural deficit // indication
+- Pressure causing numbness // نوع من الـ neural deficit
+= الـ ==small painless== haematoma يمكن تركه.
+Q D2 37 ~ An {untreated} haematoma may eventually:
++ Calcify
+- Become malignant // لا يحدث
+- Turn into a keloid // الـ keloid من الـ skin scar
+- Form a callus // في الـ bone fracture
+- Cause gas gangrene in all cases // ليس نتيجة معتادة
+= ==An untreated haematoma may calcify==.
+Q C1 35 ~ A nurse has a {needle stick injury} from a used needle. Why should a specific protocol be followed?
++ Because of the risk of hepatitis and HIV
+- Because of the risk of keloid // ليس السبب
+- Because of the risk of compartment syndrome // ليس السبب
+- Because of the risk of tendon rupture // ليس السبب
+- Because of the risk of neuroma // ليس السبب
+= ==Hepatitis and HIV risks==.
+E p4 | Tissue healing terms | For each description, select the SINGLE most appropriate term.
+o Callus // immature bone
+o Delayed primary closure // يُترك مفتوحًا ثم يُغلق
+o Granulation tissue // نسيج أحمر في بداية الـ proliferative phase
+o Neuroma // نمو زائد للـ nerve fibres
+o Nonunion // الـ fracture لم يلتئم
+o Primary intention // edges opposed
+o Secondary intention // يبقى مفتوحًا حتى يلتئم
+o Wallerian degeneration // تحلل الـ distal nerve
+i C1 21 ~ A clean surgical wound with {edges opposed by sutures} heals with a minimal scar. = Primary intention ; ==Edges opposed + minimal scar== = primary intention.
+i C2 9 ~ One week after injury, the base of an open wound is covered with {red tissue full of new capillary loops}. = Granulation tissue ; ==Capillary loops + fibroblasts== في بداية الـ proliferative phase.
+i C2 16 ~ After division of the median nerve, the axons {beyond the cut} disintegrate. = Wallerian degeneration ; الـ degeneration ==distal== للقطع.
+i C2 15 ~ Nine months after a tibial fracture with a gap, X-ray shows that the {bone ends have not joined}. = Nonunion ; الـ gap قد يؤدي إلى ==nonunion==.
+i C2 21 ~ An untidy farm wound is debrided and {left open, then sutured on day 4}. = Delayed primary closure ; ==Left open, then opposed== عندما تتحسن الظروف.

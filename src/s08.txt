@@ -1,0 +1,410 @@
+@ s08 | Compartment Syndrome, Chronic Wounds & Scars | الضغط والـ ulcers والـ scars | wound
+> 5 أجزاء: الـ compartment syndrome، ثم الـ leg ulcers، ثم الـ pressure sores، ثم الـ necrotising infections، ثم الـ scars والـ contractures.
+# p1 | Compartment syndrome والـ injection injury | 1-8
+## الفكرة {2-4}
+الضغط يرتفع داخل ==closed muscle compartment== فيقل الدم. يحدث غالبًا مع ==closed lower limb injuries==.
+%fig comp
+## العلامات {4}
+- ==Severe pain==.
+- ==Pain on passive movement== للـ muscles المصابة.
+- Distal ==sensory disturbance==.
+- ==Absent pulses: late sign==.
+## العلاج {5}
+- ==Fasciotomy== إذا كان الـ pressure ==> 30 mmHg==، ==أو== كانت العلامات موجودة.
+- الـ incisions ==longitudinal== عبر skin, fat and fascia.
+## احذر الـ late fasciotomy {7}
+في الـ crush injury بعد ==عدة أيام==: الـ dead muscle يطلق ==myoglobin== ← glomerular blockage ← ==renal failure==.
+## High-pressure injection {8}
+- ثقب ==صغير== لكن الضرر كبير: السائل ينتشر على الـ ==fascial planes==.
+- المكان الشائع: ==من الـ finger إلى الـ forearm==.
+- العلاج جراحي: ==wide exposure==، إزالة المادة، debridement.
+! لا تنتظر اختفاء الـ pulse، فهو ==late sign==.
+=> Pain on passive movement أو pressure > 30 = fasciotomy الآن.
+N Compartment pressure يحتاج إلى fasciotomy ; > 30 mmHg ; 5
+Q D2 4 ~ Which sign of compartment syndrome is a {late} sign?
++ Absent distal pulses
+- Severe pain // مبكر
+- Pain on passive movement // مبكر
+- Tense swelling // ليست العلامة المتأخرة في المحاضرة
+- Distal sensory disturbance // قبل فقدان الـ pulse
+= ==Absence of pulses distally is late==. لا تنتظره.
+Q C2 5 ~ A 17-year-old boy in a leg cast has increasing pain. The compartment {pressure is 42 mmHg} and the {pulses are present}. What is the best management?
++ Fasciotomy
+- Elevation and review in 24 hours // تأخير خطر
+- Stronger analgesia only // يخفي العلامات
+- Wait until the pulse disappears // علامة متأخرة
+- Anticoagulation // ليس العلاج
+= ==> 30 mmHg== ← fasciotomy، حتى لو كان الـ pulse موجودًا.
+Q M2 7 ~ Release of {myoglobin} after a late fasciotomy is dangerous because it causes:
++ Renal failure
+- Liver cirrhosis // لا يسببها
+- Pulmonary embolism // ليست الآلية المذكورة
+- Haemolytic anaemia // الـ myoglobin من الـ muscle
+- Septic shock // ليست الآلية المذكورة
+= ==Myoglobinuria + glomerular blockage== ← renal failure.
+Q D2 5 ~ The incisions of a fasciotomy are:
++ Longitudinal through skin, fat and fascia
+- Transverse through skin only // لا تفتح الـ fascia
+- Longitudinal through skin only // يجب فتح الـ deep fascia
+- Transverse through skin, fat and muscle // ليست الطريقة
+- Circular around the limb // تضر الـ circulation
+= ==Longitudinal incisions of skin, fat and fascia==.
+Q C2 8 ~ A worker injects {hydraulic oil under high pressure} into his index finger. The wound is only 2 mm. Which statement is correct?
++ Fluid may have spread to the forearm along fascial planes
+- The small wound means minor injury // الضرر أكبر مما يظهر
+- Oral antibiotics alone are enough // العلاج جراحي
+- The injected material will be absorbed safely in a few days // قد تكون toxic
+- Fasciotomy must be avoided for one week // التأخير يضر
+= ==Extensive closed injury through a small entry wound==، والعلاج wide exposure.
+Q M2 4 ~ Which clinical finding is most {characteristic} of compartment syndrome?
++ Pain on passive movement of the affected muscles
+- Painless swelling of the limb with normal movement // الـ pain شديد
+- Brown skin pigmentation // chronic venous disease
+- Honey-coloured crust // impetigo
+- Crepitus in the skin // necrotising infection
+= ==Passive movement== يشد الـ ischaemic muscle فيزيد الـ pain.
+Q D1 4 ~ Compartment syndrome {typically} occurs in:
++ Closed injuries of the lower limb
+- Open wounds of the scalp // لا يوجد closed compartment مماثل
+- Superficial abrasions // لا ترفع الضغط
+- Burns of the face // ليست المكان النموذجي
+- Clean incised wounds of the hand // ليست المكان النموذجي
+= ==Closed lower limb injuries==.
+Q D2 2 ~ How can the compartment pressure be {measured}?
++ With a catheter in the muscle compartment and a pressure monitor
+- With a blood pressure cuff inflated around the injured limb // يقيس الـ BP
+- With a CVP line // يقيس الـ central venous pressure
+- With a plain X-ray // لا يقيس الضغط
+- With pulse oximetry // يقيس الـ oxygen saturation
+= ==Catheter== داخل الـ compartment متصل بـ pressure monitor.
+# p2 | Chronic wounds والـ leg ulcers | 9-17
+## Chronic wound {10}
+جرح لا يلتئم في الوقت المتوقع، وهو عادةً أقل من ==3 weeks==. أكثر التأخير في الـ ==inflammatory phase==.
+## Leg ulcers {11}
+- أشيع chronic wound. الـ ulcer = ==break in epithelial continuity==.
+- Granulation tissue زائد، وحافة fibrotic. الـ dead tissue في الوسط اسمه ==slough==.
+## الأسباب {12-13}
+| السبب | مثال
+| ==Venous== | Varicose veins ← local venous hypertension
+| ==Arterial== | Large vessel: atherosclerosis. Small vessel: ==diabetes==
+| ==Arteritis== | Rheumatoid arthritis, lupus
+| Trauma |
+| Infection | TB, syphilis
+| ==Neoplastic== | SCC, BCC, sarcoma
+## Biopsy {16}
+- أي chronic ulcer ==لا يستجيب للعلاج== يحتاج إلى ==biopsy==.
+- الـ SCC في الـ ulcer القديم اسمه ==Marjolin's ulcer==.
+## العلاج {16-17}
+- ==عالج السبب== أولًا. افحص الـ arterial والـ venous circulation والـ sensation.
+- الـ surgery إذا ==فشل العلاج== أو كان الـ pain لا يُحتمل: ==meshed skin grafts==.
+=> الـ ulcer الذي لا يلتئم يحتاج إلى سؤالين: ما السبب؟ وهل هو cancer؟
+N المدة المتوقعة للـ healing قبل أن يسمى الجرح chronic ; < 3 weeks ; 10
+Q C2 16 ~ A leg ulcer has {not improved after four months} of dressings and treatment. What is the most important next step?
++ Biopsy of the ulcer
+- Continue the same dressings // لم تنجح
+- Oral vitamin C // لا تستبعد الـ cancer
+- Immediate skin graft // قبل التشخيص خطأ
+- Amputation // ليست الخطوة التالية
+= ==Biopsy to rule out neoplastic change==.
+Q D2 10 ~ Delays in wound healing occur {most often} in which phase?
++ Inflammatory phase
+- Proliferative phase // ممكن، لكنه أقل
+- Remodelling phase // ممكن، لكنه أقل
+- Ebb phase // للـ metabolic response
+- Anabolic phase // للـ metabolic response
+= أغلب الـ chronic wounds ==تتوقف في الـ inflammatory phase==.
+Q M2 12 ~ Varicose veins cause leg ulcers through:
++ Local venous hypertension
+- Small vessel atherosclerosis // arterial
+- Autoimmune arteritis // rheumatoid, lupus
+- Loss of sensation // neuropathic
+- Direct bacterial invasion // infection
+= ==Venous disease ← local venous hypertension==.
+Q D1 11 ~ {Necrotic tissue} in the centre of an ulcer is called:
++ Slough
+- Callus // immature bone، أو جلد سميك
+- Granulation tissue // نسيج حي أحمر
+- Scar // مرحلة نهائية
+- Keloid // scar زائد
+= ==Slough== = necrotic tissue at the ulcer centre.
+Q M2 16 ~ {Effective} treatment of any leg ulcer depends mainly on:
++ Treating the underlying cause
+- Using the most expensive dressing // لا يكفي
+- Prolonged bed rest // ليس العلاج الأساسي
+- Repeated antibiotics // ليست لكل الـ ulcers
+- Early amputation // ليست العلاج الأساسي
+= ==Treating the underlying cause==.
+Q C2 17 ~ A venous leg ulcer has {failed all non-operative treatment}. Which operation may be used?
++ Meshed skin graft
+- Fasciotomy // للـ compartment syndrome
+- Z-plasty // للـ contracture
+- Arthrodesis // للـ joint
+- Flexor tendon repair // ليس المشكلة
+= ==Failure of non-operative treatment== ← meshed skin graft.
+Q D2 12 ~ Which condition causes leg ulcers by {arteritis}?
++ Rheumatoid arthritis
+- Varicose veins // venous
+- Diabetes mellitus // small vessel arterial disease
+- Atherosclerosis // large vessel arterial disease
+- Syphilis // infection
+= ==Autoimmune==: rheumatoid arthritis, lupus.
+# p3 | Pressure sores | 18-30
+## التعريف {18-19}
+==Tissue necrosis with ulceration== بسبب ضغط طويل. يمكن منعها، لكنها تحدث عند ==5%== من مرضى المستشفى. الأكثر عرضة: ==paraplegic, elderly, severely ill==.
+## الأماكن بالترتيب {20}
+==Ischium== ← ==greater trochanter== ← ==sacrum== ← heel ← malleolus ← occiput.
+## الـ stages {23}
+%fig sore
+## الآلية {24}
+الضغط أعلى من ==capillary occlusive pressure (> 30 mmHg)== ← الدم يتوقف ← anoxia ← necrosis ← ulcer.
+## الوقاية هي أفضل علاج {24-26}
+- في السرير: ==turn every 2 hours==.
+- في الـ wheelchair: يرفع نفسه ==10 seconds كل 10 minutes==.
+- Skin care، وspecial cushions، وurinary or faecal diversion لبعض الحالات.
+## العلاج {26-29}
+- أولًا ==السبب==. قبل الـ surgery: ==debridement ثم VAC==.
+- الـ ==VAC==: foam مقصوص حسب الجرح، ثم drain، ثم transparent film مغلق.
+? رقم 30 يتكرر: 30 mmHg للـ capillary و30 mmHg للـ compartment و30 mL/h للـ urine.
+=> حرّك المريض كل ساعتين. Stage 3 لا يعبر الـ fascia، وstage 4 يعبرها.
+N Turn a bed-bound patient every ; 2 hours ; 26
+N Wheelchair patient يرفع نفسه ; 10 s every 10 min ; 26
+N Capillary occlusive pressure ; 30 mmHg ; 24
+N Pressure sores في مرضى المستشفى ; 5% ; 18
+Q C2 23 ~ A bed-bound man has a red area over the sacrum. The skin is {intact} and the redness {does not blanch}. Which stage is this?
++ Stage 1
+- Stage 2 // partial-thickness skin loss
+- Stage 3 // full-thickness، لا يعبر الـ fascia
+- Stage 4 // يعبر الـ fascia
+- Stage 0 // لا يوجد في التصنيف
+= ==Non-blanchable erythema== = stage 1.
+Q C2 23 ~ A sacral pressure sore shows {bone in its floor}. Which stage is this?
++ Stage 4
+- Stage 1 // erythema فقط
+- Stage 2 // partial-thickness
+- Stage 3 // لا يصل إلى ما تحت الـ fascia
+- Unclassifiable // الـ bone واضح
+= ==Through fascia, with muscle, bone, tendon or joint== = stage 4.
+Q D2 20 ~ The {most frequent} site of pressure sores in the lecture is the:
++ Ischium
+- Sacrum // الثالث
+- Heel // الرابع
+- Occiput // الأخير
+- Greater trochanter // الثاني
+= ==Ischium أولًا==، ثم greater trochanter، ثم sacrum.
+Q D1 26 ~ A {bed-bound} patient should be turned at least every:
++ 2 hours
+- 30 minutes // ليست الفترة المذكورة
+- 6 hours // طويلة
+- 12 hours // طويلة
+- 24 hours // طويلة جدًا
+= ==Every 2 hours==.
+Q C2 26 ~ What advice should be given to a paraplegic man who sits in a {wheelchair} all day?
++ Lift off the seat for 10 seconds every 10 minutes
+- Lift off the seat for 10 minutes every 10 hours // نادر جدًا
+- Stand for one hour every day // لا يستطيع
+- Change the chair every 2 hours // ليست النصيحة المذكورة
+- Apply antibiotic cream every 10 minutes // لا يخفف الضغط
+= ==10 seconds every 10 minutes==.
+Q M2 24 ~ A pressure sore starts when the external pressure exceeds:
++ Capillary occlusive pressure, about 30 mmHg
+- Systolic pressure, about 120 mmHg // أعلى من الحد المذكور
+- Central venous pressure, about 5 mmHg // ليس الحد المذكور
+- Diastolic pressure, about 80 mmHg // ليس الحد المذكور
+- Intracranial pressure, about 10 mmHg // لا علاقة له
+= ==> 30 mmHg== ← blood flow يتوقف ← anoxia ← necrosis.
+Q D2 28 ~ In {vacuum-assisted closure}, which material is cut to fit the wound?
++ Foam dressing
+- Silicone gel sheet // للـ hypertrophic scar
+- Skin graft // ليس جزءًا من الـ VAC
+- Plaster of Paris // للـ fracture
+- Catgut mesh // ليس جزءًا من الـ VAC
+= ==Foam== ← drain ← transparent adhesive film.
+Q C2 27 ~ A stage 3 ischial sore is being {prepared for surgical closure}. Which combination is the most appropriate?
++ Debridement followed by VAC
+- Tight primary suture without debridement // الـ dead tissue يبقى
+- Compression bandage only // للـ venous ulcer
+- Intralesional steroid // للـ keloid
+- Fasciotomy // للـ compartment syndrome
+= ==Adequate debridement + VAC==.
+Q M1 26 ~ What is the {most important} part of the treatment of a pressure sore?
++ Treating the cause of the pressure
+- Changing the dressing colour // لا قيمة له
+- Giving high-dose vitamin A // ليس المذكور
+- Early skin graft in all patients // ليس للجميع
+- Daily X-ray // لا يعالج
+= ==Treat the cause==، وإلا يعود الـ sore.
+# p4 | Necrotising soft-tissue infections | 31-34
+## الفكرة {31-32}
+نادرة لكنها ==often fatal==. أغلبها ==polymicrobial==. غالبًا بعد trauma أو surgery مع contamination. ظهور ==sudden== وتقدم ==rapid==.
+## الـ organisms {31}
+Staph. aureus، S. pyogenes، E. coli، Pseudomonas، Clostridium، Bacteroides، beta-haemolytic Streptococcus.
+! السلايد يضع Clostridium مع الـ Gram-negative. في الكتب هو ==Gram-positive==.
+## العلامات {33}
+| في المكان نفسه | علامات الخطر
+| ==Unusual pain== | ==Focal skin gangrene (late)==
+| Oedema ==أبعد من الـ erythema== | Shock
+| ==Crepitus==, blistering | Coagulopathy
+| ==Greyish "dishwater pus"== | Multiorgan failure
+- الـ fever ==غالبًا غائبة==. لون الجلد pink أو orange.
+## نوعان {34}
+^ Clostridial ; gas gangrene ; bad ; سببه Clostridium.
+^ Non-clostridial ; necrotising fasciitis ; bad ; أغلبه polymicrobial.
+العلاج للنوعين: ==antibiotics + wide aggressive surgical excision==.
+=> Pain أكبر مما تراه على الجلد + crepitus = افتح وأزل الـ dead tissue الآن.
+Q C2 33 ~ Three days after a hernia operation, a diabetic man has {pain much greater than expected}, swelling beyond the red area and {crepitus}. What is the most likely diagnosis?
++ Necrotising soft-tissue infection
+- Erysipelas // حدوده واضحة وبلا crepitus
+- Simple abscess around a stitch // موضعي
+- Normal healing // الـ crepitus غير طبيعي
+- Hypertrophic scar // يظهر بعد أسابيع
+= ==Unusual pain + oedema beyond erythema + crepitus==.
+Q C2 34 ~ What is the correct management of suspected {necrotising fasciitis}?
++ Antibiotics and wide aggressive surgical excision
+- Antibiotics alone for one week // الـ dead tissue يبقى
+- Steroids and observation // الـ steroid للـ pyoderma gangrenosum
+- Warm compresses // تأخير قاتل
+- Small incision and drainage under local anaesthesia // لا تكفي
+= ==Wide aggressive excision + appropriate antibiotics==.
+Q D2 34 ~ {Gas gangrene} is caused by:
++ Clostridial infection
+- Fungal infection // ليس السبب
+- Viral infection // ليس السبب
+- Non-clostridial streptococci only // هذا necrotising fasciitis
+- Mycobacterium tuberculosis // يسبب cold abscess وsinus
+= ==Clostridial = gas gangrene==. ==Non-clostridial = necrotising fasciitis==.
+Q X2 33 ~ Features of necrotising infection include all of the following, EXCEPT:
++ Well-demarcated painless redness
+- Greyish "dishwater" drainage // من العلامات
+- Skin blistering // من العلامات
+- Oedema beyond the erythema // من العلامات
+- Shock and coagulopathy // من العلامات
+= الـ pain ==شديد وغير معتاد==، والحدود غير واضحة.
+Q D2 33 ~ Regarding {fever} in necrotising soft-tissue infection, which statement is correct?
++ It is often absent
+- It is always above 40°C // ليست قاعدة
+- It is needed for the diagnosis // غيابها لا يستبعد المرض
+- It appears only after recovery // غير صحيح
+- It excludes surgical treatment // غير صحيح
+= ==Fever often absent==. لا تعتمد عليها.
+Q D2 31 ~ The usual {microbiology} of necrotising soft-tissue infections is:
++ Polymicrobial
+- Always a single virus // ليست viral
+- Always sterile // توجد bacteria
+- Only Mycobacterium // ليس السبب
+- Only fungi // ليس السبب
+= ==Most commonly polymicrobial==.
+Q D2 33 ~ Which of the following is a {late} sign?
++ Focal skin gangrene
+- Unusual pain // من العلامات، ولم توصف بأنها متأخرة
+- Oedema beyond the erythema // من العلامات، ولم توصف بأنها متأخرة
+- Crepitus // من العلامات، ولم توصف بأنها متأخرة
+- Skin blistering // من العلامات، ولم توصف بأنها متأخرة
+= السلايد: ==focal skin gangrene (late sign)==.
+# p5 | Scars والـ contractures | 35-49
+## كيف ينضج الـ scar؟ {35-37}
+^ Immature ; first months ; bad ; ==pink, hard, raised, itchy==.
+^ Mature ; 1–2 years ; ok ; ==pale, soft, flat==، بلا itching، وشبه ==acellular==.
+- أغلب التغير في أول ==3 months==، ويستمر النضج ==1–2 years==.
+- القوة لا تتجاوز ==60–80%== من الجلد الطبيعي.
+- القوة تأتي من ==weave== الـ collagen، لا من كميته.
+## 3 أنواع {38-45}
+%fig scar
+| النوع | الصفة | العلاج
+| ==Atrophic== | Pale, flat, stretched. على الـ back ومناطق الـ tension | ==Excision and re-suturing==
+| ==Hypertrophic== | زائد لكن ==داخل حدود الجرح== | Pressure, silicone, steroid
+| ==Keloid== | زائد و==يتجاوز حدود الجرح== | نفسها + ==intralesional excision==
+- الـ hypertrophic: ==prolonged inflammatory phase== أو incision عبر الـ tension lines.
+- الـ keloid: ==growth factor==، ==deeply pigmented skin==، inherited، ومثلث الـ ==xiphisternum والكتفين==.
+- الـ histology: collagen زائد مع hypervascularity. في الـ keloid ==type III أكثر==.
+## العلاج {46}
+Pressure garments, ==silicone gel==, ==intralesional steroid==, excision مع steroid أو radiation, laser, vitamin E massage.
+! أي excision ==معدل الرجوع فيه عالٍ==.
+## Contractures {47-49}
+Scar يعبر ==joint أو flexion crease== فيشدّه ويمنع الحركة. العلاج: ==multiple Z-plasties== أو ==grafts and flaps==.
+=> السؤال الذي يفرق: هل الـ scar خرج عن حدود الجرح؟ نعم = keloid.
+N الـ scar ينضج خلال ; 1–2 years ; 37
+N أقصى قوة للـ scar مقارنة بالجلد ; 60–80% ; 37
+Q C2 43 ~ A 19-year-old woman with {dark skin} has a firm mass on the ear lobe one year after piercing. It has {grown well beyond the hole}. The diagnosis is:
++ Keloid
+- Hypertrophic scar // يبقى داخل حدود الجرح
+- Atrophic scar // pale and flat
+- Contracture // عبر joint أو flexion crease
+- Immature normal scar // لا يتجاوز الحدود
+= ==Extends beyond the boundaries== + deeply pigmented skin = keloid.
+Q D2 39 ~ The treatment of an {atrophic} scar is:
++ Excision and re-suturing
+- Silicone gel sheeting // للـ hypertrophic والـ keloid
+- Intralesional steroid // يزيد الـ atrophy
+- Pressure garment // للـ scar الزائد
+- Intralesional excision // للـ keloid فقط
+= ==Excision and re-suturing==.
+Q C2 48 ~ After a neck burn, a boy {cannot extend his head} because of a tight web of scar. Which treatment is appropriate?
++ Multiple Z-plasties or flaps
+- Oral steroids // لا تطيل الـ scar
+- Pressure garment for one year // لا يحل الـ contracture الثابت
+- Fasciotomy // للـ compartment syndrome
+- Tendon repair // الـ tendon سليم
+= ==Contracture== ← multiple Z-plasties, grafts or flaps.
+Q D2 46 ~ Which treatment is used for {keloids only}?
++ Intralesional excision
+- Silicone gel sheeting // للاثنين
+- Pressure garments // للاثنين
+- Steroid injection // للاثنين
+- Laser // للاثنين
+= ==Intralesional excision (keloids only)==.
+Q M2 41 ~ Which factor favours a {hypertrophic} scar?
++ An incision that crosses the lines of skin tension
+- An incision placed parallel to Langer's lines // يعطي scar أفضل
+- A short inflammatory phase // الطويلة هي السبب
+- A pale skin type // لم يُذكر
+- An early skin graft // ليس سببًا
+= ==Prolonged inflammation + unfavourable siting== عبر خطوط الـ tension.
+Q D2 37 ~ Compared with normal skin, the tensile strength of a scar is not expected to {exceed}:
++ 60–80%
+- 10–20% // أقل من المذكور
+- 30–40% // أقل من المذكور
+- 95% // أعلى من المذكور
+- 100% // لا يعود كما كان
+= ==60–80%==. وفي محاضرة الـ wound healing: 80% في الأسبوع 12.
+Q M2 45 ~ Histology of a keloid, compared with a hypertrophic scar, shows more:
++ Type III collagen
+- Type I collagen // ليس الفرق المذكور
+- Elastin // لم يُذكر
+- Skin appendages // لا توجد في الـ scar
+- Melanocytes // ليس الفرق المذكور
+= في الـ keloid: hypervascularity أكثر و==type III collagen أكثر==.
+Q C1 35 ~ Six weeks after surgery, a woman worries because her scar is {pink, raised and itchy}. What is the best explanation?
++ It is an immature scar that will improve with time
+- It is a keloid that needs early surgical excision // لم يتجاوز الحدود
+- It is an infected wound // لا علامات infection
+- It is a skin cancer // لا دليل عليه
+- It is an atrophic scar // pale and flat
+= ==Immature scar==: pink, hard, raised, itchy. يتحسن خلال أشهر.
+Q X2 43 ~ {Keloids} are associated with all of the following, EXCEPT:
++ Old age with thin skin
+- Deeply pigmented skin // من العوامل
+- Inherited tendency // من العوامل
+- Elevated growth factor // من العوامل
+- Skin over the sternum and shoulders // من الأماكن المعروفة
+= العوامل: growth factor, pigmented skin, inherited, والمثلث ==xiphisternum–shoulders==.
+Q M2 37 ~ A {mature} scar becomes paler and softer because of:
++ A reduction in fibroblasts and blood vessels
+- An increase in the number of blood vessels // يزيد اللون الأحمر
+- An increase in fibroblasts // يقل العدد
+- Loss of all collagen // الـ collagen يصبح أكثف
+- Growth of new skin glands // لا تنمو
+= الـ scar يصبح ==almost acellular== مع أقل vessels.
+E p5 | Wounds and scars | For each patient, select the SINGLE most likely diagnosis.
+o Atrophic scar // pale, flat, stretched
+o Compartment syndrome // pain on passive movement
+o Contracture // scar عبر joint
+o Hypertrophic scar // داخل حدود الجرح
+o Keloid // خارج حدود الجرح
+o Marjolin's ulcer // SCC في ulcer أو scar قديم
+o Necrotising fasciitis // pain شديد وcrepitus
+o Pressure sore // ضغط طويل
+i C2 41 ~ Four months after an operation, a scar across the skin tension lines is {thick and red, but it stays inside the incision}. = Hypertrophic scar ; ==Within the boundary== = hypertrophic.
+i C1 39 ~ A scar on the upper back is {pale, flat and stretched}, and it breaks easily. = Atrophic scar ; ==Pale, flat, stretched, easily traumatised== = atrophic.
+i C2 47 ~ After a burn, a scar in front of the elbow {prevents full extension}. = Contracture ; ==Scar crossing a flexion crease== = contracture.
+i C2 4 ~ A man with a closed tibial fracture cries when his {toes are moved passively}. = Compartment syndrome ; ==Pain on passive movement== = compartment syndrome.
+i C2 18 ~ An 82-year-old woman, {immobile for weeks}, has a black ulcer over the greater trochanter. = Pressure sore ; ==Prolonged pressure== على مكان عظمي = pressure sore.

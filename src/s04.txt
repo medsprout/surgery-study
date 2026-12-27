@@ -1,0 +1,296 @@
+@ s04 | Nutrition & Fluid Therapy | التغذية والسوائل | metab
+> 3 أجزاء: كيف نكتشف الـ malnutrition، ثم الـ IV fluids، ثم كم يحتاج المريض من energy and nitrogen.
+# p1 | Malnutrition والـ starvation والتقييم | 3-10
+## الـ malnutrition شائعة {3}
+- ==30%== من مرضى الـ GIT الجراحيين، وتصل إلى ==60%== مع البقاء الطويل في المستشفى.
+- كثيرًا ما ==لا يُنتبه لها==، وتزيد الـ complications والـ mortality.
+## الـ starvation {4}
+- ==Insulin منخفض وglucagon مرتفع==.
+- Hepatic glycogenolysis and gluconeogenesis، وprotein catabolism، وlipolysis، ثم ==adaptive ketogenesis==.
+- الـ ==resting energy expenditure يقل== حتى ==15–20 kcal/kg/day==.
+^ Starvation ; REE ينخفض ; ok ; الجسم يتأقلم ويوفر الطاقة.
+^ Injury ; REE يرتفع ; bad ; hypermetabolism، والجسم لا يتأقلم.
+## الـ laboratory tests {6}
+- ==لا يوجد test واحد== يشخص الـ malnutrition.
+- الـ ==albumin ليس مقياسًا للـ nutrition==. لكن أقل من ==30 g/L== يعني ==poor prognosis==.
+- الـ malnutrition تضعف الـ immunity: ==lymphocyte count== غير طبيعي، وضعف في الـ delayed hypersensitivity skin test.
+## الوزن {7-8}
+- أبسط طريقة: ==weight loss==.
+- فقدان غير مقصود ==أكثر من 10% خلال 6 months== = poor outcome.
+- ==BMI < 18.5== = nutritional impairment. ==BMI < 15== = hospital mortality عالية.
+- في الـ critically ill: تغير السوائل يجعل الـ weight والـ BMI ==unreliable==.
+## Anthropometry {9-10}
+- Skin fold thickness ← ==fat==. Mid-arm circumference ← ==muscle==.
+- الـ ==oedema== تفسد كل هذه القياسات.
+- لا تنسَ الـ history والـ examination.
+! Albumin = prognosis، وليس nutrition.
+=> أهم سؤال للمريض: كم نقص وزنك في آخر 6 أشهر؟
+N Malnutrition عند مرضى الـ GIT الجراحيين ; 30% (حتى 60%) ; 3
+N Weight loss خطير ; > 10% in 6 months ; 7
+N BMI يدل على nutritional impairment ; < 18.5 ; 7
+N BMI مع hospital mortality عالية ; < 15 ; 7
+N Albumin يدل على poor prognosis ; < 30 g/L ; 6
+N REE في الـ starvation ; 15–20 kcal/kg/day ; 4
+Q C2 7 ~ A 60-year-old man's weight falls {from 80 kg to 70 kg in five months} without trying. His BMI is 23. What does this indicate?
++ A significant predictor of poor surgical outcome
+- Normal weight variation with no significance // الفقدان 12.5%، وهو أكثر من 10%
+- Adequate nutrition because BMI is above 18.5 // الـ weight loss مهم حتى لو كان الـ BMI طبيعيًا
+- Fluid loss that needs only saline // خمسة أشهر، وليست أيامًا
+- A finding that matters only if albumin is low // الـ albumin ليس مقياسًا للـ nutrition
+= 10/80 = 12.5%. أكثر من ==10% خلال 6 months== = poor outcome.
+Q C2 6 ~ A 48-year-old woman with sepsis has a serum {albumin of 24 g/L}. The best interpretation of this result is:
++ It indicates a poor prognosis
+- It confirms severe malnutrition // الـ albumin ليس مقياسًا للـ nutrition
+- It is a normal value // أقل من 30 g/L
+- It shows adequate protein intake // لا يعكس الـ intake
+- It proves primary liver disease // ينخفض في الـ sepsis أيضًا
+= ==Albumin < 30 g/L = poor prognosis==، ولا يشخص الـ malnutrition.
+Q M2 4 ~ Which hormonal pattern is typical of {simple starvation}?
++ Low insulin and high glucagon
+- High insulin and low glucagon // نمط ما بعد الأكل
+- High insulin and high cortisol // أقرب إلى الـ injury
+- Low insulin and low glucagon // الـ glucagon يرتفع
+- High insulin and high glucagon // الـ insulin ينخفض
+= ==Low insulin + high glucagon== ← glycogenolysis, gluconeogenesis, lipolysis.
+Q M2 4 ~ During prolonged starvation, resting energy expenditure:
++ Falls to about 15–20 kcal/kg/day
+- Rises to about 40 kcal/kg/day // لا يرتفع في الـ starvation
+- Remains exactly unchanged // الجسم يتأقلم
+- Falls to about 2 kcal/kg/day // رقم غير واقعي
+- Rises by 15–25% // هذا في الـ trauma
+= الجسم يوفر الطاقة: ==15–20 kcal/kg/day==.
+Q C2 8 ~ A critically ill man receives large volumes of fluid and becomes {oedematous}. Which statement about his nutritional assessment is correct?
++ Body weight and BMI are unreliable
+- BMI is the most accurate measure // السوائل ترفع الوزن
+- Skin fold thickness is unaffected // الـ oedema تفسدها
+- Weight gain means better nutrition // هو سائل، وليس tissue
+- Mid-arm circumference becomes more accurate // الـ oedema تفسدها
+= تغير السوائل والـ ==oedema== يجعل الوزن والـ BMI والـ anthropometry غير موثوقة.
+Q D2 9 ~ Measurement of {skin fold thickness} gives an indirect estimate of:
++ Energy (fat) stores
+- Protein stores of the liver // لا تُقاس بهذه الطريقة
+- Total body water // لا تقيسه
+- Bone density // لا تقيسها
+- Serum albumin // فحص دم
+= Skin fold ← ==fat = energy==. أما mid-arm circumference ← ==muscle = protein==.
+Q D1 7 ~ Which BMI is associated with significant {hospital mortality}?
++ Below 15
+- Below 18.5 // هذا يدل على nutritional impairment
+- 19–24 // طبيعي
+- 25–30 // زيادة وزن
+- Above 30 // obesity، وليست المقصودة هنا
+= ==BMI < 15==. لا تخلط بينه وبين 18.5.
+Q D2 3 ~ Among surgical patients with gastrointestinal disease and a {prolonged hospital stay}, the frequency of malnutrition may reach:
++ 60%
+- 5% // هذه نسبة الـ pressure sores
+- 10% // أقل من المذكور
+- 30% // هذه النسبة قبل البقاء الطويل
+- 95% // أعلى من المذكور
+= ==30%== عمومًا، وتصل إلى ==60%== مع البقاء الطويل.
+Q M2 6 ~ Which test may show the effect of malnutrition on {immune function}?
++ Skin test for delayed hypersensitivity
+- Serum creatinine // للـ renal function
+- Prothrombin time // للـ clotting
+- Blood glucose // ليس اختبار مناعة
+- Early morning urine specific gravity // للـ hydration
+= ==Lymphocyte count== و==delayed hypersensitivity skin test== يضطربان في الـ malnutrition.
+# p2 | IV fluids | 11-15
+## تركيب السوائل (mmol/L) {12}
+| السائل | Na | K | Ca | Cl | أخرى
+| ==Hartmann's== | 131 | 5 | 2 | 111 | ==Lactate 29==
+| ==Normal saline 0.9%== | ==154== | | | ==154== |
+| Dextrose saline (4% + 0.18%) | 30 | | | 30 |
+| Gelofusine | 150 | <1 | | 150 | Gelatin 4%
+| Haemacel | 145 | 5.1 | 6.26 | 145 | Polygelin 75 g/L
+| Hetastarch | | | | | Hydroxyethyl starch 6%
+- Crystalloids: Hartmann's, saline, dextrose saline. ==Colloids==: Gelofusine, Haemacel, Hetastarch.
+## الـ maintenance {13}
+تُحسب من ==insensible + obligatory losses==، ثم تُعدّل حسب المريض.
+## كيف نقيّم؟ {14}
+- ==PR, BP, CVP==.
+- Hydration: skin turgor, urine output, ==specific gravity==.
+- Electrolytes and ==haematocrit==.
+- الـ losses ونوعها: vomiting, ileus, diarrhoea, sweating, burns.
+## التعويض {15}
+- نحسب أيضًا الـ losses المتوقعة: drains, fistulae, NG tube.
+- أغلب الـ ==intestinal losses== تُعوض بـ ==normal saline + supplemental potassium==.
+! Intestinal losses ← normal saline + K. Hartmann's هو الوحيد هنا الذي يحتوي على lactate.
+=> قيّم المريض، احسب ما فقده، ثم اختر السائل الأقرب إلى تركيب الفقد.
+N Na في الـ normal saline ; 154 mmol/L ; 12
+N Na في الـ Hartmann's ; 131 mmol/L ; 12
+N Lactate في الـ Hartmann's ; 29 mmol/L ; 12
+N Na في الـ dextrose saline (0.18%) ; 30 mmol/L ; 12
+Q C2 15 ~ A 38-year-old woman has a high-output {small bowel fistula}. Which fluid is the most suitable replacement for these losses?
++ Normal saline with added potassium
+- 5% dextrose alone // بلا sodium ولا potassium
+- Dextrose saline alone // الـ sodium فيه 30 فقط
+- Hetastarch 6% with added glucose // colloid، ولا يعوض الـ electrolytes المفقودة
+- Gelofusine // colloid، والـ potassium فيه أقل من 1
+= السلايد: ==normal saline containing supplemental potassium== لأغلب الـ intestinal losses.
+Q D1 12 ~ Which intravenous fluid contains {lactate}?
++ Hartmann's solution
+- 0.9% normal saline // sodium and chloride فقط
+- Dextrose saline // dextrose مع القليل من NaCl
+- Gelofusine // gelatin
+- Hetastarch // starch
+= ==Hartmann's==: lactate 29، مع K 5 وCa 2.
+Q D2 12 ~ The sodium concentration of {0.9% normal saline} is:
++ 154 mmol/L
+- 30 mmol/L // dextrose saline
+- 111 mmol/L // chloride في Hartmann's
+- 131 mmol/L // sodium في Hartmann's
+- 145 mmol/L // sodium في Haemacel
+= ==Na 154 and Cl 154==.
+Q D2 12 ~ Which of the following is a {colloid}?
++ Gelofusine
+- Hartmann's solution // crystalloid
+- 0.9% saline // crystalloid
+- Dextrose saline // crystalloid
+- 0.18% saline with 4% dextrose // crystalloid، وهو نفسه dextrose saline
+= ==Gelofusine== (gelatin 4%) colloid. وكذلك Haemacel وHetastarch.
+Q D2 13 ~ {Maintenance} fluid requirements are estimated from:
++ Insensible and obligatory losses
+- Drain and fistula losses only // هذه replacement، وليست maintenance
+- Blood loss during surgery // تُعوض منفصلة
+- Serum albumin and BMI // للـ nutrition
+- Daily nitrogen excretion // للـ protein
+= ==Insensible + obligatory losses==.
+Q C2 14 ~ A patient with prolonged {vomiting} is assessed for fluid therapy. Which finding best helps to assess {hydration}?
++ Skin turgor and urine specific gravity
+- Skin fold thickness // للـ fat
+- Mid-arm circumference and grip strength // للـ muscle
+- Serum triglycerides // لمتابعة الـ feeding
+- Vitamin B12 level // لا علاقة له بالـ hydration
+= ==Skin turgor, urine output and specific gravity== تدل على الـ hydration.
+Q X2 14 ~ Assessment before prescribing IV fluids includes all of the following, EXCEPT:
++ Skin test for delayed hypersensitivity
+- Pulse rate, blood pressure and CVP // جزء من التقييم
+- Haematocrit and serum electrolytes // جزء من التقييم
+- Estimation of vomiting and drain losses // جزء من التقييم
+- Urine output // جزء من التقييم
+= الـ ==skin test== لتقييم الـ immunity في الـ malnutrition.
+# p3 | Requirements والمتابعة | 16-27
+## الفكرة {17-19}
+- نزن المريض أولًا، ثم نحسب الـ energy والـ protein.
+- ==Overfeeding== هو أشيع سبب للـ complications، سواء enteral أو parenteral.
+%tool need
+## الأرقام الأساسية {21-25}
+| الحاجة | الكمية
+| ==Energy== (stable) | ==20–30 kcal/kg/day==
+| ==Glucose== للـ CNS | ==2 g/kg/day==
+| ==Nitrogen== بلا stress | ==0.10–0.15 g/kg/day==
+| ==Nitrogen== hypermetabolic | ==0.20–0.25 g/kg/day==
+| Vitamin C بعد العملية | ==60–80 mg/day==
+## الـ fat {22-23}
+- Essential fatty acids: ==linoleic and linolenic==، لأن الجسم لا يصنعهما.
+- ==1 litre emulsion per week== (soybean or sunflower) تمنع النقص.
+- الطاقة = ==glucose + fat معًا== (dual energy): أقل metabolic complications، وأقل ==fluid retention==، وأقل ==CO2 production==.
+## Vitamins and minerals {25-27}
+- ==B and C==: coenzymes للـ collagen والـ wound healing.
+- ==B12==: بعد intestinal resection أو gastric surgery أو مع alcohol dependence.
+- ==A, D, E, K==: امتصاصها يقل في الـ steatorrhoea وغياب الـ bile.
+- ==Na, K, phosphate==: تُفقد في الـ diarrhoea، ونقيسها يوميًا.
+- ==Mg, zinc, iron==: تنخفض مع الالتهاب.
+## المتابعة {20}
+| متى | ماذا نقيس
+| ==Daily== | Weight, fluid balance, FBC, urea and electrolytes, ==glucose==, temperature
+| ==Weekly== | Ca, Mg, zinc, phosphate, ==plasma proteins==, LFT and clotting, thiamine, acid–base, triglycerides
+| ==Fortnightly== | ==B12, folate, iron==, lactate, trace elements
+=> Energy 20–30، nitrogen 0.10–0.15 ويرتفع إلى 0.20–0.25 مع الـ hypermetabolism. الخطر الأكبر هو overfeeding.
+N Energy لمريض stable ; 20–30 kcal/kg/day ; 21
+N Glucose للـ CNS ; 2 g/kg/day ; 21
+N Nitrogen بلا metabolic stress ; 0.10–0.15 g/kg/day ; 24
+N Nitrogen لمريض hypermetabolic ; 0.20–0.25 g/kg/day ; 24
+N Vitamin C بعد العملية ; 60–80 mg/day ; 25
+N Fat emulsion لمنع نقص الـ essential fatty acids ; 1 L per week ; 22
+Q C2 21 ~ What is the approximate daily {energy} requirement of a {stable 60 kg} patient?
++ 1200–1800 kcal
+- 300–600 kcal // أقل بكثير
+- 600–900 kcal // يعادل 10–15 kcal/kg
+- 2400–3000 kcal // يعادل 40–50 kcal/kg
+- 3600–4000 kcal // overfeeding
+= ==20–30 kcal/kg × 60 = 1200–1800 kcal/day==.
+Q C3 24 ~ A 70 kg man with severe sepsis is {hypermetabolic}. His daily {nitrogen} requirement is about:
++ 14–17.5 g
+- 1.4–1.75 g // عشر الصحيح
+- 7–10.5 g // هذه لمريض بلا metabolic stress
+- 20–30 g // أعلى من المذكور
+- 70–100 g // هذا مقدار الـ protein في الأكل العادي
+= ==0.20–0.25 × 70 = 14–17.5 g==. بلا stress تكون 7–10.5 g.
+Q M2 23 ~ In parenteral nutrition, giving energy as a {mixture of glucose and fat} rather than glucose alone reduces:
++ Fluid retention and carbon dioxide production
+- The need for amino acids and trace elements // تبقى ضرورية
+- The need for monitoring // المتابعة ضرورية دائمًا
+- The risk of pneumothorax // يتعلق بالـ line
+- Essential fatty acid supply // الـ fat يزيدها
+= ==Dual energy==: metabolic complications أقل، وfluid retention أقل، وCO2 أقل.
+Q D1 22 ~ Which fatty acids are considered {essential}?
++ Linoleic and linolenic acids
+- Palmitic and stearic acids // saturated، ويصنعها الجسم
+- Oleic and palmitic acids // يصنعها الجسم
+- Butyric and acetic acids // short-chain، من الـ colon
+- Stearic and oleic acids // يصنعها الجسم
+= ==Linoleic and linolenic== لا يصنعهما الجسم.
+Q D2 19 ~ What is the {most common cause of complications} during artificial nutrition, whichever route is used?
++ Overfeeding
+- Underfeeding // أقل شيوعًا كسبب
+- Vitamin C excess // ليس شائعًا
+- Allergy to fat emulsion // ممكن، لكنه نادر
+- Tube blockage // خاص بالـ enteral
+= ==Overfeeding== في الـ enteral والـ parenteral معًا.
+Q C2 26 ~ A 55-year-old man with obstructive jaundice has {no bile in the intestine}. Absorption of which vitamin is most likely reduced?
++ Vitamin K
+- Vitamin B1 // water-soluble
+- Vitamin B12 // يحتاج إلى الـ ileum
+- Vitamin C // water-soluble
+- Folic acid // water-soluble
+= غياب الـ bile ← نقص امتصاص ==A, D, E, K==.
+Q C2 25 ~ Which vitamins act as {coenzymes in collagen formation} and wound healing?
++ B and C
+- A and D // fat-soluble، ولم تُذكر لهذا الدور
+- E and K // fat-soluble، ولم تُذكر لهذا الدور
+- D and K // للـ bone والـ clotting
+- A and E // لم تُذكر لهذا الدور في المحاضرة
+= ==Water-soluble vitamins B and C==. وحاجة الـ C بعد العملية 60–80 mg/day.
+Q D2 20 ~ In a patient on a feeding regimen, which test should be done {daily}?
++ Blood glucose
+- Serum vitamin B12 // كل أسبوعين
+- Serum iron // كل أسبوعين
+- Plasma proteins // كل أسبوع
+- Triglycerides // كل أسبوع
+= يوميًا: weight, fluid balance, FBC, U&E, ==glucose==, temperature.
+Q D2 20 ~ How often should serum {B12, folate and iron} be measured during artificial feeding?
++ Every two weeks
+- Every day // للـ glucose والـ electrolytes
+- Every week // للـ LFT والـ proteins والـ Ca, Mg
+- Every three months // متأخر جدًا
+- Only once at the start // المتابعة مستمرة
+= ==Fortnightly==: B12, folate, iron, lactate, trace elements.
+Q D2 21 ~ The obligatory daily {glucose} requirement of the CNS and some haematopoietic cells is about:
++ 2 g/kg
+- 0.2 g/kg // هذا أقرب إلى رقم الـ nitrogen
+- 10 g/kg // أعلى من المذكور
+- 20 g/kg // رقم الـ energy بالـ kcal
+- 30 g/kg // رقم الـ energy بالـ kcal
+= ==2 g/kg/day==. لرجل 70 kg تساوي 140 g.
+Q C2 27 ~ A patient with severe {diarrhoea} is on enteral feeding. Which electrolytes need {daily} monitoring and replacement?
++ Sodium, potassium and phosphate
+- Zinc, copper, selenium and manganese // كل أسبوعين
+- Calcium, zinc and iron // ليست المذكورة للفحص اليومي
+- Magnesium, iron and folate // ليست المذكورة للفحص اليومي
+- Lactate, iron and thiamine // ليست electrolytes
+= ==Na, K and phosphate== تُفقد بكثرة في الـ diarrhoea.
+E p3 | Nutrients | For each patient, select the SINGLE most relevant nutrient.
+o Essential fatty acids // linoleic and linolenic
+o Fat-soluble vitamins // A, D, E, K
+o Glucose // وقود الـ CNS
+o Iron // ينخفض مع الالتهاب
+o Nitrogen // يعبر عن الـ protein
+o Potassium // يُفقد مع الـ intestinal losses
+o Vitamin B12 // يُمتص في الـ ileum
+o Vitamin C // للـ collagen والـ wound healing
+i C1 26 ~ A 44-year-old man had his {terminal ileum resected} two years ago and now has anaemia. = Vitamin B12 ; الـ ==B12== يُمتص في الـ ileum، ويحتاج المريض إلى تعويضه بعد الـ resection.
+i C2 25 ~ A surgeon prescribes {60–80 mg/day} of a water-soluble vitamin to support collagen formation after surgery. = Vitamin C ; ==Vitamin C== يعمل coenzyme في صنع الـ collagen.
+i C2 22 ~ A patient on long-term parenteral nutrition receives {one litre of soybean emulsion each week}. = Essential fatty acids ; ==1 L per week== تمنع نقص الـ linoleic acid.
+i C2 24 ~ A burned patient's need for this rises from 0.15 to {0.25 g/kg/day}. = Nitrogen ; الـ ==nitrogen== يزيد من 0.10–0.15 إلى 0.20–0.25 في الـ hypermetabolism.
+i C2 26 ~ A patient with {steatorrhoea} bruises easily and has weak bones. = Fat-soluble vitamins ; الـ ==steatorrhoea== تقلل امتصاص A, D, E, K.

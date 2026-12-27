@@ -1,0 +1,495 @@
+@ s10 | Skin & Subcutaneous Tissue | من الـ impetigo إلى الـ melanoma | skin
+> 5 أجزاء: وظائف الـ skin والـ benign lesions، ثم الالتهابات، ثم BCC، ثم SCC، ثم melanoma.
+# p1 | وظائف الـ skin والـ benign lesions | 3-12, 24-26
+## وظائف الـ skin {3}
+- ==Barrier== ضد trauma, radiation, pathogens.
+- ==Temperature and water== homeostasis.
+- ==Excretion==: urea, NaCl, potassium, water.
+- Endocrine and metabolic، و==sensory==: pain, pressure, movement.
+- الـ ==skin graft==: split thickness أو full thickness.
+## Sinus: القاعدة العملية {4-6}
+- Probe بلطف لمعرفة الاتجاه والعمق وعدد الـ tracts.
+- ==Biopsy من الـ wall دائمًا== لاستبعاد malignancy أو specific infection.
+- العلاج = ==إزالة السبب==.
+## Fistula: أمثلة {8}
+| Congenital | Acquired
+| ==Tracheo-oesophageal== | ==Fistula-in-ano==
+| ==Branchial== | Enterocutaneous (==Crohn's==, anastomotic leak)
+| | ==AV fistula==: traumatic or for haemodialysis
+## أسباب الـ ulcer: VATIMAN {12}
+==V==enous، ==A==rterial، ==T==rauma، ==I==nfection، ==M==etabolic، ==A==utoimmune، ==N==eoplasia.
+- Metabolic: diabetes (necrobiosis), pyoderma gangrenosum. Trauma: insect bites, frostbite, radiation.
+## Epidermal (sebaceous) cyst {24}
+- مبطن بـ ==true stratified squamous epithelium== من الـ ==infundibulum of hair follicle==.
+- على الـ scalp, face and trunk. ==ثابت في الجلد== وله ==central punctum==.
+- إذا كان infected: ==incision and drainage أولًا==، ثم نزيله لاحقًا.
+## بقع زرقاء {26}
+^ Mongolian spot ; disappears ; ok ; blue-grey macule على الـ ==sacrum==، congenital، ويختفي قبل ==7 years==.
+^ Blue naevus ; benign ; n ; على الـ ==extremities and face==، وأشيع في الأطفال ==4 مرات==.
+=> كيس ثابت في الجلد وله punctum = epidermal cyst.
+N الـ Mongolian spot يختفي قبل عمر ; 7 years ; 26
+Q C2 24 ~ A man has a smooth scalp swelling. It is {fixed to the skin} and has a {central punctum}. The most likely diagnosis is:
++ Epidermal (sebaceous) cyst
+- Lipoma // ليس ثابتًا في الجلد وبلا punctum
+- Cystic hygroma of the scalp // في الـ neck، وlymphatic
+- Blue naevus // بقعة ملونة
+- Keloid // بعد scar
+= ==Fixed to the skin + punctum== = sebaceous cyst.
+Q C2 24 ~ An epidermal cyst is {red, hot and full of pus}. What is the correct management?
++ Incise and drain now, then remove it later
+- Excise it completely now with its capsule // الالتهاب يجعل الإزالة صعبة
+- Leave it without treatment // infected
+- Give steroids only // تزيد الـ infection
+- Radiotherapy // ليست للـ cyst
+= ==I and D أولًا==، ثم excision بعد زوال الـ inflammation.
+Q D2 24 ~ Epidermal cysts are lined by epithelium derived from the:
++ Infundibulum of the hair follicle
+- Duct of the eccrine sweat gland // ليس المصدر
+- Sebaceous gland acini // الاسم الشائع مضلل
+- Melanocytes // تسبب naevus
+- Thyroglossal duct // cyst في الـ neck
+= ==Infundibulum of the hair follicle==، رغم أن الاسم الشائع "sebaceous".
+Q C1 26 ~ A newborn has a {blue-grey macule over the sacrum}. What should the parents be told?
++ It disappears by the age of 7 years
+- It needs urgent excision // benign
+- It will become melanoma // لا
+- It is a sign of child abuse // هي congenital
+- It lasts for life // تختفي
+= ==Mongolian spot==: يزداد أولًا ثم يختفي قبل ==7 years==.
+Q M2 6 ~ Why should a {biopsy} always be taken from the wall of a sinus?
++ To exclude malignancy or specific infection
+- To close the opening of the sinus early // لا تغلقه
+- To measure its depth // الـ probe للعمق
+- To improve drainage // ليس هدفها
+- To confirm the blood group // لا علاقة لها
+= ==Exclude malignancy or specific infection==.
+Q D2 8 ~ Which of the following is a {congenital} fistula?
++ Tracheo-oesophageal fistula
+- Fistula-in-ano // acquired
+- Enterocutaneous fistula in Crohn's disease // acquired
+- AV fistula for haemodialysis // iatrogenic
+- Postoperative anastomotic fistula // acquired
+= Congenital: ==tracheo-oesophageal and branchial==.
+Q D2 12 ~ In the mnemonic {VATIMAN} for causes of ulcers, the letter {M} stands for:
++ Metabolic disorders
+- Malignancy // تحت N (neoplasia)
+- Malnutrition // ليست المقصودة
+- Mechanical pressure // تحت T (trauma)
+- Medication // ليست المقصودة
+= ==M = metabolic==: diabetes, pyoderma gangrenosum.
+Q X1 3 ~ Functions of the {skin} include all of the following, EXCEPT:
++ Production of red blood cells
+- Temperature regulation // وظيفة
+- Sensation of pain and pressure // وظيفة
+- Excretion of urea and water // وظيفة
+- Barrier to pathogens // وظيفة
+= الـ RBCs تُصنع في الـ ==bone marrow==.
+# p2 | الالتهابات والـ skin infections | 13-22
+## Hidradenitis suppurativa {13}
+- ==Axillae and groins==، لأن فيها ==apocrine glands==.
+- النساء ==4 مرات== أكثر. مرتبط بـ ==obesity and smoking==.
+- الآلية: ==follicular occlusion== ← folliculitis ← infection (Staph. aureus, P. acnes).
+- Nodules مؤلمة ← discharge ← sinus tracts and scarring.
+- العلاج: antiseptic soap, antibiotics, ==anti-androgens==، ثم radical excision.
+## Pyoderma gangrenosum {15}
+- ==Purple undermined edges==.
+- بسبب ==immunological reactivity==: ==IBD==, rheumatoid arthritis, lymphoma, Wegener's.
+- يستجيب للـ ==steroids==، لا للـ surgery.
+## القاعدة العامة {17}
+^ Non-necrotising ; antibiotics ; ok ; تكفي غالبًا broad-spectrum antibiotics.
+^ Necrotising ; surgery + antibiotics ; bad ; تحتاج إلى debridement.
+## قارن بين الثلاثة {18-22}
+| | Impetigo | Erysipelas | Necrotising fasciitis
+| العمق | Superficial skin | ==Superficial lymphatics== | Fascia
+| الـ organism | Staph, strep | ==Streptococcus== | ==Polymicrobial==
+| العلامة | ==Honey-coloured crust== | ==Sharply demarcated==, face | ==Septic shock== سريع
+| من؟ | ==Children==، وhighly infectious | Broken skin | 80% بعد trauma أو infection
+| العلاج | Washing + topical، وoral إذا strep | Swab ثم antibiotics | ==Resuscitation + debridement==
+- الـ mortality في الـ necrotizing fasciitis: ==30–50%==.
+=> Honey crust = impetigo. Sharp edge on face = erysipelas. Purple edge + IBD = pyoderma.
+N Mortality في الـ necrotizing fasciitis ; 30–50% ; 22
+N Hidradenitis: نسبة النساء إلى الرجال ; 4 : 1 ; 13
+Q C1 18 ~ A 5-year-old child has blisters around the mouth that {rupture and form honey-coloured crusts}. Other children in the class are affected. The diagnosis is:
++ Impetigo
+- Erysipelas // حدود واضحة بلا crust
+- Hidradenitis suppurativa // في الـ axilla للبالغين
+- Pyoderma gangrenosum // ulcer بحافة purple
+- Epidermal cyst // swelling له punctum
+= ==Honey-coloured crust + highly infectious + child==.
+Q C2 20 ~ A man has a {sharply demarcated}, red, oedematous area on the {face} after a small scratch, with fever. The most likely organism is:
++ Streptococcus
+- Pseudomonas // blue-green pus
+- Clostridium // gas gangrene
+- Mycobacterium tuberculosis // chronic undermined ulcer
+- HPV 16 // SCC
+= ==Erysipelas== = streptococcal infection للـ superficial lymphatics.
+Q C2 15 ~ A 40-year-old woman with {ulcerative colitis} has a painful leg ulcer with {purple undermined edges}. What is the treatment of choice?
++ Steroids
+- Wide surgical debridement // قد يزيد الـ ulcer، والمرض immunological
+- Anti-tuberculous drugs // ليس TB
+- Radiotherapy // ليس cancer
+- Topical 5-fluorouracil // للـ superficial BCC
+= ==Pyoderma gangrenosum generally responds to steroids==.
+Q M2 13 ~ The {first event} in the development of hidradenitis suppurativa is:
++ Follicular occlusion
+- Bacterial toxin release // يأتي لاحقًا
+- Venous thrombosis // ليست الآلية
+- Malignant change // ليست الآلية
+- Immune complex deposition // ليست الآلية
+= ==Follicular occlusion ← folliculitis ← secondary infection==.
+Q X2 13 ~ Hidradenitis suppurativa is associated with all of the following, EXCEPT:
++ Male sex
+- Smoking // من العوامل
+- Obesity // من العوامل
+- Skin with apocrine glands // المكان المعروف
+- Staphylococcus aureus infection // infection ثانوية
+= ==النساء 4 مرات أكثر==.
+Q C3 22 ~ A diabetic man has a leg infection that {progresses to septic shock within hours}. What is the correct sequence of care?
++ Resuscitation, antibiotics and urgent debridement
+- Oral antibiotics and review after 48 hours // تأخير قاتل
+- Steroids and elevation // ليست للـ NF
+- Topical antiseptic and dressings // لا تكفي
+- MRI next week // تأخير قاتل
+= ==Surgical emergency==: resuscitation, antibiotics, debridement.
+Q D2 22 ~ The {mortality} of necrotizing fasciitis is about:
++ 30–50%
+- 1–2% // أقل بكثير
+- 5–10% // أقل من المذكور
+- 80% // هذه نسبة وجود trauma أو infection سابقة
+- 95% // أعلى من المذكور
+= ==Mortality 30–50%==. أما 80% فهي نسبة من لديهم trauma أو infection سابقة.
+Q D2 17 ~ {Non-necrotising} spreading skin infections usually respond to:
++ Broad-spectrum antibiotics
+- Radical surgical excision // للـ necrotising
+- Steroids // للـ pyoderma
+- Cryotherapy // للـ superficial BCC
+- Anti-androgens // للـ hidradenitis
+= ==Antibiotics== تكفي عادةً. الـ necrotising يحتاج إلى debridement أيضًا.
+Q D2 18 ~ In impetigo, {broad-spectrum oral antibiotics} are added when:
++ Streptococcal infection is implicated
+- The child is above 3 years // ليس العامل
+- The crust is yellow // الوصف المعتاد
+- The lesion is on the face of a child // مكان شائع
+- The mother asks for them // ليس indication
+= الأساس topical anti-staphylococcal، والـ oral إذا كان ==streptococcal==.
+Q D2 15 ~ Pyoderma gangrenosum may be secondary to all these conditions. Which one is an {inflammatory bowel-related} association?
++ Crohn's disease
+- Rheumatoid arthritis // association، لكنها joint disease
+- Non-Hodgkin's lymphoma // association، لكنها lymphoma
+- Wegener's granulomatosis // association، لكنها vasculitis
+- Leprosy // ليست association مذكورة
+= ==Inflammatory bowel disease==: Crohn's disease أو ulcerative colitis.
+# p3 | Basal cell carcinoma | 27-29
+## ما هو؟ {27}
+- Slow-growing و==locally invasive==. من خلايا الـ ==basal epidermis and hair follicles==.
+- ==90%== على الـ face فوق خط من ==lobe of ear إلى corner of mouth==.
+- أقوى عامل: ==UV radiation==. عوامل أخرى: ==arsenic==, coal tar, aromatic hydrocarbons, genetic syndromes.
+- أغلبهم white-skinned، بين ==40–80 years (95%)==، والرجال أكثر.
+## High-risk أم low-risk؟ {29}
+High-risk إذا كان:
+- ==> 2 cm==.
+- قرب ==eye, nose or ear==.
+- ==Ill-defined margins==.
+- ==Recurrent== أو مع ==immunosuppression==.
+## العلاج {29}
+- Superficial: ==5-fluorouracil== topical أو ==cryotherapy==.
+- الـ excision يجب أن تكون ==complete==:
+^ Gross involvement ; 67% ; bad ; نسبة الرجوع إذا بقي tumour يُرى بالعين.
+^ Microscopic ; 33% ; warn ; نسبة الرجوع خلال 2 years إذا بقي tumour تحت الـ microscope.
+=> BCC يأكل مكانه ولا ينتشر غالبًا. المهم إزالة كاملة.
+N BCC high-risk إذا كان الحجم ; > 2 cm ; 29
+N Recurrence بعد gross margin involvement ; 67% ; 29
+N Recurrence بعد microscopic involvement ; 33% in 2 years ; 29
+N BCC على الـ face ; 90% ; 27
+Q C2 27 ~ A 70-year-old farmer has a slowly growing pearly lesion {beside his nose}. Which factor is the {strongest} predisposing factor?
++ Ultraviolet radiation
+- HPV infection // مع الـ SCC
+- Exposure to arsenic salts // عامل، لكنه أضعف
+- Smoking // لم يُذكر
+- Coal tar // عامل، لكنه أضعف
+= ==UVR== هو أقوى عامل للـ BCC.
+Q D2 27 ~ About {90%} of BCCs are found on the face above a line drawn from the:
++ Lobe of the ear to the corner of the mouth
+- Tip of the nose to the chin // ليس الخط المذكور
+- Lateral canthus to the chin // ليس الخط المذكور
+- Tragus to the angle of the jaw // ليس الخط المذكور
+- Hairline to the eyebrow // ليس الخط المذكور
+= الخط: ==lobe of the ear ← corner of the mouth==.
+Q C2 29 ~ Which basal cell carcinoma is considered {high risk}?
++ A 1 cm recurrent lesion near the eye
+- A 1 cm well-defined lesion on the back // low-risk
+- A 0.5 cm primary lesion on the arm // low-risk
+- A 1.5 cm well-defined lesion on the trunk // أقل من 2 cm
+- A superficial lesion on the shoulder // low-risk
+= ==Near the eye + recurrent== = high risk، حتى لو كان صغيرًا.
+Q D2 29 ~ If the margins of an excised BCC are {grossly involved}, the recurrence rate is about:
++ 67%
+- 5% // أقل بكثير
+- 15% // هذه metastasis للـ SCC أعمق من 6 mm
+- 33% // للـ microscopic involvement
+- 90% // نسبة الـ BCC على الـ face
+= ==Gross 67%==، و==microscopic 33%==.
+Q C2 29 ~ A 60-year-old man has a {superficial} BCC on the trunk and refuses surgery. Which treatment can be used?
++ Topical 5-fluorouracil
+- Oral antibiotics // ليس infection
+- Intralesional steroid // للـ keloid
+- Cholestyramine // يربط الـ bile salts
+- Anti-androgens // للـ hidradenitis
+= ==Topical 5-FU or cryotherapy== للـ superficial tumours.
+Q D2 27 ~ Which statement best describes the {behaviour} of BCC?
++ Slow growth with local invasion
+- Rapid growth with early lung metastasis // ليس سلوك الـ BCC
+- Rapid spread to regional nodes // الـ nodes غير متضخمة
+- Complete regression without treatment // لا يختفي
+- Growth only in scars // هذا Marjolin's ulcer
+= ==Slow-growing, locally invasive==.
+Q X2 27 ~ Predisposing factors for BCC include all of the following, EXCEPT:
++ Dark skin colour
+- Ultraviolet radiation // العامل الأقوى
+- Arsenical compounds // عامل
+- Coal tar // عامل
+- Genetic skin cancer syndromes // عامل
+= ==White-skinned people almost exclusively==.
+Q D2 27 ~ Most BCCs (95%) occur in which {age} group?
++ 40–80 years
+- 0–10 years // نادر
+- 10–20 years // نادر
+- 20–39 years // هذا عمر شائع للـ melanoma
+- Above 90 years only // ليس المذكور
+= ==95% بين 40 و80 years==، والرجال أكثر.
+# p4 | Squamous cell carcinoma | 30-34
+## من يصاب؟ {30}
+- الثاني بعد الـ BCC، و==أقل منه 4 مرات==. كبار السن، والرجال مرتان أكثر.
+- ==Cumulative sun exposure==.
+- ==Chronic inflammation==: scars, burns, sinus tracts, osteomyelitis ← ==Marjolin's ulcer==.
+- ==Immunosuppression== (organ transplant)، ==HPV 5 and 16==، arsenic, tar.
+## Staging {31}
+| T | الحجم
+| ==T1== | < 2 cm
+| ==T2== | 2–5 cm
+| ==T3== | > 5 cm
+| ==T4== | ==Muscle or bone== invasion
+| Stage | المعنى
+| I | T1 N0 M0
+| II | T2–3 N0 M0
+| ==III== | T4 N0، أو ==any N1==
+| ==IV== | ==M1==
+## Prognosis أسوأ إذا {33-34}
+- ==Depth==: أقل من ==2 mm== metastasis نادرة. أكثر من ==6 mm== ← ==15%==.
+- الحجم ==> 2 cm==، والـ ==Broder's grade== عالٍ.
+- المكان: ==lips and ears==، والـ extremities أسوأ من الـ trunk.
+- نشأ في ==burn scar, chronic ulcer, osteomyelitis== أو irradiated skin.
+- ==Immunosuppression==.
+## العلاج والمتابعة {34}
+^ < 2 cm ; 4 mm margin ; ok ; هامش أمان صغير.
+^ > 2 cm ; 1 cm margin ; bad ; هامش أمان أكبر.
+- ==95%== من الـ recurrence والـ metastases خلال ==5 years==، فالمتابعة ==5 years==.
+? 2 cm هو الرقم الذي يغير القرار: T، والـ prognosis، والـ margin.
+=> SCC: احفظ 2 cm، و4 mm، و1 cm، و5 years.
+N SCC أقل من 2 cm: clearance margin ; 4 mm ; 34
+N SCC أكبر من 2 cm: clearance margin ; 1 cm ; 34
+N مدة متابعة الـ SCC ; 5 years ; 34
+N SCC أعمق من 6 mm: metastasis ; 15% ; 33
+N SCC مع metastasis نادرة إذا كان العمق ; < 2 mm ; 33
+Q C2 34 ~ A 66-year-old man has a {1.3 cm} squamous cell carcinoma on the forearm. What clearance margin is recommended?
++ 4 mm
+- 1 mm // أقل من المطلوب
+- 1 cm // إذا كان أكبر من 2 cm
+- 2 cm // للـ melanoma الأعمق من 1 mm
+- 5 cm // أكبر من اللازم
+= ==< 2 cm ← 4 mm==.
+Q C2 31 ~ An SCC of the leg measures 3 cm and has {invaded the tibia}. There are no nodes or metastases. The {T stage} is:
++ T4
+- T1 // أقل من 2 cm
+- T2 // حسب الحجم فقط، لكن الـ bone invasion أهم
+- T3 // أكثر من 5 cm بلا bone invasion
+- Tis // in situ
+= ==Muscle or bony invasion = T4== مهما كان الحجم.
+Q C3 31 ~ An SCC is 1.5 cm (T1) with {one involved regional node} and no distant metastases. The {stage} is:
++ Stage III
+- Stage I // يحتاج إلى N0
+- Stage II // T2–3 مع N0
+- Stage IV // يحتاج إلى M1
+- Stage 0 // in situ
+= ==Any T + N1 + M0 = stage III==.
+Q C2 30 ~ A {kidney transplant} recipient develops several skin SCCs. The most important predisposing factor is:
++ Immunosuppression
+- Obesity // ليست عاملًا مذكورًا
+- Hypothyroidism // ليس عاملًا مذكورًا
+- Vitamin C deficiency // ليس عاملًا مذكورًا
+- Blood transfusion // ليس عاملًا مذكورًا
+= ==Organ-transplant recipients== لديهم immunosuppression.
+Q D2 33 ~ An SCC deeper than {6 mm} has metastasised in about what percentage of cases?
++ 15%
+- 1% // أقل من المذكور
+- 33% // recurrence للـ BCC
+- 67% // recurrence للـ BCC
+- 95% // نسبة الـ recurrence خلال 5 years
+= ==> 6 mm ← 15%==، و< 2 mm نادر جدًا.
+Q D2 34 ~ Follow-up of SCC beyond {5 years} is not indicated because:
++ 95% of recurrences and regional metastases occur within 5 years
+- All patients with recurrence die within the first two years // غير صحيح
+- SCC never recurs // قد يرجع
+- The scar becomes too strong // لا علاقة له
+- Biopsy is impossible after that // غير صحيح
+= ==95% within 5 years==.
+Q X2 33 ~ {Poor} prognostic factors of SCC include all of the following, EXCEPT:
++ Site on the trunk
+- Origin in a burn scar // أسوأ
+- Diameter above 2 cm // أسوأ
+- High Broder's grade // أسوأ
+- Site on the ear // recurrence أعلى
+= الـ ==trunk أفضل== من الـ extremities والـ lips والـ ears.
+Q D2 30 ~ Which {virus types} are linked to skin SCC?
++ HPV 5 and 16
+- HPV 6 and 11 // تسبب warts، ولم تُذكر
+- EBV // لم يُذكر
+- Herpes simplex 1 // ulcer، وليس SCC هنا
+- HIV 1 and 2 // immunosuppression، وليست النوع المذكور
+= ==HPV5 and HPV16==.
+Q D2 30 ~ How common is SCC compared with BCC?
++ Four times less common
+- Four times more common // العكس
+- Equally common // غير صحيح
+- Ten times more common // العكس
+- Hundred times less common // مبالغ فيه
+= ==SCC is four times less common than BCC==.
+# p5 | Malignant melanoma | 35-47
+## لماذا هو خطير؟ {35}
+- Cancer من الـ ==melanocytes==. أقل من ==5%== من الـ skin cancers، لكنه سبب أكثر من ==75%== من وفياتها.
+- قد يظهر في bowel mucosa, retina, leptomeninges.
+- أشيع cancer في ==20–39 years==. السبب الأول: ==UVR==.
+## Risk factors {36}
+Xeroderma pigmentosum, ==family history with dysplastic naevi==, عدد كبير من الـ naevi, ==red hair==, freckles, immunosuppression, ==sunburn in childhood==.
+## متى نشك في naevus؟ {37}
+- ==Size==: أكثر من ==6 mm== مشكوك فيه، والتغير إلى أكثر من ==10 mm== malignant غالبًا.
+- ==Shape, colour, surface== (nodule, ulcer)، و==satellite lesions==.
+- ==Itching, discharge: late==.
+## 5 أنواع {39-43}
+| النوع | النسبة | العلامة
+| ==Superficial spreading== | ==70%== | من ==pre-existing naevus==
+| ==Nodular== | ==15%== | Blue-black، ==aggressive==، بلا horizontal phase، والرجال أكثر
+| ==Lentigo maligna== | 5–10% | Brown macule على ==face== كبار السن، وأقل metastasis، والنساء أكثر
+| ==Acral lentiginous== | 2–8% (white) | ==Soles and palms==، و35–60% في غير البيض
+| ==Amelanotic== | | ==بلا لون==، وغالبًا في الـ GIT
+## العلاج: الـ margin حسب العمق {46}
+%fig mela
+- أولًا ==excision biopsy==.
+## T stage {44}
+| T | Thickness
+| T1 | ≤ 1 mm
+| T2 | 1.01–2 mm
+| T3 | 2.01–4 mm
+| T4 | > 4 mm
+حرف ==a== بلا ulceration، وحرف ==b== مع ulceration.
+## Prognosis {47}
+- Stage I: أفضل مؤشر هو ==Breslow thickness==.
+- أهم مؤشر على الإطلاق: ==lymph node metastases==. عند إصابتها، ==70–85%== لديهم occult distant metastases.
+- ==Mitotic index== أهم من الـ ulceration.
+! لا تخلط: Breslow = الأفضل في stage I. الـ nodes = الأهم عمومًا.
+=> سطح يتغير، عمق يحدد الـ margin، وnodes تحدد المصير.
+N Melanoma < 1 mm: wide excision margin ; 1 cm ; 46
+N Melanoma أعمق من 1 mm: margin ; 2 cm ; 46
+N Superficial spreading melanoma ; 70% ; 39
+N Nodular melanoma ; 15% ; 40
+N Naevus مشكوك فيه عند البالغ إذا كان ; > 6 mm ; 37
+N Occult metastases عند إصابة الـ nodes ; 70–85% ; 47
+Q C2 39 ~ A 35-year-old woman notices that a {mole present for years} has become darker and wider over the last months. The most likely type of melanoma is:
++ Superficial spreading
+- Nodular // يظهر سريعًا بلا horizontal phase
+- Lentigo maligna // على الـ face عند كبار السن
+- Acral lentiginous // على الـ soles and palms
+- Amelanotic // بلا لون
+= ==الأشيع (70%)== والأكثر ظهورًا من pre-existing naevus.
+Q C2 42 ~ A 60-year-old man has a {flat irregular dark macule on the sole} of his foot. The most likely diagnosis is:
++ Acral lentiginous melanoma
+- Lentigo maligna melanoma // على الـ face
+- Superficial spreading melanoma // عادةً من naevus في أماكن أخرى
+- Mongolian spot // على الـ sacrum عند الأطفال
+- Plantar neuropathic ulcer // ulcer وليس macule
+= ==Soles and palms== = acral lentiginous.
+Q C2 46 ~ A melanoma has a {thickness of 0.6 mm}. What is the recommended wide excision margin?
++ 1 cm
+- 1 mm // أقل من المطلوب
+- 4 mm // للـ SCC أقل من 2 cm
+- 2 cm // إذا كان أعمق من 1 mm
+- 5 cm // أكبر من المذكور
+= ==< 1 mm deep ← 1 cm==.
+Q C2 46 ~ The melanoma of another patient is {2.5 mm} deep. The recommended margin is:
++ 2 cm
+- 5 mm // هامش الـ excision الأولي
+- 1 cm // إذا كان أقل من 1 mm
+- 4 mm // للـ SCC
+- 10 cm // أكبر من المذكور
+= ==Deeper lesions ← 2 cm==.
+Q M2 47 ~ Which factor is the {single most important} prognostic index in melanoma overall?
++ Lymph node metastases
+- Breslow tumour thickness // الأفضل في stage I فقط
+- Ulceration // أقل أهمية من الـ mitotic index
+- Hair colour // risk factor
+- Patient's age // ليس الأهم
+= ==Presence of lymph node metastases==.
+Q M2 40 ~ {Nodular melanoma} is sharply demarcated because it:
++ Lacks a horizontal growth phase
+- Lacks a vertical growth phase // العكس
+- Arises from basal cells // هذا BCC
+- Is always amelanotic // حتى 5% فقط
+- Grows inside a hair follicle // ليس السبب
+= لا يوجد ==horizontal growth phase==، فيكون العمق سريعًا والمرض aggressive.
+Q C2 41 ~ An 80-year-old woman has a {brown macule on her cheek that has grown slowly} for many years. Compared with other types, this melanoma has:
++ Less metastatic potential
+- The highest mortality // الـ nodular أسوأ
+- A very rapid vertical growth phase // يتأخر الـ vertical growth
+- No relation to sun exposure // مرتبط بالشمس الطويلة
+- A higher frequency in men // النساء أكثر
+= ==Lentigo maligna==: يتأخر في دخول الـ vertical growth phase.
+Q X2 36 ~ Risk factors for {melanoma} include all of the following, EXCEPT:
++ Vitamin C deficiency
+- Red hair // عامل
+- Sunburn in childhood // عامل
+- Dysplastic naevi // عامل
+- Xeroderma pigmentosum // عامل
+= ==Vitamin C== يتعلق بالـ collagen، لا بالـ melanoma.
+Q D2 37 ~ Which feature of a naevus is usually a {late} sign of melanoma?
++ Itching and serosanguinous discharge
+- Change in size // مبكر
+- Change in colour // مبكر
+- Change in shape // مبكر
+- Diameter of more than 6 mm in an adult // يثير الشك
+= ==Tingling, itching, discharge: usually late==.
+Q D2 44 ~ A melanoma {3 mm} thick {with ulceration} is classified as:
++ T3b
+- T2a // 1.01–2 mm بلا ulceration
+- T2b // 1.01–2 mm مع ulceration
+- T3a // بلا ulceration
+- T4b // أكثر من 4 mm
+= ==2.01–4 mm = T3==، ومع ulceration = ==b==.
+Q C2 43 ~ A patient has intestinal obstruction. The resected tumour is a melanoma {without pigment}. This variant is:
++ Amelanotic melanoma
+- Lentigo maligna melanoma // brown macule على الـ face
+- Nodular melanoma // blue-black غالبًا
+- Blue naevus // benign
+- Superficial spreading melanoma // pigmented على الـ skin
+= ==Amelanotic== كثيرًا ما ينشأ في الـ GIT مع obstruction.
+Q D2 35 ~ Melanoma accounts for less than 5% of skin cancers, but it causes more than what share of {skin cancer deaths}?
++ 75%
+- 5% // نسبة الحدوث
+- 15% // نسبة الـ nodular
+- 25% // نسبة الـ amelanotic في الـ acral
+- 50% // أقل من المذكور
+= ==> 75%== من وفيات الـ skin malignancy.
+E p5 | Pigmented and malignant skin lesions | For each patient, select the SINGLE most likely diagnosis.
+o Acral lentiginous melanoma // soles and palms
+o Basal cell carcinoma // rolled edge على الـ upper face
+o Blue naevus // benign في الـ extremities والـ face
+o Epidermal cyst // punctum
+o Lentigo maligna melanoma // brown macule على وجه كبار السن
+o Mongolian spot // sacrum عند الأطفال
+o Nodular melanoma // blue-black وسريع
+o Squamous cell carcinoma // sun-exposed أو scar
+o Superficial spreading melanoma // من naevus قديم
+i C2 40 ~ A 50-year-old man has a {blue-black papule on the trunk that appeared within a few weeks}. It is raised and sharply demarcated. = Nodular melanoma ; ==Short onset + blue-black + sharply demarcated== = nodular.
+i C1 26 ~ A one-year-old boy has a {blue-grey area over the sacrum} since birth. = Mongolian spot ; ==Sacral, congenital, blue-grey==، ويختفي قبل 7 سنوات.
+i C2 41 ~ A 78-year-old woman who worked outdoors has a {slowly enlarging brown macule on her face}. = Lentigo maligna melanoma ; ==Elderly + face + slow== = lentigo maligna.
+i C2 30 ~ An organ-transplant recipient has a scaly {ulcerated lesion on the ear} with an enlarged hard node. = Squamous cell carcinoma ; ==Immunosuppression + sun-exposed site + node== = SCC.
+i C2 39 ~ A mole on a 32-year-old man's back has been {changing slowly for years, and a dark nodule appeared} recently. = Superficial spreading melanoma ; ==Pre-existing naevus==، والـ nodule يعني بداية الـ vertical growth.

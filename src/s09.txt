@@ -1,0 +1,364 @@
+@ s09 | Cysts, Ulcers & Sinuses | كيف تفحص swelling أو ulcer أو sinus | skin
+> 4 أجزاء: أنواع الـ cysts، ثم علاماتها ومشاكلها، ثم فحص الـ ulcer، ثم الـ sinus والـ fistula.
+# p1 | True cyst أم false cyst؟ والتصنيف | 2-11
+## التعريف {3-4}
+^ True cyst ; has lining ; ok ; مبطن بـ ==epithelium or endothelium==. مثل epidermoid, dermoid, branchial.
+^ False cyst ; no lining ; bad ; سائل بلا بطانة. مثل ==pancreatic pseudocyst==، و==tuberculous peritonitis==، وtumour degeneration.
+- السائل في الـ true cyst: serous or mucoid، وقد يكون brown بسبب altered blood.
+- الـ ==pseudocyst== = سائل في الـ ==lesser sac== بعد acute pancreatitis.
+## A. Congenital {5-7}
+| النوع | المثال
+| ==Sequestration== | Dermoid
+| ==Tubulo-embryonic== | ==Thyroglossal cyst==
+| ==Embryonic remnants== | Urachal cyst, vitellointestinal duct
+## B. Acquired {8-11}
+| النوع | السبب | المثال
+| ==Retention== | انسداد duct لغدة | Parotid, breast, pancreas, epididymis, ==Bartholin's==
+| ==Distension== | توسع acini أو follicle | Thyroid, ovary, ==cystic hygroma== (lymphatic)
+| ==Exudation== | سائل في مكان مبطن بالـ endothelium | ==Hydrocele, bursa==
+| ==Cystic tumour== | Tumour | Cystic teratoma, cystadenoma of ovary
+| ==Trauma== | Haematoma | تحول haematoma إلى cyst
+| Implantation, degeneration | | Implantation dermoid
+## C. Parasitic {11}
+==Hydatid cyst==.
+? Retention = ==R==oad blocked (duct مسدود). Distension = المكان نفسه يتوسع.
+=> اسأل أولًا: هل له lining؟ ثم: هل ولد به أم اكتسبه؟
+Q D1 3 ~ What makes a cyst a {true} cyst?
++ A lining of epithelium or endothelium
+- Clear fluid inside a smooth thin wall // قد يوجد في الـ false أيضًا
+- A large size // الحجم ليس المعيار
+- A congenital origin // يوجد true acquired cyst
+- The presence of pain // ليس المعيار
+= ==Lined by epithelium or endothelium==.
+Q C2 4 ~ Five weeks after {acute pancreatitis}, a man has an epigastric mass that contains {fluid in the lesser sac}. This is:
++ A false cyst
+- A retention cyst // بسبب انسداد duct
+- A sequestration dermoid // congenital
+- A cystic tumour // لا دليل عليه
+- A parasitic cyst // هذا hydatid
+= ==Pseudocyst of the pancreas== = false cyst بلا lining.
+Q D2 8 ~ A swelling due to {obstruction of the duct of Bartholin's gland} is classified as:
++ A retention cyst
+- A distension cyst // توسع acini أو follicle
+- An exudation cyst // سائل في مكان مبطن
+- An implantation dermoid // دخول skin بعد trauma
+- A tubulo-embryonic cyst // congenital
+= ==Retention = duct obstruction==.
+Q D2 9 ~ {Cystic hygroma} is an example of:
++ A lymphatic distension cyst
+- A retention cyst of a gland // ليس من غدة
+- A parasitic cyst // الـ hydatid
+- A false cyst // ليس degeneration
+- An exudation cyst // مثل hydrocele
+= ==Cystic hygroma = distension lymphatic cyst==.
+Q D2 10 ~ {Hydrocele and bursa} are examples of:
++ Exudation cysts
+- Retention cysts // انسداد duct
+- Cystic tumours // teratoma, cystadenoma
+- Congenital remnant cysts // urachus
+- Degeneration cysts // داخل tumour مثلًا
+= سائل يتجمع في ==anatomical space مبطن بالـ endothelium==.
+Q D2 5 ~ A cyst of the {urachus} belongs to which group?
++ Cysts of embryonic remnants
+- Sequestration dermoids // من skin محبوس
+- Retention cysts // acquired
+- Distension cysts // acquired
+- Exudation cysts // acquired
+= ==Embryonic remnants==: urachus وvitellointestinal duct.
+Q C2 11 ~ A sheep farmer has a liver cyst that is caused by a {parasite}. It is called:
++ Hydatid cyst
+- Choledochal cyst // في الـ bile duct
+- Dermoid cyst // sequestration أو teratoma
+- Pseudocyst // بعد pancreatitis
+- Retention cyst // انسداد duct
+= ==Parasitic cyst = hydatid cyst==.
+Q X2 3 ~ All of the following are {true} cysts, EXCEPT:
++ Tuberculous peritonitis with trapped fluid
+- Epidermoid cyst of the scalp or the trunk // له epithelial lining
+- Dermoid cyst at the outer angle of the eye // له epithelial lining
+- Branchial cyst in the upper part of the neck // له epithelial lining
+- Thyroglossal cyst in the midline of the neck // له epithelial lining
+= السائل محاط بـ ==coils of intestine==، بلا lining = false.
+# p2 | علامات الـ cyst ومشاكله | 12-16
+## العلامات {12-13}
+- ==Smooth and spherical==.
+- ==Fluctuation== تعتمد على الضغط. الـ ==tense cyst== يشبه الـ solid tumour.
+- ==Transillumination==: واضحة جدًا إذا كان السائل ==serous==.
+- الـ pain: عند ==infection or haemorrhage== لأن الضغط يرتفع فجأة.
+- قد يصغر فجأة إذا ==rupture== عبر fascial plane.
+## الفحوص {14}
+==Ultrasound==, CT, MRI, aspiration, excision.
+## الـ pressure effects {15}
+| الـ cyst | ماذا يضغط | النتيجة
+| ==Choledochal or hydatid== | CBD | Obstruction
+| ==Ovarian== | Pelvic veins | ==Varicose veins==
+## 5 complications {16}
+| المشكلة | العلامة
+| ==Infection== | Tense, painful, ==adherent==
+| ==Haemorrhage== | زيادة ==sudden and painful== في الحجم
+| ==Torsion== | Cyst له ==vascular pedicle== ← acute abdomen
+| Obstruction | ضغط على duct أو vessel
+| ==Calcification== | بعد haemorrhage أو infection
+=> الـ cyst الهادئ لا يؤلم. الـ pain المفاجئ = haemorrhage أو torsion أو infection.
+Q C2 16 ~ A long-standing neck cyst becomes {tense, painful and adherent} to the surrounding tissue. The most likely complication is:
++ Infection
+- Torsion // يحتاج إلى vascular pedicle
+- Calcification // متأخر، وبلا pain حاد
+- Rupture // الـ cyst يصغر
+- Malignant change // لم تُذكر هنا
+= ==Tense, painful, adherent== = infection.
+Q C2 16 ~ A thyroid cyst {suddenly becomes larger and painful} within minutes. The best explanation is:
++ Haemorrhage into the cyst
+- Slow infection // تحتاج إلى أيام
+- Calcification // لا تكبر فجأة
+- Fluid absorption // يصغر
+- Hyperplasia of the lining // بطيئة
+= ==Sudden painful increase in size== = haemorrhage.
+Q M2 15 ~ How can a large {ovarian cyst} cause {varicose veins} of the legs?
++ By compressing the pelvic veins
+- By secreting vasodilators // ليست الآلية
+- By blocking the femoral artery // الـ artery ليس السبب
+- By causing polycythaemia // ليست الآلية
+- By damaging the venous valves with infection // ليست الآلية
+= ==Pressure on pelvic veins== ← venous obstruction.
+Q M2 12 ~ {Brilliant transillumination} of a swelling suggests that it contains:
++ Clear serous fluid
+- Thick pus // لا يمرر الضوء جيدًا
+- Solid tumour tissue // لا يمرر الضوء
+- Old clotted blood // لا يمرر الضوء
+- Calcified material // لا يمرر الضوء
+= ==Brilliantly clear in serous fluid==.
+Q C2 12 ~ On palpation, a swelling feels {firm like a solid tumour}, but ultrasound shows {pure fluid}. The best explanation is:
++ The cyst is very tense
+- The ultrasound is wrong // الـ ultrasound موثوق للسوائل
+- The cyst has ruptured // يصبح أصغر وأطرى
+- The cyst is empty // فيه سائل
+- The cyst wall is thin // لا يفسر الصلابة
+= ==A tense cyst feels like a solid tumour==، فلا تظهر fluctuation.
+Q M2 16 ~ {Torsion} is likely in a cyst that:
++ Is attached by a vascular pedicle
+- Is fixed to the skin // لا يدور
+- Lies inside a bone // لا يدور
+- Contains cholesterol crystals // ليس العامل
+- Is lined by endothelium // ليس العامل
+= ==Vascular pedicle== يسمح بالدوران، مثل الـ ovarian cyst.
+Q D2 16 ~ {Calcification} of a cyst usually follows:
++ Haemorrhage or infection
+- Aspiration with a fine needle // ليس السبب المذكور
+- Transillumination // فحص فقط
+- Ultrasound // فحص فقط
+- A high-calcium diet // ليس السبب
+= ==Follows haemorrhage or infection==.
+# p3 | فحص الـ ulcer خطوة بخطوة | 17-27
+## التعريف والأنواع {17-21}
+==Break in the continuity of an epithelial surface==.
+- ==Non-specific==: infection, physical or chemical agents, irritation, varicose veins.
+- ==Specific==: ==TB, syphilis==, herpes simplex, fungal.
+- ==Malignant==.
+- ==Neuropathic (perforating)==: diabetes, spina bifida, tabes dorsalis, leprosy, nerve injury. يبدأ من corn ويخترق الـ foot، و==لا يؤلم==.
+## الـ edge: أهم علامة {23}
+%fig edge
+| Edge | Ulcer
+| ==Sloping== | Healing
+| ==Punched out== | Syphilitic, trophic
+| ==Undermined== | ==TB==
+| ==Rolled== | ==BCC==
+| ==Everted== | ==SCC==
+## Site, size, shape {22}
+- ==95%== من الـ rodent ulcers في ==upper face==.
+- Carcinoma: ==lower lip==. Primary chancre: ==upper lip==.
+- السرعة: inflammatory أسرع من carcinoma، وcarcinoma أسرع من rodent ulcer.
+- ==Circular== = rodent ulcer. ==Square== = ==dermatitis artefacta==.
+## Floor وbase {24}
+^ Floor ; ما تراه ; n ; ==apple-jelly granulations== = TB.
+^ Base ; ما تلمسه ; n ; ==indurated== = carcinoma.
+## Discharge {24}
+| اللون | المعنى
+| ==Purulent== | Active infection
+| ==Blue-green== | ==Pseudomonas==
+| ==Watery== | TB
+| Blood-stained | Extension phase
+## بقية الفحص {25}
+- الـ LN في الـ ==carcinoma: hard, enlarged, fixed==. في الـ ==rodent ulcer: غير متضخمة==.
+- General: cardiac failure, ==sickle-cell anaemia==, DM. ثم ==biopsy==, serology, Mantoux.
+## العلاج والـ dressing {26-27}
+- السبب، الـ comorbidities، drainage وdesloughing.
+- الـ dressing المثالي: ==humidity عالية==، absorbent، ==non-adherent==، non-allergic، يمرر الغاز ولا يمرر الـ microbes، ورخيص.
+=> انظر إلى الـ edge أولًا: undermined = TB، rolled = BCC، everted = SCC.
+N Rodent ulcers في الـ upper face ; 95% ; 22
+Q C2 23 ~ A 65-year-old farmer has an ulcer on the lower lip with an {everted edge} and hard cervical nodes. The most likely diagnosis is:
++ Squamous cell carcinoma
+- Basal cell carcinoma // rolled edge، وبلا nodes
+- Tuberculous ulcer // undermined edge
+- Syphilitic chancre // عادةً upper lip، وpunched out
+- Healing ulcer // sloping edge
+= ==Everted edge + lower lip + hard nodes== = SCC.
+Q D1 23 ~ A {sloping} edge indicates that the ulcer is:
++ Healing
+- Malignant // everted أو rolled
+- Tuberculous // undermined
+- Syphilitic // punched out
+- Trophic // punched out
+= ==Sloping = healing ulcer==.
+Q C2 24 ~ An infected leg ulcer has a {blue-green} discharge. The most likely organism is:
++ Pseudomonas
+- Mycobacterium tuberculosis // discharge مائي
+- Treponema pallidum // punched out ulcer
+- Staphylococcus aureus // pus أصفر عادةً
+- Herpes simplex // vesicles
+= ==Blue-green = Pseudomonas pyocyaneus==.
+Q C2 22 ~ A 23-year-old woman has several ulcers on her left forearm with {straight sides and square corners}. The most likely cause is:
++ Dermatitis artefacta
+- Rodent ulcer // circular
+- Tuberculous ulcer // undermined edge
+- Venous ulcer // في الـ lower leg
+- Arterial ulcer // في الـ foot غالبًا
+= ==Square area== = self-inflicted.
+Q C2 20 ~ A man with {leprosy} has a deep {painless} ulcer under the first metatarsal head. This is:
++ A neuropathic ulcer
+- A venous ulcer // فوق الـ ankle عادةً
+- A rodent ulcer // على الـ face
+- An aphthous ulcer // في الـ mouth
+- A peptic ulcer // في الـ GIT
+= ==Anaesthesia== ← pressure بلا إحساس ← perforating ulcer.
+Q D2 24 ~ The {base} of an ulcer is examined by:
++ Palpation
+- Inspection only // هذا للـ floor
+- Auscultation // لا تفيد
+- Percussion // لا تفيد
+- Transillumination // للـ cyst
+= ==Floor = seen==، و==base = palpated==.
+Q D2 25 ~ Which finding helps to {distinguish} carcinoma from a rodent ulcer?
++ Enlarged regional lymph nodes
+- Presence of a visible raised edge // لكل ulcer edge
+- Site on the face // ممكن في الاثنين
+- Old age // في الاثنين
+- Slow growth // أبطأ في الـ rodent، لكنه ليس الأوضح
+= في الـ ==rodent ulcer الـ nodes غير متضخمة==.
+Q D2 23 ~ A {punched-out} edge is typical of which ulcer?
++ Syphilitic ulcer
+- Tuberculous ulcer // undermined
+- Basal cell carcinoma // rolled
+- Squamous cell carcinoma // everted
+- Healing ulcer // sloping
+= ==Punched out: syphilitic and trophic==.
+Q M2 27 ~ An ideal ulcer dressing should be {non-adherent} mainly to:
++ Avoid trauma when it is changed
+- Keep the wound surface dry // المطلوب humidity عالية
+- Kill all bacteria // ليست وظيفته
+- Block gas exchange // يجب أن يسمح بها
+- Increase the pain // العكس
+= ==Easy removal without trauma at dressing change==.
+Q X2 19 ~ {Specific} ulcers include those caused by all of the following, EXCEPT:
++ Varicose veins
+- Tuberculosis // specific
+- Syphilis // specific
+- Herpes simplex // specific
+- Fungal infection // specific
+= ==Varicose veins== تسبب ==non-specific== ulcer.
+Q D2 22 ~ Which ulcer {extends most rapidly}?
++ Inflammatory ulcer
+- Rodent ulcer // الأبطأ
+- Carcinomatous ulcer // متوسط
+- Healing ulcer // يصغر
+- Venous ulcer in remission // لا يكبر
+= ==Inflammatory > carcinoma > rodent==.
+Q D2 25 ~ In a patient with leg ulcers, which {blood disease} should be looked for in the general examination?
++ Sickle-cell anaemia
+- Haemophilia // تسبب bleeding
+- Polycythaemia // لم تُذكر
+- Leukopenia // لم تُذكر
+- Thrombocytosis // لم تُذكر
+= General examination: cardiac failure, ==anaemia (mainly sickle-cell)==, DM.
+# p4 | Sinus أم fistula؟ | 28-39
+## الفرق {29, 37}
+%fig sinus
+^ Sinus ; blind-ending ; warn ; فتحة ==واحدة== على epithelial surface، وغالبًا تنتهي في abscess. مبطن بـ ==granulation tissue==.
+^ Fistula ; two ends ; bad ; اتصال غير طبيعي بين ==two epithelial surfaces==.
+## أنواع الـ sinus {29-33}
+| ==Congenital== | ==Acquired==
+| Pre-auricular | ==Pilonidal==
+| Umbilical | ==Suture==
+| Urachal | Post-surgical
+| Coccygeal | Hidradenitis suppurativa
+| Sacral | ==Actinomycosis, TB, osteomyelitis==
+- الـ congenital: بقايا ==embryonic ducts==. الـ acquired: غالبًا بسبب ==foreign material==.
+## كيف نفرق؟ {37}
+==Sinogram (fistulogram)==: contrast ==water-soluble== عبر catheter ناعم.
+## لماذا لا يُشفى؟ {39}
+- ==Foreign body== أو necrotic tissue (suture, ==sequestrum==).
+- ==Drainage سيئ==.
+- انسداد الـ lumen ==distal== للـ fistula.
+- الـ wall أصبح مبطنًا بـ ==epithelium==.
+- ==Fibrosis==، أو ==TB / actinomycosis==، أو ==malignancy==.
+=> Sinus = باب واحد. Fistula = بابان. إذا لم يُشفَ فابحث عن foreign body.
+Q D1 37 ~ An abnormal communication between {two epithelial surfaces} is called:
++ Fistula
+- Sinus // blind-ending
+- Ulcer // break في الـ epithelium
+- Cyst // sac فيه سائل
+- Abscess // تجمع pus
+= ==Fistula = two epithelial surfaces==.
+Q D2 29 ~ Which of the following is a {congenital} sinus?
++ Pre-auricular sinus
+- Pilonidal sinus // acquired
+- Suture sinus // acquired
+- Tuberculous sinus // acquired
+- Osteomyelitis sinus // acquired
+= Congenital: ==pre-auricular, umbilical, urachal, coccygeal, sacral==.
+Q C2 37 ~ A man has a discharging opening on the abdominal wall. Which investigation helps to {tell a sinus from a fistula}?
++ Sinogram with water-soluble contrast
+- Plain X-ray of the abdominal wall // لا يُظهر الـ tract
+- Transillumination // للـ cyst
+- Mantoux test // للـ TB
+- Blood culture // للـ bacteraemia
+= ==Sinogram== يُظهر هل الـ tract مغلق أم يصل إلى الـ bowel.
+Q C2 39 ~ A sinus over the tibia has discharged for a year. X-ray shows a piece of {dead bone (sequestrum)}. Why does the sinus persist?
++ Because necrotic tissue remains inside
+- Because the lumen is blocked distally // هذا للـ fistula
+- Because the patient is young // ليس سببًا
+- Because the skin is too thin // ليس سببًا
+- Because it is lined by squamous cells // سبب آخر، لكنه غير ظاهر هنا
+= ==Foreign body or necrotic tissue== (suture, sequestrum) يمنع الشفاء.
+Q M2 39 ~ An enterocutaneous fistula {will not close} because there is bowel cancer beyond it. Which mechanism applies {besides malignancy}?
++ Obstruction distal to the fistula
+- Adequate drainage // يساعد على الشفاء
+- Complete absence of a foreign body // يساعد على الشفاء
+- Good nutrition // يساعد على الشفاء
+- Granulation of the wound // يساعد على الشفاء
+= ==Obstruction of the lumen distal to the fistula== يجبر المحتوى على الخروج.
+Q D2 29 ~ A sinus is usually {lined by}:
++ Granulation tissue
+- Normal skin // قد يحدث لاحقًا
+- Smooth muscle // لا
+- Bone // لا
+- Cartilage // لا
+= ==Granulation tissue==. إذا أصبح epithelium فلن يُشفى.
+Q M2 33 ~ Most {acquired} sinuses are secondary to:
++ Foreign material, with or without sepsis
+- Persistent embryonic ducts in the neck // congenital
+- Vitamin deficiency // ليست السبب المذكور
+- Venous hypertension // تسبب ulcer
+- Autoimmune disease only // ليس السبب الرئيسي
+= ==Presence of foreign material==، مثل suture بقي في الجرح.
+Q X2 39 ~ Causes of {persistence} of a sinus or fistula include all of the following, EXCEPT:
++ Efficient drainage
+- Tuberculosis // من الأسباب
+- Dense fibrosis // من الأسباب
+- Epithelial lining of the tract // من الأسباب
+- Retained suture // من الأسباب
+= السبب هو ==inefficient== drainage.
+E p3 | Edges and discharge of ulcers | For each description, select the SINGLE most likely ulcer.
+o Basal cell carcinoma // rolled edge
+o Dermatitis artefacta // شكل square
+o Healing ulcer // sloping edge
+o Neuropathic ulcer // painless في الـ foot
+o Pseudomonas-infected ulcer // blue-green discharge
+o Squamous cell carcinoma // everted edge
+o Syphilitic ulcer // punched out
+o Tuberculous ulcer // undermined edge
+i C1 23 ~ An ulcer near the nose has a {rolled} pearly edge. = Basal cell carcinoma ; ==Rolled edge== = BCC.
+i C1 23 ~ A leg ulcer is becoming smaller and its edge is {sloping}. = Healing ulcer ; ==Sloping== = healing.
+i C2 23 ~ A neck ulcer has an {undermined} edge and a {watery} discharge. = Tuberculous ulcer ; ==Undermined + watery== = TB.
+i C2 24 ~ A burn wound develops a {blue-green} discharge. = Pseudomonas-infected ulcer ; ==Blue-green== = Pseudomonas.
+i C2 20 ~ A man with spina bifida has a deep {painless} ulcer under his heel. = Neuropathic ulcer ; ==Loss of sensation== = perforating ulcer.

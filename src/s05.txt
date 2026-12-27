@@ -1,0 +1,353 @@
+@ s05 | Intestinal Resection & Artificial Nutrition | ماذا يحدث بعد قص الـ bowel، وكيف نغذي المريض | metab
+> 4 أجزاء: وظيفة كل جزء من الـ bowel، ثم آثار الـ resection، ثم الـ enteral nutrition، ثم الـ TPN ومشاكله.
+# p1 | وظيفة الـ jejunum والـ ileum والـ colon | 3-7
+## كم نستطيع أن نزيل؟ {3}
+- حتى ==50%== من الـ small intestine بلا ضرر دائم.
+- إذا بقي ==أقل من 150 cm== ← ==short bowel syndrome==.
+## السوائل كل يوم {4-5}
+- الـ small bowel يستقبل ==5–6 L endogenous secretions + 2–3 L من الأكل والشرب==، ويعيد امتصاص أغلبها.
+| المكان | Volume (mL/24h) | Water absorption | Sodium absorption
+| Duodenum | ==9000== | — | —
+| Jejunum | 5000 | 44% | 13%
+| Ileum | 1500 | 70% | 72%
+| Colon | ==100== | ==93%== | ==99%==
+- الـ motility في الـ ileum ==أبطأ 3 مرات== من الـ jejunum. الـ ==ileocaecal valve== قد تبطئ المرور.
+## الـ ileum: أهم جزء {6}
+- المكان ==الوحيد== لامتصاص ==vitamin B12 and bile salts==.
+- الـ bile salts ضرورية لامتصاص الـ fats والـ fat-soluble vitamins.
+- الـ ==enterohepatic circulation== تحافظ على مخزون الـ bile salts.
+## الـ colon {7}
+- الـ transit: ==24–150 hours==. امتصاص الماء والملح أكثر من ==90%==.
+- يخمّر الـ carbohydrates إلى ==short-chain fatty acids==: تزيد امتصاص الماء والملح، وهي ==trophic للـ colonocyte==.
+=> الـ ileum لا بديل له: B12 وbile salts. الـ colon يحفظ الماء والملح.
+N أقل طول للـ small bowel قبل short bowel syndrome ; 150 cm ; 3
+N Endogenous secretions في الـ small bowel يوميًا ; 5–6 L ; 5
+N Colonic transit time ; 24–150 hours ; 7
+N نسبة الـ small intestine التي يمكن إزالتها بأمان ; up to 50% ; 3
+Q D1 6 ~ Which part of the bowel is the {only site} of absorption of vitamin B12 and bile salts?
++ Ileum
+- Duodenum // لا يمتصهما
+- Jejunum // لا يمتصهما
+- Caecum // وظيفته ماء وملح
+- Sigmoid colon // وظيفته ماء وملح
+= ==Ileum== هو المكان الوحيد. لذلك إزالته لا تُعوض بسهولة.
+Q D1 3 ~ {Short bowel syndrome} is expected when the remaining small bowel is less than:
++ 150 cm
+- 30 cm // أقل من الحد المذكور
+- 300 cm // لا يزال كافيًا عادةً
+- 400 cm // لا يزال كافيًا عادةً
+- 600 cm // الطول شبه الكامل
+= الـ extensive resection: ==< 150 cm remaining==.
+Q M2 7 ~ Bacteria in the colon {ferment carbohydrates} to produce substances that nourish the colonocytes. These substances are:
++ Short-chain fatty acids
+- Bile salts // يصنعها الـ liver
+- Ketone bodies // يصنعها الـ liver من الـ fat
+- Long-chain triglycerides // من الـ dietary fat
+- Amino acids // ليست ناتج الـ fermentation المذكور
+= ==Short-chain fatty acids==: trophic للـ colonocyte، وتزيد امتصاص الماء والملح.
+Q D2 5 ~ Compared with the jejunum, motility in the {ileum} is:
++ Three times slower
+- Three times faster // العكس
+- The same speed // يختلفان
+- Ten times faster // العكس
+- Absent // توجد motility بطيئة
+= ==Three times slower==، وهذا يعطي وقتًا للامتصاص.
+Q D2 4 ~ Which segment absorbs {water and sodium} with the {highest efficiency}?
++ Colon
+- Duodenum // لم يُحسب له efficiency
+- Jejunum // 44% water و13% sodium
+- Ileum // 70% water و72% sodium
+- Stomach // يفرز ولا يمتص بهذه الكفاءة
+= ==Colon: 93% water, 99% sodium==.
+Q M2 6 ~ Loss of bile salts causes {fat malabsorption} because:
++ Bile salts are essential for fat absorption
+- Bile salts digest protein into peptides // ليست وظيفتها
+- Bile salts carry vitamin B12 // لا تحمله
+- Bile salts slow gastric emptying // ليست وظيفتها
+- Bile salts are the main energy source // ليست مصدر طاقة
+= الـ ==bile salts== ضرورية لامتصاص الـ fats والـ fat-soluble vitamins.
+Q D2 5 ~ The adult small bowel receives about how much {endogenous secretion} each day?
++ 5–6 litres
+- 0.5–1 litre // أقل بكثير
+- 2–3 litres // هذه السوائل من الأكل والشرب
+- 9–12 litres // أعلى من المذكور
+- 100 mL // هذا ما يصل إلى نهاية الـ colon
+= ==5–6 L endogenous + 2–3 L exogenous==.
+# p2 | آثار الـ resection والـ short bowel syndrome | 8-11
+## قارن بين الاثنين {9}
+^ Proximal jejunum ; well tolerated ; ok ; لا تغير مهم، لأن الـ ileum والـ colon ==يتأقلمان==.
+^ Ileum ; badly tolerated ; bad ; gastric motility أسرع، وtransit أسرع، وbile salts تصل إلى الـ colon ← ==diarrhoea==.
+%fig bowel
+## لماذا تحدث الـ diarrhoea؟ {9}
+الـ bile salts في الـ colon ==تقلل امتصاص الماء والملح==. وفي الوقت نفسه يصل إلى الـ colon سائل أكثر.
+## كم أُزيل من الـ ileum؟ {10}
+| الطول المفقود | المشكلة | العلاج
+| حتى ==100 cm== | Steatorrhoea | ==Oral cholestyramine== يربط الـ bile salts
+| ==أكثر من 100 cm== | مخزون الـ bile salts ينتهي | ==Fat restriction + parenteral B12==
+## Complications للـ short bowel {11}
+| Complication | السبب
+| ==Peptic ulcer== | Gastric ==hypersecretion==
+| ==Gallstones== | انقطاع الـ ==enterohepatic cycle==
+| ==Renal stones== | زيادة امتصاص الـ ==oxalate== في الـ colon (hyperoxaluria)
+? Ileum المفقود = 3 stones/ulcers: gallstones, renal stones, peptic ulcer.
+=> jejunum يذهب بهدوء. ileum يذهب ومعه B12 وbile salts.
+N Ileum المفقود الذي يحتاج إلى B12 وfat restriction ; > 100 cm ; 10
+Q C2 9 ~ After resection of 80 cm of {proximal jejunum} for trauma, a 24-year-old man asks about long-term problems. What is the most likely outcome?
++ No significant fluid or electrolyte change
+- Severe and permanent vitamin B12 deficiency // الـ B12 من الـ ileum
+- Bile salt diarrhoea // الـ ileum سليم
+- Renal oxalate stones // مع الـ short bowel
+- Need for lifelong TPN // الـ ileum والـ colon يتأقلمان
+= الـ ==ileum and colon adapt== فيمتصان الكمية الزائدة.
+Q M2 9 ~ After {ileal resection}, a patient has watery {diarrhoea}. The main mechanism in the colon is that bile salts:
++ Reduce salt and water absorption
+- Increase salt and water absorption // عكس الصحيح
+- Kill the normal colonic bacteria // ليست الآلية المذكورة
+- Slow the intestinal transit // الـ transit يصبح أسرع
+- Form stones in the colon // لا تتكون هناك
+= ==Bile salts في الـ colon تقلل الامتصاص==، فتزيد الـ stool losses.
+Q C2 10 ~ A 40-year-old woman has {steatorrhoea and diarrhoea after losing 70 cm of ileum}. Which oral drug binds the bile salts and may help?
++ Cholestyramine
+- Omeprazole // يقلل الـ acid
+- Vitamin B12 // لا يربط الـ bile salts
+- Loperamide // لا يربط الـ bile salts
+- Pancreatic enzymes // للـ pancreatic insufficiency
+= ==Oral cholestyramine== يربط الـ bile salts.
+Q C2 11 ~ A patient with short bowel syndrome develops {epigastric pain from a duodenal ulcer}. Which mechanism explains the ulcer?
++ Gastric hypersecretion
+- Loss of bile salts // يسبب gallstones وfat malabsorption
+- Increased oxalate absorption // يسبب renal stones
+- Vitamin B12 deficiency // يسبب anaemia
+- Slow gastric emptying // بعد الـ ileal resection تصبح الـ motility أسرع
+= ==Peptic ulceration related to gastric hypersecretion==.
+Q M2 11 ~ {Gallstones} in short bowel syndrome are due to:
++ Interruption of the enterohepatic cycle of bile salts
+- Increased absorption of dietary oxalate in the colon // هذا للـ renal stones
+- Gastric hypersecretion // هذا للـ peptic ulcer
+- Excess dietary cholesterol // ليس السبب المذكور
+- Haemolysis of red cells // لا علاقة لها هنا
+= انقطاع الـ ==enterohepatic cycle== ← الـ bile salt pool ينقص ← cholelithiasis.
+Q X2 11 ~ Recognised complications of {short bowel syndrome} include all of the following, EXCEPT:
++ Pancreatic pseudocyst
+- Cholelithiasis // من الـ complications
+- Hyperoxaluria from colonic absorption // من الـ complications
+- Peptic ulceration // من الـ complications
+- Renal stones // نتيجة للـ hyperoxaluria
+= الـ ==pseudocyst== يأتي بعد acute pancreatitis.
+Q C3 10 ~ A 33-year-old man had {140 cm of terminal ileum} removed. In addition to regular {parenteral B12}, which dietary advice is most appropriate?
++ Restrict dietary fat
+- Restrict dietary protein // يحتاج إلى الـ protein
+- Increase dietary fat // يزيد الـ steatorrhoea
+- Avoid all carbohydrates // ليست المشكلة
+- Increase oxalate-rich food // يزيد الـ renal stones
+= أكثر من ==100 cm== ← ==fat restriction + parenteral B12==.
+Q M2 9 ~ Which change in {motility} follows resection of the ileum?
++ Faster gastric motility and intestinal transit
+- Slower gastric motility and intestinal transit // العكس
+- Faster gastric motility but slower intestinal transit // الاثنان يصبحان أسرع
+- No change in motility // يوجد تغير واضح
+- Complete paralytic ileus // ليس نتيجة دائمة للـ resection
+= ==Enhancement of gastric motility + acceleration of transit==.
+# p3 | Enteral nutrition: الـ tubes والمشاكل | 13-29
+## متى نبدأ الدعم الغذائي؟ {13}
+- المريض لم يأكل جيدًا ==5 days==، أو نتوقع ذلك.
+- قبل ذلك إذا كان لديه malnutrition.
+## القاعدة الأولى {15}
+استعمل الـ ==alimentary tract كلما أمكن==. الترتيب: normal food ← sip feeding ← tube feeding.
+- ==Sip feeding==: للمريض الذي ==يستطيع الشرب==. كل 200 mL = ==200 kcal + 2 g nitrogen==.
+## طرق الـ tube feeding {18-27}
+%fig feed
+- ==Fine-bore tube==: قطره ==< 3 mm==، من polyurethane أو silicone. أفضل من الـ NGT إذا طال الأمر أكثر من أسبوع، لأن الـ erosions أقل.
+- ==PEG==: عبر الـ abdominal wall إلى الـ stomach بالـ endoscopy. الأفضل إذا احتاج المريض إلى التغذية ==4–6 weeks==.
+- ==Post-pyloric (nasojejunal, jejunostomy)==: ==aspiration أقل== وتحمّل أفضل. الـ nasojejunal يحتاج إلى fluoroscopy أو endoscopy.
+## كيف نعطي الـ feed؟ {20}
+- نبدأ بـ ==20–30 mL/h==، ونصل إلى الهدف خلال ==48–72 h==.
+- نوقفه ==4–5 h ليلًا== لتعود الـ gastric pH إلى الطبيعي.
+## تركيب الـ fine-bore tube {21-22}
+المريض ==semi-recumbent==. بعد التركيب نسحب الـ wire ونتأكد من المكان بـ ==plain abdominal X-ray==.
+## Complications {25, 28-29}
+| النوع | أمثلة
+| ==PEG== | Necrotising fasciitis, abdominal wall abscess, sepsis, persistent gastric fistula
+| Tube | Malposition, blockage, leakage, erosion
+| GIT | ==Diarrhoea==, bloating, vomiting, ==aspiration==, constipation
+| Metabolic | Electrolyte disorders, vitamin and mineral deficiency
+| Infective | Exogenous (handling), endogenous (patient)
+! PEG = 4–6 weeks. Post-pyloric = aspiration أقل. موقع الـ tube يُتأكد منه بـ X-ray.
+=> اسأل: هل يستطيع الشرب؟ sip. هل المدة طويلة؟ PEG. هل يوجد خطر aspiration؟ post-pyloric.
+N مدة الأكل غير الكافي قبل الدعم الغذائي ; 5 days ; 13
+N بداية الـ tube feeding ; 20–30 mL/h ; 20
+N الوصول إلى هدف الـ feeding ; 48–72 h ; 20
+N قطر الـ fine-bore tube ; < 3 mm ; 20
+N مدة تجعل الـ PEG أفضل من الـ NGT ; 4–6 weeks ; 25
+N 200 mL sip feed تعطي ; 200 kcal + 2 g N ; 17
+Q C2 17 ~ An elderly woman recovering from surgery {can drink but has a poor appetite} and does not meet her needs. What is the simplest first step?
++ Sip feeds
+- Total parenteral nutrition // الـ GIT يعمل
+- PEG tube // للتغذية الطويلة
+- Jejunostomy at laparotomy // إجراء كبير وغير ضروري
+- Nasogastric tube // هي تستطيع الشرب
+= ==Oral supplements (sip feeding)== لمن يستطيع الشرب وشهيته ضعيفة.
+Q C2 13 ~ A previously {well-nourished} man is expected to be {unable to eat for a week} after surgery. When should nutritional support be considered?
++ Now, because no intake is expected for 5 days or more
+- After two weeks of no intake // متأخر جدًا
+- Only if the serum albumin falls below 30 g per litre // الـ albumin ليس مقياسًا
+- Only when BMI falls below 15 // متأخر جدًا
+- Never, if he was well nourished // القاعدة تشمله
+= ==5 days== من الأكل غير الكافي، ==أو المتوقع== = نبدأ الدعم.
+Q C2 26 ~ A patient on nasogastric feeding has had two episodes of {aspiration}. Which change is the most appropriate?
++ Post-pyloric feeding through a nasojejunal tube
+- Faster nasogastric infusion // يزيد الـ aspiration
+- PEG feeding into the stomach // لا يزال الـ feed في الـ stomach
+- Larger nasogastric tube with a faster infusion // لا يقلل الـ aspiration
+- Feeding in the flat position // يزيد الـ aspiration
+= ==Post-pyloric feeding== يقلل الـ aspiration ويحسّن التحمّل.
+Q C1 22 ~ A fine-bore feeding tube has just been passed into the stomach. What should be done {before starting the feed}?
++ Check the position by plain abdominal X-ray
+- Give 500 mL of feed as a test of tolerance // خطر إذا كان الـ tube في مكان خاطئ
+- Replace the guide wire // الـ wire يُسحب
+- Lay the patient flat // الوضع semi-recumbent
+- Perform an abdominal CT // غير ضروري
+= المكان يُتأكد منه بـ ==plain abdominal radiography==.
+Q D2 20 ~ Tube feeding is usually {started} at a rate of:
++ 20–30 mL per hour
+- 2–3 mL per hour // قليل جدًا
+- 100–150 mL per hour // سريع في البداية
+- 250 mL per hour // سريع جدًا
+- 500 mL as a bolus every hour // ليست الطريقة المذكورة
+= ==20–30 mL/h== ثم زيادة تدريجية خلال 48–72 h.
+Q M2 20 ~ Why is tube feeding {stopped for 4–5 hours overnight}?
++ To allow gastric pH to return to normal
+- To allow the patient to sleep // ليس السبب المذكور
+- To prevent essential fatty acid deficiency // لا علاقة لها
+- To reduce blood glucose // ليس السبب المذكور
+- To clean the tube // ليس السبب المذكور
+= التوقف يسمح بعودة الـ ==gastric pH== إلى الطبيعي.
+Q D2 20 ~ Compared with a conventional nasogastric tube, a {fine-bore} tube used for more than a week causes:
++ Fewer gastric and oesophageal erosions
+- More oesophageal erosions // أقل
+- More nasal bleeding // لم يُذكر
+- A higher rate of pneumothorax and air leak // هذا مع الـ central line
+- Faster delivery of feed // ليست الميزة المذكورة
+= الـ tube رفيع وطري (==polyurethane or silicone, < 3 mm==) ← erosions أقل.
+Q X2 25 ~ Complications of {PEG} include all of the following, EXCEPT:
++ Pneumothorax
+- Necrotising fasciitis // من الـ complications
+- Persistent gastric fistula after removal // من الـ complications
+- Intra-abdominal wall abscess // من الـ complications
+- Sepsis around the PEG site // من الـ complications
+= ==Pneumothorax== من مشاكل الـ central venous line.
+Q D2 27 ~ Placement of a {nasojejunal} tube usually requires:
++ Fluoroscopy or endoscopy
+- Laparotomy // هذا للـ surgical jejunostomy
+- Bronchoscopy // للـ airway
+- Laparoscopy // ليست المذكورة
+- No imaging at all // يحتاج إلى توجيه
+= الـ tube يجب أن يعبر الـ pylorus، لذلك نحتاج إلى ==fluoroscopy or endoscopy==.
+Q D2 16 ~ Which of the following is an {immunonutrient} added to newer enteral formulas?
++ Arginine
+- Sodium chloride // electrolyte
+- Glucose // مصدر طاقة
+- Cholestyramine // يربط الـ bile salts
+- Lactose // carbohydrate
+= ==Arginine and fish oils== immunonutrients. الـ glutamine والـ fibre لتغذية الـ intestine.
+# p4 | TPN: متى، من أين، وما مشاكله | 30-40
+## التعريف والـ indications {31}
+كل حاجات التغذية عن طريق الـ IV، ==بلا استعمال الـ GIT==. نستعمله إذا فشل الـ enteral أو كان مستحيلًا:
+- ==Massive small bowel resection==.
+- ==Intestinal fistulae==.
+- ==Prolonged intestinal failure==.
+## الطاقة {33}
+Glucose + fat معًا. نادرًا أكثر من ==2000 kcal/day== (25–30 kcal/kg/day).
+## من أين؟ {34-35}
+^ Peripheral ; short-term ; ok ; حتى ==2 weeks==. يتجنب مشاكل الـ central line، لكن يحدث ==thrombophlebitis==.
+^ Central ; long-term ; warn ; ==Subclavian, internal or external jugular==. طرف الـ catheter في الـ ==distal SVC==.
+! بعد الـ central line: ==CXR قبل بدء التغذية==، لاستبعاد الـ pneumothorax والتأكد من مكان الـ tip.
+## Complications {37-40}
+| السبب | النتائج
+| ==Deficiency== | Hypoglycaemia، ونقص Ca, phosphate, Mg، وessential fatty acids, zinc
+| ==Excess glucose== | Hyperglycaemia, hyperosmolar dehydration, ==hepatic steatosis==, ==hypercapnia==, fluid retention
+| ==Excess fat== | Hypercholesterolaemia, ==lipoprotein X==, hypertriglyceridaemia, hypersensitivity
+| ==Excess amino acids== | ==Hyperchloraemic metabolic acidosis==, hypercalcaemia, uraemia
+| ==Sepsis== | Catheter-related, systemic
+| ==Line insertion== | ==Pneumothorax==, arterial damage, air embolism, thoracic duct damage, tamponade
+| ==Line, long-term== | Occlusion, venous thrombosis
+? Glucose زائد = CO2 زائد. Amino acids زائدة = acid زائد.
+=> TPN للـ gut الذي لا يعمل. الـ CXR أولًا، ثم التغذية، ثم المتابعة ضد overfeeding.
+N أقصى مدة للـ peripheral TPN ; 2 weeks ; 34
+N أقصى طاقة معتادة في الـ TPN ; 2000 kcal/day ; 33
+Q C2 31 ~ Which patient has the clearest indication for {total parenteral nutrition}?
++ A man with massive resection of the small intestine
+- A woman with poor appetite who can drink // sip feeding
+- A man with stroke and a normal gut // tube feeding أو PEG
+- A woman on day 1 after hernia repair // تستطيع الأكل
+- A man with facial fractures and a normal gut // tube feeding
+= ==Massive resection==، fistulae، وprolonged intestinal failure.
+Q C2 34 ~ A patient needs parenteral feeding for {ten days only}. Peripheral access is chosen. What is its main {limitation}?
++ Thrombophlebitis
+- Pneumothorax // مع الـ central insertion
+- Cardiac tamponade // مع الـ central insertion
+- Thoracic duct injury // مع الـ central insertion
+- Air embolism // مع الـ central insertion
+= الـ peripheral route محدود بسبب ==thrombophlebitis==.
+Q D2 34 ~ Peripheral parenteral nutrition is suitable for a period of {up to}:
++ 2 weeks
+- 2 days // أقصر من المذكور
+- 6 weeks // طويل، ويحتاج إلى central
+- 3 months // طويل، ويحتاج إلى central
+- 1 year // طويل، ويحتاج إلى central
+= ==Short-term: up to 2 weeks==.
+Q M2 35 ~ The tip of a central feeding catheter should lie in the {distal superior vena cava} mainly to reduce the risk of:
++ Central venous or cardiac thrombosis
+- Hyperglycaemia // بسبب الـ glucose الزائد
+- Uraemia // بسبب الـ amino acids الزائدة
+- Hepatic steatosis // بسبب الـ glucose الزائد
+- Thrombophlebitis of the arm veins // هذا للـ peripheral
+= المكان الصحيح للـ tip يقلل الـ ==central venous or cardiac thrombosis==.
+Q C3 38 ~ A ventilated patient on TPN develops {hypercapnia and a fatty liver}. Which component is most likely given in excess?
++ Glucose
+- Fat emulsion // يسبب hypertriglyceridaemia وlipoprotein X
+- Amino acids // تسبب metabolic acidosis وuraemia
+- Zinc // المشكلة عادةً في نقصه
+- Phosphate // المشكلة عادةً في نقصه
+= ==Excess glucose== ← CO2 أكثر + ==hepatic steatosis==.
+Q D2 39 ~ Formation of {lipoprotein X} during parenteral nutrition is a result of excess:
++ Fat
+- Glucose // يسبب hyperglycaemia وsteatosis
+- Amino acids // تسبب acidosis وuraemia
+- Vitamin C // لم يُذكر
+- Water // يسبب fluid overload
+= ==Excess fat==: hypercholesterolaemia, lipoprotein X, hypertriglyceridaemia, hypersensitivity.
+Q X2 40 ~ Complications occurring {on insertion} of a central feeding line include all of the following, EXCEPT:
++ Hypertriglyceridaemia
+- Pneumothorax // عند الـ insertion
+- Air embolism // عند الـ insertion
+- Damage to an adjacent artery // عند الـ insertion
+- Thoracic duct damage // عند الـ insertion
+= ==Hypertriglyceridaemia== من overfeeding بالـ fat.
+Q D2 35 ~ Which vein is used for {central} venous access during TPN?
++ Subclavian vein
+- Cephalic vein at the wrist // peripheral
+- Great saphenous vein // ليست المذكورة
+- Femoral artery // artery وليست vein
+- Dorsal vein of the hand // peripheral
+= ==Subclavian, internal jugular or external jugular==.
+Q C2 37 ~ A malnourished patient starts TPN and becomes weak with a very {low serum phosphate}. This complication is classified as:
++ Nutrient deficiency
+- Excess glucose // يسبب hyperglycaemia وsteatosis
+- Excess fat // يسبب hyperlipidaemia
+- Catheter sepsis // يسبب fever وrigors
+- Line insertion injury // مثل pneumothorax
+= نقص phosphate, Ca, Mg والـ glucose = ==nutrient deficiency==.
+E p4 | Routes of nutritional support | For each patient, select the SINGLE most appropriate route of feeding.
+o Central parenteral nutrition // للـ intestinal failure الطويل
+o Conventional nasogastric tube // للتغذية القصيرة
+o Nasojejunal tube // يقلل الـ aspiration
+o Normal oral diet // للمريض الذي يأكل جيدًا
+o Percutaneous endoscopic gastrostomy // للتغذية 4–6 weeks أو أكثر
+o Peripheral parenteral nutrition // حتى 2 weeks
+o Sip feeding // لمن يستطيع الشرب وشهيته ضعيفة
+i C2 25 ~ A 66-year-old man with a stroke cannot swallow and will need gastric feeding for {at least two months}. = Percutaneous endoscopic gastrostomy ; أكثر من ==4–6 weeks== والـ gut سليم ← PEG.
+i C2 31 ~ A 29-year-old woman has only {60 cm of small bowel left} and cannot maintain her nutrition for months. = Central parenteral nutrition ; ==Massive resection== مع حاجة طويلة ← central TPN.
+i C2 26 ~ A 52-year-old man in intensive care {aspirates} his gastric feeds repeatedly. His intestine works normally. = Nasojejunal tube ; ==Post-pyloric== تقلل الـ aspiration.
+i C2 34 ~ A 45-year-old man has ileus that is expected to last {8 days}. He needs parenteral feeding, and the team wants to avoid central line complications. = Peripheral parenteral nutrition ; أقل من ==2 weeks== ← peripheral.
+i C1 17 ~ A 70-year-old woman {drinks well}, but eats only half of her meals after a hip operation. = Sip feeding ; تستطيع الشرب ← ==200 kcal لكل carton==.

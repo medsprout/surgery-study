@@ -1,0 +1,263 @@
+@ s02 | Metabolic Response to Injury | كيف يستجيب الجسم للإصابة | metab
+> 3 أجزاء: الـ homeostasis وشدة الاستجابة، ثم الـ hormones والـ cytokines التي تقودها، ثم الـ ebb and flow phases.
+# p1 | Homeostasis وشدة الاستجابة: SIRS وCARS | 2-6, 14
+## الفكرة {2-3}
+الـ ==homeostasis== أساس الـ normal physiology. هدف الجراح أن يحافظ عليه أو يعيده.
+^ Elective surgery ; preserve ; ok ; نحافظ عليه بـ ==minimal access surgery== و==stress-free perioperative care==.
+^ Emergency surgery ; restore ; bad ; نعيده بـ ==resuscitation== و==critical care== (organ support).
+## الاستجابة graded {4-5}
+كلما زادت الإصابة زادت الاستجابة الـ metabolic والـ immunological.
+| بعد elective surgery متوسطة | بعد major trauma or sepsis
+| ارتفاع ==transient and modest== في temperature, HR, RR, energy expenditure, WBC | ==SIRS==, hypermetabolism, marked catabolism, shock, ==MODS==
+## من SIRS إلى CARS {6, 14}
+- البداية ==proinflammatory==، ويقودها الـ ==innate immune system==: macrophages, neutrophils, dendritic cells.
+- الـ cytokines الأولى: ==IL-1, IL-6 and TNFα==.
+- بعدها بسرعة ترتفع الـ antagonists: ==IL-1Ra and TNF-sR==.
+- إذا طالت أو زادت ← ==CARS== (compensatory anti-inflammatory response syndrome): ==suppressed immunity== ومقاومة أقل للـ infection.
+^ SIRS ; proinflammatory ; bad ; البداية: التهاب في كل الجسم.
+^ CARS ; anti-inflammatory ; n ; بعده: المناعة ضعيفة، والـ infection أسهل.
+? تذكر الترتيب: S قبل C بعكس الأبجدية. الالتهاب أولًا، ثم compensation.
+=> الإصابة الكبيرة = SIRS أولًا، ثم CARS مع ضعف المناعة، وقد تنتهي بـ MODS.
+Q C2 4 ~ On the first day after an uncomplicated {elective} hysterectomy, a 40-year-old woman has a temperature of 37.6°C, a pulse of 92 and a {slightly raised WBC}. These findings most likely represent:
++ A normal transient response to intermediate surgery
+- Multiple organ dysfunction syndrome // يحتاج إلى major trauma أو sepsis مع فشل أعضاء
+- Compensatory anti-inflammatory response syndrome // يأتي متأخرًا مع ضعف المناعة
+- The ebb phase of severe injury // فيه hypothermia وhypovolaemia
+- Septic shock // لا يوجد shock ولا علامات sepsis
+= بعد elective surgery متوسطة يحدث ارتفاع ==transient and modest== في الـ temp, HR, RR, WBC.
+Q C2 6 ~ Two weeks after severe burns, a 33-year-old man develops repeated infections because of {suppressed immunity}. This state is best described as:
++ CARS
+- SIRS // proinflammatory، وليس immune suppression
+- MODS // فشل أكثر من organ
+- Ebb phase // في أول 24–48 h
+- Homeostasis // الحالة الطبيعية المستقرة
+= الـ ==CARS== = immunity ضعيفة وdiminished resistance to infection بعد مرحلة الـ SIRS.
+Q M1 6 ~ The early proinflammatory state after major injury is driven primarily by cells of the {innate} immune system, such as:
++ Macrophages and neutrophils
+- T cells and B cells // adaptive immune system
+- Plasma cells and T cells // adaptive immune system
+- Memory B cells // adaptive immune system
+- Erythrocytes and platelets // ليست immune cells رئيسية هنا
+= الـ innate: ==macrophages, neutrophils, dendritic cells==. أما T and B cells فهي adaptive.
+Q M2 14 ~ In SIRS, the initial rise in IL-1 and TNFα is followed rapidly by an increase in plasma levels of:
++ IL-1Ra and soluble TNF receptors
+- IL-1Ra and insulin receptors // الـ insulin receptors ليست جزءًا من هذا التوازن
+- Complement C3 and C5 // لم تُذكر هنا
+- Albumin and prealbumin // proteins من الـ liver، وليست antagonists
+- Interferon and histamine // ليست الـ antagonists المذكورة
+= الـ antagonists والـ soluble receptors: ==IL-1Ra and TNF-sR==.
+Q D1 3 ~ Which measure helps to {preserve} homeostasis in {elective} surgery?
++ Minimal access surgery
+- Organ support in intensive care // للـ emergency والحالات الحرجة
+- Massive transfusion // للـ haemorrhage
+- Prolonged bed rest // يسبب muscle wasting
+- Damage control laparotomy // للـ severe trauma
+= في الـ elective: ==minimal access surgery and stress-free perioperative care==.
+Q X2 5 ~ Marked consequences of {major trauma or sepsis} include all of the following, EXCEPT:
++ Reduced energy expenditure
+- SIRS // من النتائج
+- Marked catabolism // من النتائج
+- Shock // من النتائج
+- Multiple organ dysfunction // من النتائج
+= بعد major trauma يحدث ==hypermetabolism==، أي أن الـ energy expenditure يزيد.
+Q M2 4 ~ The statement that "the response to injury is {graded}" means that:
++ More severe injury produces a greater response
+- All injuries produce the same response // عكس معنى graded
+- Only infected wounds produce a response // الـ surgery وحدها تسبب استجابة
+- The response starts after one week // تبدأ وقت الإصابة
+- Elective surgery produces no response // يوجد ارتفاع transient and modest
+= ==The more severe the injury, the greater the response== في الـ metabolism والـ immunity.
+# p2 | Mediators: الـ hormones والـ cytokines | 8-14
+## الطريق العصبي {8}
+الـ pain ينتقل هكذا: ==afferent nociceptive neurones ← spinal cord ← thalamus ← hypothalamus ← pituitary==.
+## محور الـ cortisol {9}
+- الـ hypothalamus يفرز ==CRF== ← الـ anterior pituitary تفرز ==ACTH== ← الـ adrenals تفرز ==cortisol==.
+- الـ hypothalamus يفعّل أيضًا الـ ==sympathetic nervous system== ← ==adrenaline== و==glucagon==.
+## هرمونات أخرى {10}
+- تغير في الـ insulin release and sensitivity.
+- زيادة ==prolactin and GH==.
+- ==نقص== نشاط الـ peripheral thyroid hormones والـ gonadal function.
+- وظائف الـ ==GH==: ==lipolytic==، وinsulin-antagonising، وproinflammatory.
+## Acute مقابل chronic {11}
+^ Acute phase ; short-term survival ; ok ; الـ pituitary نشيطة، والـ counter-regulatory hormones عالية: ==cortisol, glucagon, adrenaline==.
+^ Chronic phase ; chronic wasting ; bad ; ==Hypothalamic suppression==، وانخفاض هرمونات الـ target organs.
+## الـ cytokines {13}
+==IL-1, TNFα, IL-6, IL-8== تُنتج خلال أول ==24 hours==. وظائفها:
+- الـ hypothalamus: ==pyrexia== وزيادة الـ stress response.
+- الـ skeletal muscle: ==proteolysis==.
+- الـ liver: ==acute phase proteins==.
+- الأنسجة: ==peripheral insulin resistance==.
+## الـ immune system {12}
+الـ innate (خصوصًا ==macrophages==) يعمل مع الـ adaptive (T and B cells) لإنتاج الاستجابة.
+! Insulin ليس counter-regulatory hormone. الثلاثة هي: cortisol, glucagon, adrenaline.
+=> الـ hypothalamus هو المركز: يفرز CRF، ويفعّل الـ sympathetic، ويتأثر بالـ cytokines.
+N الـ proinflammatory cytokines تُنتج خلال أول ; 24 hours ; 13
+Q M1 9 ~ {CRF} released from the hypothalamus directly increases the secretion of which hormone from the {anterior pituitary}?
++ ACTH
+- Cortisol // من الـ adrenals، بتأثير ACTH
+- Adrenaline // عن طريق الـ sympathetic nervous system
+- Aldosterone // من الـ adrenals
+- Glucagon // من الـ pancreas
+= ==CRF ← ACTH ← cortisol==.
+Q M2 11 ~ Which group contains the three {counter-regulatory} hormones that are elevated in the {acute phase} of injury?
++ Cortisol, glucagon and adrenaline
+- Insulin, glucagon and thyroxine // الـ insulin ضدها، والـ thyroid يقل نشاطه
+- Insulin, prolactin and testosterone // الـ gonadal function تقل
+- Cortisol, insulin and oxytocin // الـ insulin ليس counter-regulatory
+- Aldosterone, thyroxine and oestrogen // ليست المجموعة المذكورة
+= ==Cortisol, glucagon, adrenaline==: كلها ترفع الـ glucose وتعمل عكس الـ insulin.
+Q C3 11 ~ A 58-year-old man has been in intensive care for {five weeks} after pancreatitis. He is wasting, and his {target organ hormone levels are low}. Which mechanism explains this chronic phase?
++ Hypothalamic suppression
+- Actively secreting pituitary // هذا في الـ acute phase
+- Excess ACTH secretion // هذا في الـ acute phase
+- Primary adrenal hyperplasia // لم تُذكر، ولا تفسر انخفاض كل الهرمونات
+- Increased CRF release // يحدث مبكرًا، في الـ acute phase
+= في الـ chronic phase: ==hypothalamic suppression== وانخفاض هرمونات الـ target organs، وهذا يساهم في الـ wasting.
+Q M2 10 ~ Growth hormone rises after injury. Which is one of its {metabolic actions}?
++ Lipolysis
+- Increased insulin sensitivity // هو insulin-antagonising
+- Anti-inflammatory effect // له خصائص proinflammatory
+- Sodium reabsorption // هذا عمل الـ aldosterone
+- Glycogen storage // الاستجابة هنا هي mobilisation
+= الـ GH: ==lipolytic, insulin-antagonising and proinflammatory==.
+Q M2 13 ~ Proinflammatory cytokines cause {fever} after injury by acting on the:
++ Hypothalamus
+- Liver // هنا تحفز acute phase proteins
+- Skeletal muscle // هنا تسبب proteolysis
+- Adrenal cortex // يتأثر بالـ ACTH
+- Spinal cord // جزء من طريق الـ pain
+= الـ cytokines تعمل على الـ ==hypothalamus== فتسبب pyrexia.
+Q X2 13 ~ Actions of IL-1, IL-6 and TNFα after injury include all of the following, EXCEPT:
++ Increased peripheral insulin sensitivity
+- Proteolysis in skeletal muscle // من عملها
+- Acute phase protein production in the liver // من عملها
+- Pyrexia // من عملها
+- Augmentation of the hypothalamic stress response // من عملها
+= الـ cytokines تسبب ==insulin resistance==، أي عكس الـ sensitivity.
+Q D2 10 ~ Which hormonal change is expected after major injury?
++ Inactivation of peripheral thyroid hormones
+- Reduced secretion of growth hormone by the pituitary // يزيد
+- Reduced secretion of prolactin // يزيد
+- Increased gonadal function // تقل
+- Reduced secretion of glucagon // يزيد
+= بعد الإصابة: ==GH and prolactin تزيد==، والـ ==thyroid and gonadal function تقل==.
+Q M2 8 ~ In the classical neuroendocrine pathway of the stress response, {afferent nociceptive} signals pass from the spinal cord to the thalamus and then to the:
++ Hypothalamus
+- Adrenal medulla // عضو مستهدف في النهاية
+- Cerebellum // ليس جزءًا من الطريق المذكور
+- Posterior pituitary only // الـ pituitary بعد الـ hypothalamus
+- Vagal nucleus // لم يُذكر في الطريق
+= الترتيب: nociceptive neurones ← spinal cord ← thalamus ← ==hypothalamus== ← pituitary.
+# p3 | Ebb and flow phases | 15-24
+## الموديل {15, 24}
+الاستجابة مرحلتان: ==ebb== (الجسم يهدأ ويوفر)، ثم ==flow== (الجسم يحرق ويصلح).
+%fig ebb
+## Ebb phase {16-18}
+- تبدأ وقت الإصابة وتستمر ==24–48 hours==.
+- الـ resuscitation الجيد ==يخففها ولا يلغيها==.
+- العلامات: ==hypovolaemia==، وانخفاض الـ ==BMR==، وانخفاض الـ ==cardiac output==، و==hypothermia==، و==lactic acidosis==.
+- الـ hormones: ==catecholamines, cortisol, aldosterone==.
+- شدتها تعتمد على مقدار الـ blood loss وتحفيز الـ somatic afferent nerves.
+- هدفها: توفير ==circulating volume and energy stores==.
+## Flow phase {19-21}
+- hypermetabolic، وتقابل الـ ==SIRS==.
+- العلامات: tissue oedema، وارتفاع BMR وcardiac output وtemperature وO2 consumption وgluconeogenesis، مع ==leukocytosis==.
+- ==Catabolic: 3–10 days==، ثم ==anabolic: weeks== (recovery and repair).
+## المقارنة {17, 20}
+| | Ebb | Flow
+| BMR | ==ينخفض== | ==يرتفع==
+| Cardiac output | ينخفض | يرتفع
+| Temperature | ==Hypothermia== | ترتفع
+| المشكلة | Shock | Catabolism
+## الـ catabolic phase بالتفصيل {22-23}
+- counter-regulatory hormones والـ cytokines ← ==fat and protein mobilisation== ← weight loss و==زيادة الـ urinary nitrogen==.
+- الـ insulin ==عالٍ لكن يوجد insulin resistance== ← poor glycaemic control.
+- أي complication تزيد الاستجابة ← ==vicious catabolic cycle==.
+! السلايد 22 يضع insulin مع الـ counter-regulatory hormones. الـ insulin يرتفع فعلًا، لكنه ليس واحدًا منها.
+=> Ebb = كل شيء ينخفض (24–48 h). Flow = كل شيء يرتفع (3–10 days ثم weeks).
+N مدة الـ ebb phase ; 24–48 hours ; 16
+N مدة الـ catabolic phase ; 3–10 days ; 21
+N مدة الـ anabolic phase ; weeks ; 21
+Q C2 17 ~ {One hour} after a road traffic accident, a 25-year-old man is {hypothermic} with a low cardiac output and lactic acidosis. Which phase is he in?
++ Ebb phase
+- Catabolic flow phase // فيه temperature وcardiac output مرتفعان
+- Anabolic flow phase // يأتي بعد أيام ويستمر أسابيع
+- Chronic neuroendocrine phase // بعد أسابيع
+- Compensatory anti-inflammatory phase // متأخر، مع ضعف المناعة
+= ==Hypothermia, low cardiac output, lactic acidosis== في أول ساعات = ebb phase.
+Q C2 20 ~ On the {fifth day} after multiple fractures, a 30-year-old woman has a raised temperature, {tachycardia and leukocytosis} without infection, and is losing weight. This is best explained by:
++ The catabolic part of the flow phase
+- The ebb phase // ينتهي خلال 24–48 h
+- The anabolic part of the flow phase // فيه recovery وليس weight loss
+- Simple starvation // لا يسبب leukocytosis ولا hypermetabolism
+- Hypothalamic suppression // في الـ chronic phase
+= اليوم الخامس يقع ضمن ==3–10 days== = catabolic phase، مع hypermetabolism.
+Q D1 16 ~ The {ebb phase} usually lasts for:
++ 24–48 hours
+- 1–2 hours // أقصر من المذكور
+- 3–10 days // هذه مدة الـ catabolic phase
+- 2–3 weeks // هذه ضمن الـ anabolic phase
+- 3 months // لا علاقة لها بالـ ebb
+= ==24–48 hours== من وقت الإصابة.
+Q M2 18 ~ The main {physiological role} of the ebb phase is to:
++ Conserve circulating volume and energy stores
+- Mobilise fat and protein for repair // هذا دور الـ flow
+- Increase oxygen consumption // يحدث في الـ flow
+- Raise body temperature to kill bacteria // الحرارة تنخفض في الـ ebb
+- Increase urinary nitrogen excretion // يحدث في الـ catabolic phase
+= الـ ebb = ==conserve== الـ volume والـ energy من أجل recovery and repair.
+Q M3 22 ~ On day 4 after major surgery, a non-diabetic patient has high insulin levels but {poor glycaemic control}. The best explanation is:
++ Insulin resistance
+- Destruction of pancreatic beta cells // الـ insulin عالٍ، فالـ beta cells تعمل
+- Excess insulin sensitivity // كان سيسبب hypoglycaemia
+- Reduced glucose production // الـ gluconeogenesis يزيد
+- Low cortisol levels // الـ cortisol يرتفع
+= في الـ catabolic phase: الـ insulin يزيد، لكن مع ==significant insulin resistance==.
+Q X2 20 ~ The {flow phase} is characterised by all of the following, EXCEPT:
++ Reduced cardiac output
+- Increased gluconeogenesis // من صفات الـ flow
+- Tissue oedema // بسبب vasodilatation وcapillary leakage
+- Leukocytosis // من صفات الـ flow
+- Increased oxygen consumption // من صفات الـ flow
+= ==Reduced cardiac output== من صفات الـ ebb. في الـ flow يزيد.
+Q M2 16 ~ What is the effect of {proper resuscitation} on the ebb phase?
++ It attenuates it but cannot abolish it
+- It abolishes the response completely in all patients // المحاضرة: not completely abolished
+- It has no effect on it // يخففها
+- It prolongs it to 10 days // لا يطيلها
+- It converts it into CARS // تتحول إلى flow phase
+= الـ resuscitation ==attenuates but does not abolish== الـ ebb phase، ثم تبدأ الـ flow.
+Q M2 17 ~ Which hormones {regulate the ebb phase}?
++ Catecholamines, cortisol and aldosterone
+- Insulin, GH and prolactin // ليست المنظمة للـ ebb
+- Thyroxine, cortisol and oestrogen // الـ thyroid والـ gonads يقل نشاطهما
+- Glucagon, oxytocin and ADH // ليست المجموعة المذكورة
+- Insulin, thyroxine and aldosterone // الـ insulin والـ thyroxine ليسا منها
+= ==Catecholamines, cortisol, aldosterone== (بعد تفعيل الـ renin–angiotensin system).
+Q M2 20 ~ {Tissue oedema} during the flow phase results mainly from:
++ Vasodilatation and increased capillary leakage
+- Vasoconstriction and low cardiac output // هذا أقرب إلى الـ ebb
+- Lymphatic obstruction by scar tissue // ليس السبب المذكور
+- Hypothermia and lactic acidosis // من صفات الـ ebb
+- Reduced metabolic rate // الـ BMR يزيد في الـ flow
+= السلايد: oedema from ==vasodilatation and increased capillary leakage==.
+Q M2 22 ~ Increased {urinary nitrogen} excretion in the catabolic phase indicates:
++ Breakdown of body protein
+- Breakdown of glycogen // لا يحتوي على nitrogen
+- Synthesis of new muscle // كان سيقلل الـ nitrogen loss
+- Fat storage // الـ fat لا يحتوي على nitrogen
+- Recovery of renal function // ليس المعنى هنا
+= الـ nitrogen يأتي من الـ ==protein==. زيادته في الـ urine = protein catabolism.
+E p3 | Phases and syndromes after injury | For each patient, select the SINGLE most appropriate phase or syndrome.
+o Anabolic flow phase // recovery and repair لأسابيع
+o Catabolic flow phase // من اليوم 3 إلى 10، مع weight loss
+o Chronic neuroendocrine phase // hypothalamic suppression بعد أسابيع
+o Compensatory anti-inflammatory response syndrome // immunity ضعيفة وinfections
+o Ebb phase // أول 24–48 h، مع hypothermia
+o Multiple organ dysfunction syndrome // فشل أكثر من organ
+o Simple starvation // نقص الغذاء مع BMR منخفض
+i C1 17 ~ A 19-year-old man arrives {30 minutes} after a fall. He is {cold}, hypotensive and has lactic acidosis. = Ebb phase ; أول ساعات مع ==hypothermia and low output== = ebb phase.
+i C2 21 ~ {Four weeks} after major burns, a 28-year-old man is eating well, {gaining weight} and his wounds are healing. = Anabolic flow phase ; ==Recovery and repair== يستمران أسابيع في الـ anabolic phase.
+i C2 22 ~ {Six days} after a laparotomy for trauma, a 44-year-old woman is losing weight, has {hyperglycaemia} and passes a large amount of nitrogen in the urine. = Catabolic flow phase ; اليوم السادس مع ==protein loss and insulin resistance== = catabolic phase.
+i C2 6 ~ After surviving severe sepsis, a 61-year-old man develops new infections. Tests show {suppressed immune function}. = Compensatory anti-inflammatory response syndrome ; ==Suppressed immunity== بعد SIRS = CARS.
+i C2 5 ~ A 50-year-old man with severe sepsis develops {renal failure, liver failure and respiratory failure} together. = Multiple organ dysfunction syndrome ; فشل أكثر من organ معًا = ==MODS==.

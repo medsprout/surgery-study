@@ -1,0 +1,340 @@
+@ s06 | Early Management of Severe Trauma | أول ساعة مع مريض الـ trauma | trauma
+> 4 أجزاء: الـ external bleeding والـ airway، ثم الـ breathing والـ circulation، ثم الـ GCS والـ exposure، ثم الـ damage control surgery.
+# p1 | الترتيب cABCDE: الـ bleeding ثم الـ airway | 2-13
+## قبل الوصول {2-3}
+- التقييم يبدأ ==prehospital==: age, gender, ==mechanism of injury==, vital signs, GCS.
+- الـ trauma team يطبق مبادئ ==ATLS== لعلاج الـ life-threatening injuries في الـ ==primary survey==.
+## الترتيب {5}
+%fig trauma
+? حرف c الصغير يأتي أولًا: الـ massive bleeding يقتل أسرع من الـ airway.
+## c: الـ massive external bleeding {6-7}
+- نوقفه ==قبل الـ airway==. أغلبه من gunshot أو blast.
+- الخطوات: ==packs and direct pressure== ← إذا فشل في الـ limb ← ==tourniquet proximal== للجرح.
+- ==نسجل وقت الـ tourniquet==، لأن الـ limb يصبح ischaemic ويحتاج إلى surgery عاجلة.
+## A: الـ airway مع حماية الـ cervical spine {8}
+كل مريض trauma: ==cervical spine immobilised==. الخطوات بالترتيب:
+- ==Suction== للدم والـ secretions.
+- ==Jaw thrust, chin lift==.
+- ==Oropharyngeal or nasopharyngeal airway==.
+- ==Cuffed endotracheal tube== (advanced airway).
+! الترتيب cABCDE. وقت الـ tourniquet يُسجل دائمًا.
+=> أوقف النزف الظاهر، احمِ الرقبة، افتح الـ airway خطوة بخطوة.
+Q C2 6 ~ A man has {pulsatile bleeding from the thigh} after a blast. His airway is noisy. What should be done {first}?
++ Control the external bleeding with packs and pressure
+- Insert a cuffed endotracheal tube // الـ massive bleeding أولًا
+- Obtain a whole body CT // بعد الـ primary survey
+- Calculate the GCS // هذا D
+- Give 2 litres of warm crystalloid as fast as possible // لا توقف النزف، وتزيد الـ coagulopathy
+= في ==cABCDE== الـ exsanguinating bleeding قبل الـ airway.
+Q C2 6 ~ {Direct pressure has failed} to stop arterial bleeding from a gunshot wound of the forearm. What is the next step?
++ Tourniquet proximal to the wound
+- Tourniquet distal to the wound // لا يوقف الـ arterial inflow
+- Tranexamic acid only // مساعد، ولا يكفي وحده
+- Wait for the surgeon to arrive // النزف يقتل بسرعة
+- Remove the packs and look again // يزيد النزف
+= فشل الـ direct pressure في الـ limb ← ==tourniquet proximal==.
+Q M2 7 ~ Why must the {time of tourniquet application} be recorded?
++ Because the limb is ischaemic while it is applied
+- Because it must stay for at least 24 hours // خطر كبير على الـ limb
+- Because it guides the antibiotic dose // لا علاقة لها
+- Because it determines the GCS // لا علاقة لها
+- Because it is a legal document only // السبب طبي
+= الـ limb بلا دم، فيحتاج إلى ==urgent surgical control== لإعادة الـ perfusion.
+Q D2 8 ~ In a compromised airway, what is the {first} step?
++ Suction of blood and secretions
+- Cuffed endotracheal tube // آخر خطوة
+- Nasopharyngeal airway // بعد الـ manoeuvres
+- Jaw thrust // بعد تنظيف الـ airway
+- Emergency surgical airway // ليست الخطوة الأولى
+= ==Clear by suction== ← jaw thrust or chin lift ← oro/nasopharyngeal ← ETT.
+Q C2 8 ~ An unconscious motorcyclist still has an obstructed airway {after suction, jaw thrust and an oropharyngeal airway}. What is the next step?
++ Cuffed endotracheal tube
+- Repeat the chin lift only // جُربت الـ manoeuvres
+- Remove the cervical collar // يجب حماية الـ cervical spine
+- Insert a chest drain // هذا لـ B
+- Apply a pelvic binder // هذا لـ C
+= الخطوة الأخيرة هي ==advanced airway==: cuffed ETT.
+Q D1 5 ~ In the primary survey {cABCDE}, the letter {D} stands for:
++ Disability (neurological status)
+- Drugs and fluids given before arrival // ليس المعنى
+- Drainage of the chest // هذا ضمن B
+- Damage control // استراتيجية جراحية لاحقة
+- Deformity of the limbs // ضمن الـ secondary survey
+= ==D = disability==: GCS, pupils, limb movement.
+Q D2 8 ~ Which statement about the {cervical spine} in trauma is correct?
++ It should be immobilised in all trauma patients
+- It is protected only if there is neck pain // كل المرضى
+- It is assessed after the abdomen // الحماية من البداية
+- It is protected only in unconscious patients // كل المرضى
+- Immobilisation is stopped before intubation // الحماية تستمر
+= ==All trauma patients== يحتاجون إلى cervical spine immobilisation throughout.
+Q D2 2 ~ Early assessment of a severely injured patient should {begin}:
++ In the prehospital environment
+- After arrival in the ward // متأخر جدًا
+- After the CT scan // متأخر
+- During the secondary survey // متأخر
+- In the operating theatre // متأخر
+= التقييم يبدأ ==prehospital==.
+# p2 | Breathing والـ circulation والـ transfusion | 14-24
+## B: Breathing {14}
+- كل المرضى: ==high-flow oxygen==.
+- 3 مشاكل قاتلة: ==tension pneumothorax, haemothorax, flail segment==.
+- يجب أن يكون الـ ==chest drain== جاهزًا.
+## C: Circulation {16-18}
+- ==خطان IV كبيران على الأقل==. إذا لم نستطع: central أو ==intraosseous==.
+- دم للـ ==cross-match, Hb, venous lactate==.
+- علامات الـ shock: جلد ==pale, cool, sweaty==، و==pulse > 100==، وBP منخفض.
+- ==Pelvic binder== لكل مريض unstable مع ==blunt trauma==، ولا يُزال حتى نستبعد الـ pelvic fracture.
+- أي hypotension في الـ trauma = ==hypovolaemia== حتى يثبت العكس.
+## لماذا الدم وليس الـ crystalloid؟ {19-20}
+الـ crystalloid الزائد يسبب ==haemodilution==، ويزيد الـ ==coagulopathy== وخطر الـ ==ARDS==.
+^ Avoid ; crystalloid / colloid ; bad ; كميات كبيرة تخفف الدم وتمنع الـ clotting.
+^ Give ; warmed blood products ; ok ; ==1 RBC : 1 FFP : 1 platelets== مع تدفئتها.
+## Tranexamic acid {21}
+- ==Antifibrinolytic==: يقلل الـ mortality في الـ blunt والـ penetrating.
+- ==1 g خلال 10 min، ثم 1 g خلال 8 h==.
+- يجب أن يُعطى ==خلال 3 hours== من الإصابة.
+- لمن لديه: ==systolic BP < 110 or pulse > 110==.
+## أين النزف؟ {22-24}
+- 5 أماكن: ==chest, abdomen, pelvis, long bones, external==.
+- ==Whole body CT with IV contrast== هو الـ ==gold standard==.
+- ==FAST==: right upper quadrant, left upper quadrant, subxyphoid, suprapubic.
+! TXA خلال 3 h. النسبة 1:1:1. الـ gold standard هو WBCT.
+=> أوقف النزف، أعطِ دمًا دافئًا 1:1:1، وTXA خلال 3 ساعات.
+N TXA يجب أن يُعطى خلال ; 3 hours ; 21
+N جرعة TXA ; 1 g in 10 min, then 1 g in 8 h ; 21
+N Massive transfusion ratio (RBC : FFP : platelets) ; 1 : 1 : 1 ; 20
+N Pulse يدل على shock ; > 100/min ; 17
+N TXA حسب الـ BP والـ pulse ; systolic < 110 or pulse > 110 ; 21
+Q C2 21 ~ A 40-year-old man with a stab wound arrives {two hours} after injury. BP is 95/60 and pulse 124. Regarding {tranexamic acid}, the best action is:
++ Give 1 g IV over 10 minutes, then 1 g over 8 hours
+- Withhold it because the injury is penetrating // يفيد في الـ blunt والـ penetrating
+- Withhold it because more than one hour has passed // الحد 3 hours
+- Give 1 g IV over 8 hours only // الجرعة الأولى خلال 10 min
+- Wait for the CT result before giving it // يُعطى عند الشك بنزف مهم
+= خلال ==3 h==، وsystolic < 110 وpulse > 110 ← نعطيه فورًا.
+Q M2 21 ~ Tranexamic acid reduces death from bleeding because it is:
++ An antifibrinolytic drug
+- A fibrinolytic drug // عكس عمله
+- An anticoagulant // يزيد النزف
+- A vasopressor // لا يرفع الـ BP مباشرة
+- A platelet transfusion product // هو drug، وليس blood product
+= ==Antifibrinolytic== = يمنع تفكك الـ clot.
+Q C2 20 ~ A severely injured patient in {hypovolaemic shock} needs massive transfusion. What is the target {ratio} of packed red cells, fresh frozen plasma and platelets?
++ 1 : 1 : 1
+- 3 : 1 : 1 // ليست النسبة المذكورة
+- 1 : 3 : 1 // ليست النسبة المذكورة
+- 6 : 1 : 0 // بلا platelets
+- 4 : 2 : 1 // ليست النسبة المذكورة
+= ==1:1:1==، وكل الـ products دافئة.
+Q M2 19 ~ Giving a trauma patient {large volumes of crystalloid} is harmful mainly because it:
++ Dilutes the blood and worsens coagulopathy
+- Raises the haematocrit // ينخفض
+- Causes severe hypertension and haemorrhagic stroke // ليس الضرر المذكور
+- Lowers the risk of ARDS // يزيده
+- Warms the patient // قد يزيد الـ hypothermia
+= ==Haemodilution, coagulopathy and ARDS==.
+Q C2 23 ~ A 32-year-old woman with {multiple injuries} is stable after the first steps of resuscitation. Which investigation is the {gold standard}?
++ Whole body CT with IV contrast
+- Chest and pelvic X-rays only // استعمالها يقل لصالح الـ CT
+- FAST scan // مفيد، لكنه ليس الـ gold standard
+- MRI of the spine // ليس للتقييم السريع
+- Diagnostic laparoscopy // إجراء جراحي
+= ==CT from head to pelvis with IV contrast== = gold standard.
+Q X2 24 ~ The standard views of a {FAST} scan include all of the following, EXCEPT:
++ Occipital
+- Subxyphoid // من الـ views
+- Right upper quadrant // من الـ views
+- Left upper quadrant // من الـ views
+- Suprapubic // من الـ views
+= أربعة أماكن: ==subxyphoid, RUQ, LUQ, suprapubic==.
+Q C2 16 ~ In a shocked trauma patient, peripheral veins {cannot be cannulated}. Which route should be used next?
++ Intraosseous access
+- Oral fluids // خطر الـ aspiration ولا تفيد في الـ shock
+- Intramuscular fluids // لا تُمتص في الـ shock
+- Subcutaneous infusion // بطيئة جدًا
+- Nasogastric tube // ليس لتعويض الدم
+= ==Central or intraosseous== إذا كان الـ peripheral صعبًا.
+Q C2 17 ~ A pedestrian hit by a car has BP 78/40. His {pelvis has not been imaged yet}. When may the {pelvic binder} be removed?
++ After a pelvic fracture has been excluded
+- As soon as the blood pressure rises // قد يعود النزف
+- After one hour // لا يوجد وقت ثابت
+- When the patient reports no pain // الـ pain لا يكفي
+- Before transfer to CT // يبقى حتى نستبعد الـ fracture
+= لا يُزال ==حتى نستبعد الـ pelvic fracture==.
+Q D2 14 ~ Which of the following is an {immediately life-threatening} chest condition that should be found in step {B}?
++ Tension pneumothorax
+- Rib contusion // مؤلمة، لكنها ليست قاتلة فورًا
+- Pneumonia // ليست injury حادة
+- Pulmonary fibrosis // chronic
+- Clavicle fracture // ليس قاتلًا فورًا
+= الثلاثة: ==tension pneumothorax, haemothorax, flail segment==.
+Q D1 18 ~ A hypotensive trauma patient should be regarded, until proven otherwise, as having:
++ Hypovolaemia
+- Septic shock // يحتاج إلى وقت
+- Anaphylaxis // لا دليل عليها
+- Myocardial infarction // ليس الافتراض الأول
+- Vasovagal attack // افتراض خطر
+= ==Hypotension في الـ trauma = hypovolaemia until proven otherwise==.
+Q D2 16 ~ Blood taken from a trauma patient in step {C} should be sent for cross-match, haemoglobin and:
++ Venous lactate
+- Vitamin B12 // للـ feeding
+- Thyroid function // لا يفيد الآن
+- Blood culture // ليس sepsis
+- Tumour markers // لا علاقة لها
+= ==Venous lactate== يدل على الـ perfusion والـ resuscitation.
+# p3 | GCS والـ exposure والـ secondary survey | 25-29
+## D: Disability {25}
+ثلاثة أشياء: ==GCS==، والـ ==pupils== (size and light reaction)، وهل ==يحرك الأطراف الأربعة==.
+## الـ GCS {26}
+| الدرجة | Eye (E) | Verbal (V) | Motor (M)
+| 6 | | | ==Obeys commands==
+| 5 | | ==Oriented== | ==Localises to pain==
+| 4 | Spontaneous | Confused | Withdraws from pain
+| 3 | ==To speech== | Inappropriate words | ==Flexion to pain==
+| 2 | To pain | Incomprehensible sounds | ==Extension to pain==
+| 1 | None | None | None
+- أعلى درجة ==15==، وأقل درجة ==3==.
+%tool gcs
+## E: Exposure {27-28}
+- نخلع كل الملابس للفحص، لكن ==نبقيه دافئًا==.
+- الـ ==hypothermia تزيد الـ coagulopathy==.
+## Secondary survey {29}
+فحص ==top to toe== بعد علاج الـ life-threatening injuries.
+? الأقصى: E4, V5, M6. أي "4-5-6".
+=> GCS = E + V + M، من 3 إلى 15. ثم اكشف المريض وغطّه بسرعة.
+N أعلى GCS وأقلها ; 15 and 3 ; 26
+Q C2 26 ~ After a fall, a woman {opens her eyes to pain}, makes {incomprehensible sounds} and {localises pain}. Her GCS is:
++ 9
+- 7 // لو كانت M3
+- 8 // لو كانت M4
+- 10 // لو كانت E3
+- 11 // لو كانت E3 وV3
+= ==E2 + V2 + M5 = 9==.
+Q C2 26 ~ A man {opens his eyes spontaneously}, is {confused} and {obeys commands}. His GCS is:
++ 14
+- 12 // أقل بدرجتين
+- 13 // لو كانت V3 أو E3
+- 15 // تحتاج إلى V5 (oriented)
+- 11 // أقل بثلاث درجات
+= ==E4 + V4 + M6 = 14==.
+Q D2 26 ~ In the GCS, {extension to pain} scores:
++ 2
+- 1 // no response
+- 3 // flexion to pain
+- 4 // withdraws from pain
+- 5 // localises to pain
+= ==M2 = extension==، وM3 = flexion.
+Q D2 26 ~ A patient says {inappropriate words}. His verbal score is:
++ 3
+- 1 // no verbal response
+- 2 // incomprehensible sounds
+- 4 // confused
+- 5 // oriented
+= ==V3 = inappropriate words==.
+Q M2 27 ~ During exposure, a trauma patient must be kept {warm} mainly because hypothermia:
++ Worsens coagulopathy
+- Improves clotting // العكس
+- Raises the GCS // لا يرفعها
+- Causes hyperglycaemia only // ليس السبب الرئيسي
+- Prevents examination // لا يمنع الفحص
+= ==Hypothermia== تزيد الـ coagulopathy، وهي جزء من الـ triad of death.
+Q D2 29 ~ The {secondary survey} should be performed:
++ After life-threatening injuries have been identified and managed
+- Before the airway is assessed // الـ primary survey أولًا
+- During the control of massive bleeding from an external wound // النزف أولًا
+- Only in patients with low GCS // لكل severely injured patient
+- Only after discharge from intensive care // متأخر جدًا
+= ==Top to toe examination== بعد الـ primary survey.
+Q D2 25 ~ Assessment of {disability} on admission includes GCS, limb movement and:
++ Pupil size and reaction to light
+- Fundoscopy to look for papilloedema // ليست في التقييم السريع
+- Visual field testing // تحتاج إلى مريض متعاون
+- Electroencephalography // ليست في الـ primary survey
+- Lumbar puncture // ليست في الـ primary survey
+= ==GCS + pupils + four limbs==.
+# p4 | Damage control surgery أم early total care؟ | 30-35
+## لماذا الـ damage control؟ {31}
+العمليات الطويلة بعد الـ trauma مباشرة = trauma إضافية ونتائج سيئة.
+! Triad of death: ==acidosis, coagulopathy, hypothermia==.
+## قارن {31-34}
+^ Damage control surgery ; unstable physiology ; bad ; عملية ==قصيرة==: نوقف النزف ونزيل التلوث، ونؤجل الـ reconstruction.
+^ Early total care ; resuscitated patient ; ok ; نعمل الـ ==definitive repair== الآن.
+## ماذا نفعل في الـ DCS؟ {32-33}
+- ==Control haemorrhage==، decompression (مثل craniotomy)، ==revascularisation==، وإزالة الـ contamination.
+- في الـ abdomen: ==packing==، وإزالة الـ devitalised tissue، والـ faeces والـ foreign bodies.
+- في الـ orthopaedics: debridement للـ open fractures، و==temporary splintage==، وdecompression للـ compartment syndrome.
+## متى يكون المريض جاهزًا؟ {34}
+- ==Pulse < 100==، BP وRR طبيعيان، ==urine > 30 mL/h==.
+- لا hypothermia ولا acidosis، والـ coagulation والـ lactate طبيعيان.
+## Venous lactate {35}
+| Lactate | المعنى | القرار
+| ==< 2 mmol/L== | Resuscitated | ==Early total care==
+| ==> 3 mmol/L== | Under-resuscitated | More resuscitation، أو ==DCS== إذا كانت الـ surgery عاجلة
+=> الأرقام طبيعية = أصلح كل شيء الآن. الأرقام سيئة = أنقذ الحياة وأجّل الباقي.
+N Lactate طبيعي يسمح بـ early total care ; < 2 mmol/L ; 35
+N Lactate يدل على under-resuscitation ; > 3 mmol/L ; 35
+N Urine output يدل على resuscitation جيد ; > 30 mL/h ; 34
+Q D1 31 ~ The {"triad of death"} in severe trauma consists of acidosis, hypothermia and:
++ Coagulopathy
+- Hyperglycaemia // ليست من الثلاثة
+- Hypoxia // مهمة، لكنها ليست من الثلاثة
+- Hypertension // العكس عادةً
+- Hypocalcaemia // ليست من الثلاثة المذكورة
+= ==Acidosis + coagulopathy + hypothermia==.
+Q C3 35 ~ A 26-year-old man with bilateral femoral fractures has {lactate 5.1 mmol/L, temperature 34.8°C and pH 7.2}. He also has a bleeding spleen. What is the best strategy?
++ Damage control surgery
+- Early total care of all fractures // المريض غير مستقر
+- Observation for 24 hours // الـ spleen ينزف
+- Definitive nailing of both femurs // عملية طويلة الآن
+- Bowel reconstruction and nailing // عمليات طويلة الآن
+= الـ surgery عاجلة + ==lactate > 3== + acidosis + hypothermia ← ==DCS==.
+Q C2 35 ~ Which venous lactate suggests that a trauma patient is {probably resuscitated} and suitable for early total care?
++ 1.4 mmol/L
+- 3.4 mmol/L // أكثر من 3 = under-resuscitated
+- 4.0 mmol/L // under-resuscitated
+- 5.5 mmol/L // under-resuscitated
+- 8.0 mmol/L // under-resuscitated
+= ==< 2 mmol/L== طبيعي.
+Q D2 33 ~ Damage control {orthopaedic} surgery includes:
++ Temporary splintage of long bone fractures
+- Definitive replacement of the injured joint // عملية طويلة
+- Tendon transfer // reconstructive، ويؤجل
+- Bone graft for nonunion // متأخر
+- Arthrodesis // ليس عاجلًا
+= ==Debridement, temporary stabilisation, compartment decompression==.
+Q X2 32 ~ {Damage control surgery} includes all of the following, EXCEPT:
++ Definitive bowel reconstruction
+- Packing to stop bleeding // من الـ DCS
+- Revascularisation of an ischaemic limb // من الـ DCS
+- Removal of faecal contamination // من الـ DCS
+- Craniotomy for decompression // من الـ DCS
+= الـ ==definitive reconstruction== تؤجل حتى يستقر المريض.
+Q C2 34 ~ Which finding suggests that a trauma patient is {not yet} ready for definitive reconstruction?
++ Urine output of 15 mL per hour
+- Pulse rate of 88 per minute // أقل من 100
+- Normal coagulation screen // علامة جيدة
+- Venous lactate of 1.5 mmol/L // أقل من 2
+- Normal arterial pH // لا acidosis
+= المطلوب ==urine > 30 mL/h==.
+Q M2 31 ~ Damage control surgery was developed because {long} operations soon after severe trauma:
++ Add more trauma and worsen physiological derangement
+- Are technically impossible in the first few hours // ممكنة، لكنها ضارة
+- Always cause wound infection // ليس السبب المذكور
+- Are more expensive // ليس السبب الطبي
+- Reduce blood loss // العكس
+= ==Prolonged procedures = additional trauma== ← triad of death ← multiorgan failure.
+E p4 | Next step in trauma | For each patient, select the SINGLE most appropriate next step.
+o Chest drain // للـ haemothorax والـ pneumothorax
+o Cuffed endotracheal tube // آخر خطوة في الـ airway
+o Damage control surgery // للمريض غير المستقر
+o Early total care // للمريض الذي تم إنعاشه
+o Intraosseous access // إذا فشل الـ peripheral IV
+o Pelvic binder // للـ blunt trauma مع unstable
+o Tourniquet // إذا فشل الـ direct pressure في الـ limb
+o Tranexamic acid // خلال 3 h من النزف
+i C1 6 ~ A soldier's leg is bleeding heavily. {Direct pressure and packing have failed}. = Tourniquet ; فشل الـ pressure في الـ limb ← ==tourniquet proximal==.
+i C2 15 ~ A 27-year-old man with a blunt chest injury has {air in the pleural cavity} and severe breathlessness. = Chest drain ; ==Intercostal chest drain== للـ pneumothorax.
+i C2 35 ~ A man with a closed tibial fracture is warm, with a pulse of 84 and a {lactate of 1.2} mmol/L. = Early total care ; ==Lactate < 2== والـ physiology طبيعية ← definitive surgery.
+i C2 17 ~ A cyclist hit by a truck has BP 75/45 and an {unstable, unimaged pelvis}. = Pelvic binder ; ==Pelvic binder== لكل unstable blunt trauma.
+i C3 31 ~ During laparotomy the patient's {temperature is 34°C, pH 7.15 and he bleeds from every surface}. = Damage control surgery ; ==Triad of death== ← أوقف النزف واخرج بسرعة.

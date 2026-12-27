@@ -1,0 +1,246 @@
+@ s01 | Introduction to Surgery | تعريف الجراحة وأنواعها ورعاية المريض | op
+> 3 أجزاء: تعريف الـ surgery وتصنيفها، ثم تجهيز المريض والفريق قبل العملية، ثم ما يحدث أثناء العملية وبعدها.
+# p1 | Definition وأنواع الـ surgery | 2-12
+## ما هي الـ surgery؟ {2}
+فرع من الطب يعتمد على ==physical manipulation== لجزء من الجسم، والهدف واحد من ثلاثة: ==diagnose, prevent or cure==.
+## 3 عقبات قديمة {4}
+- قبل الـ industrial revolution لم يستطع الجراحون التغلب على: ==pain, bleeding and infection==.
+- بعد حل هذه المشكلات تحولت الـ surgery من "risky art" إلى scientific plan.
+## من التاريخ {6}
+- أول الـ techniques كانت لعلاج الـ injuries: suturing lacerations، وamputation، وdraining pus.
+- أقدم عملية معروفة: ==burr holes (craniotomy)==.
+- أقدم anaesthesia: ==alcohol or opium==.
+## 4 طرق للتصنيف {8-12}
+| التصنيف | الأنواع
+| ==PURPOSE== | Diagnostic, exploratory, curative, ==palliative==, transplant
+| ==URGENCY== | Emergency, urgent, planned (elective)
+| ==RISK== | Minor, medium, major, super-major
+| ==Division== | General, paediatric, cardiothoracic and vascular, plastic, maxillofacial, gastro-enteric, neurosurgery, urology
+## الفرق في الـ urgency {11}
+^ Emergency ; immediate ; bad ; تُجرى فورًا بلا أي تأخير.
+^ Urgent ; 1–2 days ; warn ; تنتظر قليلًا، لكن خلال يوم أو يومين.
+^ Elective ; planned ; ok ; يُحدد موعدها مسبقًا.
+? الـ palliative يخفف الـ symptoms ولا يزيل المرض. الـ curative يزيل المرض.
+=> صنّف أي عملية بأربعة أسئلة: لماذا؟ متى؟ ما مقدار الخطر؟ أي تخصص؟
+N Urgent surgery تُجرى خلال ; 1–2 days ; 11
+Q D1 4 ~ The three {major obstacles} that early surgeons could not overcome were pain, bleeding and:
++ Infection
+- Malnutrition // مشكلة مهمة، لكنها ليست من العقبات الثلاث في المحاضرة
+- Hypothermia // تهم مريض الـ trauma، ولم تُذكر هنا
+- Thrombosis // من الـ complications، وليست من العقبات الثلاث
+- Shock // نتيجة للـ bleeding، وليست عقبة مستقلة في المحاضرة
+= العقبات الثلاث: ==pain, bleeding and infection==. حلّها حوّل الـ surgery إلى علم.
+Q D1 6 ~ What is considered the {oldest} known surgical operation?
++ Burr holes (craniotomy)
+- Appendectomy // عملية حديثة نسبيًا
+- Tracheostomy // ذُكرت كمثال على stoma، لا كأقدم عملية
+- Caesarean section // لم تُذكر في تاريخ الـ surgery
+- Hernia repair // من أمثلة العمليات الحالية
+= المحاضرة تذكر أن أقدم عملية هي ==burr holes or craniotomy==.
+Q C2 9 ~ A 68-year-old man has {unresectable} gastric cancer with outlet obstruction. The surgeon performs a gastrojejunostomy only to {relieve vomiting}. According to purpose, this operation is:
++ Palliative
+- Curative // يحتاج إلى إزالة الـ tumour كاملًا، وهنا لا يمكن إزالته
+- Diagnostic // التشخيص معروف مسبقًا
+- Exploratory // هدفها البحث عن المشكلة داخل الجسم
+- Transplant // لا يوجد donor organ
+= العملية تخفف الـ symptoms فقط ولا تزيل المرض، فهي ==palliative==.
+Q C2 11 ~ A 45-year-old woman needs an operation that can wait a short time but should be done {within 1–2 days}. This operation is classified as:
++ Urgent
+- Emergency // تُجرى فورًا بلا تأخير
+- Elective // يُحدد موعدها مسبقًا بلا استعجال
+- Super-major // هذا تصنيف حسب الـ risk
+- Exploratory // هذا تصنيف حسب الـ purpose
+= العملية التي تُجرى ==خلال 1–2 days== هي urgent.
+Q C2 11 ~ A 22-year-old man is taken to theatre {without any delay} for a stab wound with uncontrolled abdominal bleeding. According to the degree of urgency, this is:
++ Emergency surgery
+- Urgent surgery // تنتظر يومًا أو يومين
+- Planned surgery // موعدها محدد مسبقًا
+- Major surgery // قد يكون صحيحًا كـ risk، لكن السؤال عن الـ urgency
+- Curative surgery // هذا تصنيف حسب الـ purpose
+= ==Emergency = without delay==. انتبه: السؤال يحدد التصنيف المطلوب، وهو الـ urgency.
+Q X1 9 ~ All of the following are classes of surgery according to {PURPOSE}, EXCEPT:
++ Elective
+- Diagnostic // من الـ purpose
+- Exploratory // من الـ purpose
+- Palliative // من الـ purpose
+- Transplant // من الـ purpose
+= الـ ==elective (planned)== من تصنيف الـ urgency. الـ purpose: diagnostic, exploratory, curative, palliative, transplant.
+Q D2 10 ~ "Minor, medium, major and {super-major}" is a classification of surgery according to:
++ Degree of risk
+- Degree of urgency // هذا: emergency, urgent, planned
+- Purpose // هذا: diagnostic, exploratory, curative, palliative, transplant
+- Division of surgery // هذا: general, urology, neurosurgery وغيرها
+- Type of anaesthesia // هذا: general, spinal, regional, local
+= هذه درجات الـ ==risk (magnitude, extent)==.
+# p2 | Pre-operative care: المريض والفريق | 13-19
+## 3 مراحل للرعاية {13}
+==Pre-operative== ← ==per-operative== ← ==post-operative==.
+## تجهيز المريض {14-15}
+- Medical examination وpre-operative tests.
+- المريض يوقّع ==consent==.
+- إذا كان الـ blood loss المتوقع كبيرًا، نجهز ==blood==.
+- ==NPO 6–8 hours== قبل العملية. السبب: تقليل خطر الـ ==aspiration== إذا حدث vomiting.
+- في الـ holding area: نسجل vital signs، ونضع peripheral IV line، ونعطي الـ pre-operative medications (antibiotics, sedatives).
+## تجهيز الفريق {16}
+- الـ ==mask== يمنع الـ droplets من فم الفريق وأنفه من تلويث الـ operative site.
+- غسل الـ hands, wrists and forearms لمدة ==4 minutes على الأقل==، ثم sterile gloves.
+## الـ anaesthesia {17}
+^ General ; unconscious ; bad ; المريض فاقد الوعي.
+^ Local and spinal ; conscious ; ok ; مكان العملية فقط مخدّر، والمريض واعٍ أو minimally sedated.
+## الـ operating field {18}
+- الـ hair ==يُقص (clipped)==.
+- ننظف الجلد بـ antiseptic مثل ==povidone-iodine==.
+- نغطي ما حوله بـ ==sterile drapes==.
+! NPO = 6–8 h. Hand wash = 4 min. Hair = clipped. Antiseptic = povidone-iodine.
+=> كل خطوة قبل العملية لها هدف: الـ NPO ضد الـ aspiration، والـ mask والغسل والـ antiseptic ضد الـ infection.
+N NPO قبل العملية ; 6–8 hours ; 15
+N أقل مدة لغسل اليدين قبل العملية ; 4 minutes ; 16
+Q M1 15 ~ The main reason for keeping a patient {NPO for 6–8 hours} before surgery is to reduce the risk of:
++ Aspiration of stomach contents
+- Wound infection // تقل بالـ antiseptic والـ antibiotics
+- Intra-operative bleeding // الـ fasting لا يؤثر فيه
+- Postoperative hyperglycaemia // الـ fasting الطويل قد يزيد الـ stress response
+- Urinary retention // لا علاقة لها بالـ stomach
+= الـ fasting يقلل محتوى المعدة، فيقل خطر ==aspiration== إذا تقيأ المريض أثناء العملية أو بعدها.
+Q C2 15 ~ A 50-year-old man is listed for elective hernia repair {tomorrow at 9 am} under general anaesthesia. What is the correct fasting advice?
++ Nothing by mouth for 6–8 hours before the operation
+- Nothing by mouth for 1–2 hours before the operation // مدة قصيرة لا تكفي لتفريغ المعدة
+- Nothing by mouth for 24 hours before the operation // أطول من المطلوب، والـ starvation يزيد الـ stress response
+- Free fluids until he enters the theatre // يزيد خطر الـ aspiration
+- A light meal 3 hours before the operation // تبقى المعدة ممتلئة
+= الأمر في المحاضرة: ==NPO 6–8 hours== قبل الـ procedure.
+Q D1 16 ~ The hands, wrists and forearms of the surgical team should be {washed} before the operation for at least:
++ 4 minutes
+- 30 seconds // قصيرة جدًا للـ surgical scrub
+- 1 minute // أقل من الحد المذكور
+- 2 minutes // أقل من الحد المذكور
+- 15 minutes // أطول من الحد الأدنى المذكور
+= ==4 minutes على الأقل== ثم تُلبس الـ sterile gloves.
+Q D2 18 ~ Hair is present over the planned {operating field}. What is the recommended action?
++ Clip it off
+- Leave it and apply antiseptic // المحاضرة: إذا وُجد hair يُزال من الـ field
+- Shave it the day before // الطريقة المذكورة هي الـ clipping
+- Remove it after the incision // يجب أن يُزال قبل الـ incision
+- Cover it with drapes // الـ drapes تغطي ما حول الـ field
+= في المحاضرة: ==hair is clipped off==، ثم يُنظف الـ field بـ antiseptic.
+Q C2 17 ~ A 60-year-old man undergoes surgery on his leg. The surgical site is anaesthetised but he {remains conscious} and talks to the staff. Which anaesthesia was most likely used?
++ Spinal anaesthesia
+- General anaesthesia // يجعل المريض unconscious
+- No anaesthesia // مكان العملية مخدّر
+- Deep sedation only // لا تخدّر مكان العملية وحده
+- Inhalational general anaesthesia // نوع من الـ general، فيكون unconscious
+= مع ==local and spinal anaesthesia== يبقى المريض conscious أو minimally sedated.
+Q M2 16 ~ Surgical {masks} are worn by the team mainly to:
++ Prevent droplets from the mouth and nose from contaminating the operative site
+- Protect the patient from inhaling the anaesthetic gases used during the operation // الـ mask ليس لهذا الغرض
+- Reduce the smell of antiseptic solutions // ليس سببًا طبيًا
+- Keep the theatre temperature constant // لا علاقة للـ mask بالحرارة
+- Replace the need for hand washing // كل خطوة مستقلة عن الأخرى
+= الـ mask يحمي ==operative site== من الـ germs على الـ droplets.
+Q X2 14 ~ Pre-operative care of the patient includes all of the following, EXCEPT:
++ Transfer to the post-anaesthesia care unit
+- Signing a consent // خطوة pre-operative
+- Placing a peripheral IV line // تُوضع في الـ holding area
+- Recording vital signs // تُسجل في الـ holding area
+- Preparing blood if significant loss is expected // خطوة pre-operative
+= الـ ==post-anaesthesia care unit== بعد انتهاء العملية، أي post-operative.
+# p3 | أثناء العملية وبعدها: الـ procedures | 20-32
+## خطوات العملية {20}
+- ==Incision== للوصول إلى المكان.
+- الـ blood vessels: ==clamped or cauterized== لمنع الـ bleeding.
+- ==Retractors==: تكشف المكان وتُبقي الـ incision مفتوحًا.
+## كلمات يجب أن تعرفها {21-23}
+| الكلمة | المعنى
+| ==Haemostasis== | منع الـ bleeding وإيقافه: pressure, cautery, clips, suturing
+| ==Ligation== | ربط vessel أو duct أو tube
+| ==Excision== | إزالة tissue بأداة قاطعة (knife, laser)
+| ==Debridement== | إزالة ==dead or damaged tissue== وforeign material من الـ wound
+| ==Skin graft== | قطعة skin تُنقل من مكان إلى مكان آخر في الجسم
+| ==Transplant== | عضو من donor إلى recipient
+## الـ stoma والـ openings {23-26}
+Stoma = فتحة، وقد تكون temporary أو permanent.
+| الاسم | الفتحة
+| ==Colostomy== | في الـ large intestine
+| ==Nephrostomy== | بين الـ kidney والـ skin
+| ==Tracheostomy== | إلى الـ trachea
+## كلمات متشابهة: انتبه {27-31}
+^ Arthrodesis ; joint fusion ; bad ; توحيد عظمين عند الـ joint، فلا يتحرك.
+^ Arthroscopy ; look inside ; ok ; النظر داخل الـ joint للتشخيص والعلاج.
+- ==Laparoscope==: يُدخل عبر الـ abdominal wall لرؤية الـ abdomen and pelvis.
+- ==OGD==: oesophagus, stomach and duodenum. ==Cystoscope==: bladder and urethra.
+## Post-operative care {32}
+- أولًا: ==post-anaesthesia care unit== مع close monitoring.
+- بعد الإفاقة: surgical ward.
+- نقيّم general function، ونتيجة العملية، ونفحص الـ surgical site بحثًا عن ==infection==.
+? النهاية تعطيك المعنى: -ectomy = إزالة، -ostomy = فتحة، -scopy = نظر، -desis = تثبيت.
+=> Debridement للـ dead tissue، وligation للـ vessels، وarthrodesis = joint fusion.
+Q D1 21 ~ Removal of {dead or damaged tissue and foreign material} from a wound is called:
++ Debridement
+- Excision // إزالة أي tissue بأداة قاطعة، وليست خاصة بالـ wound
+- Ligation // ربط vessel أو duct
+- Haemostasis // إيقاف الـ bleeding
+- Amputation // إزالة طرف مثل finger أو lower limb
+= ==Debridement== = تنظيف الـ wound من الـ dead tissue والـ foreign material.
+Q D1 21 ~ {Tying off} a blood vessel or a duct during surgery is called:
++ Ligation
+- Cautery // إيقاف الـ bleeding بالحرارة
+- Clipping // وضع clip، وليس ربطًا
+- Anastomosis // توصيل طرفين
+- Retraction // إبعاد الـ tissue لكشف المكان
+= ==Ligation== = tying off blood vessels, ducts or tubes.
+Q C2 25 ~ A 55-year-old man has an obstructed kidney. The surgeon creates an {opening between the kidney and the skin}. This procedure is:
++ Nephrostomy
+- Nephrectomy // إزالة الـ kidney
+- Colostomy // فتحة في الـ large intestine
+- Cystoscopy // النظر داخل الـ bladder والـ urethra
+- Tracheostomy // فتحة إلى الـ trachea
+= ==Nephrostomy== = فتحة بين الـ kidney والـ skin.
+Q C2 30 ~ A 63-year-old man with haematuria needs a procedure to {look inside the bladder and urethra}. Which procedure is appropriate?
++ Cystoscopy
+- Laparoscopy // تُظهر الـ abdomen and pelvis من الداخل
+- Arthroscopy // تُظهر الـ joint
+- OGD // تُظهر الـ oesophagus, stomach and duodenum
+- Nephrostomy // فتحة، وليست فحصًا للـ bladder
+= ==Cystoscope== لرؤية الـ bladder والـ urethra.
+Q C2 29 ~ A patient with upper gastrointestinal bleeding undergoes {OGD}. Which organs are examined by this procedure?
++ Oesophagus, stomach and duodenum
+- Stomach, jejunum and ileum // لا يصل إلى الـ ileum
+- Oesophagus, trachea and bronchi // الـ trachea ليست جزءًا منه
+- Duodenum, colon and rectum // الـ colon يُفحص من الأسفل
+- Liver, gallbladder and pancreas // أعضاء صلبة، ولا تُفحص بالـ OGD مباشرة
+= OGD = ==oesophago-gastro-duodenoscopy==.
+Q D2 20 ~ During an operation, {retractors} are used to:
++ Expose the site and keep the incision open
+- Tie off the bleeding vessels in the wound // هذه ligation
+- Remove devitalised tissue // هذه debridement
+- Cauterise the small vessels in the wound // هذه cautery
+- Close the skin edges // هذه suturing
+= الـ ==retractors== تكشف المكان وتُبقي الـ incision مفتوحًا.
+Q C2 22 ~ A 30-year-old woman has a healthy patch of {skin removed from her thigh and placed on a burn} on her arm. This procedure is called:
++ Skin graft
+- Transplant surgery // عضو من donor إلى شخص آخر
+- Debridement // إزالة الـ dead tissue فقط
+- Excision biopsy // لأخذ عينة للتشخيص
+- Arthrodesis // توحيد عظمين
+= نقل قطعة skin من مكان إلى مكان آخر في الجسم نفسه = ==skin graft==.
+Q C1 32 ~ A patient has just finished surgery under general anaesthesia. Where should he be {transferred first}?
++ Post-anaesthesia care unit
+- Surgical ward // بعد أن يفيق من الـ anaesthesia
+- Pre-operative holding area // قبل العملية
+- Outpatient clinic // بعد الخروج من المستشفى
+- Radiology department // لا يُنقل إليه بشكل روتيني
+= أولًا ==post-anaesthesia care unit== مع close monitoring، ثم الـ ward بعد الإفاقة.
+E p3 | Surgical procedures | For each description, select the SINGLE most appropriate term.
+o Arthrodesis // توحيد عظمين عند الـ joint
+o Arthroscopy // النظر داخل الـ joint
+o Colostomy // فتحة في الـ large intestine
+o Debridement // إزالة الـ dead tissue من الـ wound
+o Haemostasis // منع الـ bleeding وإيقافه
+o Laparoscopy // النظر داخل الـ abdomen and pelvis
+o Ligation // ربط vessel أو duct
+o Tracheostomy // فتحة إلى الـ trachea
+i C1 24 ~ After resection of the rectum, a 64-year-old man has an {opening of his large intestine} on the abdominal wall. = Colostomy ; فتحة (stoma) في الـ large intestine = ==colostomy==.
+i C2 31 ~ A footballer has a knee injury. A thin instrument is passed {into the joint to diagnose and treat} the problem. = Arthroscopy ; النظر داخل الـ joint وعلاجه = ==arthroscopy==. لا تخلط بينها وبين arthrodesis.
+i C2 26 ~ A patient with upper airway obstruction needs an {opening into the trachea}. = Tracheostomy ; فتحة إلى الـ trachea = ==tracheostomy==.
+i C2 21 ~ A dirty leg wound contains gravel and black tissue. The surgeon {removes the dead tissue and the foreign material}. = Debridement ; إزالة الـ dead tissue والـ foreign material = ==debridement==.
+i C2 21 ~ A bleeding point is controlled by {direct pressure, then cautery and clips}. = Haemostasis ; كل طرق إيقاف الـ bleeding تسمى ==haemostasis==. الـ ligation طريقة واحدة منها، وهي الربط.

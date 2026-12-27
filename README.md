@@ -1,1 +1,26 @@
-# surgery-study
+# شرح الجراحة
+
+Interactive surgery revision site for third-year medical students (Al-Ameed University). Arabic interface, English medical terms. Everything comes from the 11 course lectures; each heading and question gives its slide number.
+
+- 11 lectures in 43 short parts, 14 draggable drawings, 2 calculators
+- 420 questions in the lessons plus Paper 1 (60 questions, also as a PDF)
+- Mock exam in the college format: 50 SBA + 10 matching in 2 hours
+- Mistake log, saved questions, number cards, search, light and dark mode, works offline
+
+No framework and no server. Progress is stored in the browser only (`localStorage`, keys `surgStudy.*`).
+
+## Edit the content
+
+Lessons and questions are plain text in `src/`. After a change:
+
+    python3 tools/build.py
+
+The script checks the questions (five options, one answer, a reason for each wrong option, slide inside the part) and writes `data/*.js`. Drawings are in `js/art.js`, the app in `js/app.js`, styles in `css/app.css`. After changing the list of files, raise the version in `sw.js`.
+
+## Run it
+
+    python3 -m http.server
+
+For GitHub Pages: Settings, Pages, deploy from the main branch, root folder.
+
+Fonts: Alexandria and IBM Plex Sans Arabic, SIL Open Font License 1.1.

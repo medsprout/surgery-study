@@ -1,0 +1,366 @@
+@ s11 | Abdominal Wall Incisions & Sutures | أين تفتح، وبأي خيط تغلق | op
+> 4 أجزاء: التخطيط للـ incision، ثم الـ abdominal incisions، ثم صفات الـ suture، ثم المواد والـ needles.
+# p1 | كيف تخطط للـ skin incision | 2-7
+## 4 عوامل {3-5}
+| العامل | القاعدة
+| ==Skin tension lines== | موازية لـ ==Langer's lines== = scar أفضل
+| ==Anatomical structure== | تجنب bony prominences، وskin creases، والـ nerves والـ vessels
+| ==Cosmetic== | مهمة في الأماكن المكشوفة
+| ==Adequate access== | لا تضحِّ بالـ access من أجل الشكل، لأن العملية قد تصبح ==خطرة==
+- الـ ==Langer's lines== = اتجاه الـ ==dermal collagen fibres==.
+## في الـ abdomen {7}
+فكّر في: access إلى العضو، surface landmarks، ==pain control==، الشكل.
+^ Transverse ; fewer chest problems ; ok ; ==respiratory complications أقل== وشكل أفضل.
+^ Vertical ; fast and extendable ; n ; سريعة ويمكن تمديدها.
+=> موازية لـ Langer's lines، وبعيدة عن الـ bone والـ crease، وكافية للعمل.
+Q M1 3 ~ {Langer's lines} represent the orientation of:
++ Dermal collagen fibres
+- Superficial veins // لا تمثلها
+- Muscle fibres of the rectus // لا تمثلها
+- Cutaneous nerves // لا تمثلها
+- Hair follicles // لا تمثلها
+= ==Dermal collagen fibres==. الـ incision الموازية تعطي scar أفضل.
+Q C2 5 ~ A surgeon plans a small cosmetic incision, but it {will not allow safe removal} of the tumour. What is the correct decision?
++ Make an incision that gives adequate access
+- Keep the small incision for cosmetic reasons // قد تجعل العملية خطرة
+- Cancel the operation // الحل تغيير الـ incision
+- Use two incisions across the skin creases // عبور الـ creases يسبب contracture
+- Make the incision over a bony prominence // يجب تجنبه
+= ==Functionally effective first==. الشكل يأتي بعد الأمان.
+Q D2 7 ~ Compared with vertical incisions, {transverse} abdominal incisions are associated with:
++ Fewer respiratory complications
+- More respiratory complications // العكس
+- A worse cosmetic result // أفضل
+- More injury to the spleen // ليس مرتبطًا
+- No scar // يوجد scar
+= ==Fewer respiratory complications + better cosmetic outcome==.
+Q D2 5 ~ A skin incision should {avoid}:
++ Bony prominences and crossing skin creases
+- Langer's lines // نوازيها
+- Areas that are covered by the clothes // جيدة من ناحية الشكل
+- Hair-bearing skin // يُقص الـ hair
+- The abdominal midline // incision شائعة
+= ==Bony prominences, skin creases, nerves and vessels==.
+Q X2 7 ~ Planning an {abdominal} incision should consider all of the following, EXCEPT:
++ The patient's blood group
+- Access to the organ // عامل
+- Surface landmarks // عامل
+- Pain control // عامل
+- Cosmetic outcome // عامل
+= العوامل الأربعة: ==access, landmarks, pain control, cosmetic==.
+# p2 | Abdominal incisions | 8-21
+## التصنيف {9-10}
+| المجموعة | الأنواع
+| ==Vertical== | Midline, paramedian
+| ==Transverse and oblique== | Kocher, ==Chevron (roof top)==, ==Mercedes Benz==, McBurney (gridiron), Pfannenstiel
+| ==Abdominothoracic== | يصل بين الـ pleura والـ peritoneum
+| ==Laparoscopic== |
+## شاهد مكان كل incision {11-19}
+%fig incis
+## Midline: لماذا هي الأشهر؟ {14}
+- ==Almost bloodless==، و==لا تقطع muscle ولا nerve==.
+- سريعة في الفتح والإغلاق، ويمكن ==تمديدها== على طول الـ abdomen.
+## Paramedian {15-16}
+^ ميزات ; + ; ok ; ==spleen and kidney== على الجانب. الإغلاق أقوى نظريًا. مكانها ==2–5 cm== من الـ midline.
+^ عيوب ; − ; bad ; ==rectus atrophy==، وصعبة التمديد للأعلى بسبب الـ costal margin، ولا تصل إلى الجهة الأخرى.
+## اختر حسب العضو {17-21}
+| العضو | الـ incision
+| ==Gallbladder and biliary== | ==Kocher== يمين. مفيدة في الـ obese والـ muscular
+| ==Spleen== | Kocher يسار أو left paramedian
+| ==Appendix== | ==McBurney== (1894)
+| ==Bladder, prostate, caesarean== | ==Pfannenstiel==
+| Chest + abdomen | ==Thoracoabdominal==: cavity واحدة
+=> GB = Kocher. Appendix = McBurney. Pelvis = Pfannenstiel. طوارئ = midline.
+N Paramedian incision تبعد عن الـ midline ; 2–5 cm ; 15
+Q C1 18 ~ A 20-year-old man needs an {open appendicectomy}. The incision of choice is:
++ McBurney's incision
+- Kocher's incision // للـ gallbladder
+- Pfannenstiel incision // للـ pelvis
+- Left paramedian incision // للـ spleen والـ kidney
+- Chevron incision // upper abdomen
+= ==McBurney (gridiron)== للـ appendix.
+Q C1 19 ~ A woman is prepared for {caesarean section}. Which incision is used most frequently?
++ Pfannenstiel incision
+- McBurney's incision // للـ appendix
+- Kocher's incision // للـ gallbladder
+- Mercedes Benz incision // upper abdomen
+- Thoracoabdominal incision // chest + abdomen
+= ==Pfannenstiel==: pelvis, bladder, prostate, caesarean section.
+Q C2 14 ~ An unstable patient needs an {urgent laparotomy for bleeding from an unknown source}. Which incision is most suitable?
++ Midline incision
+- Pfannenstiel incision // تصل إلى الـ pelvis فقط
+- McBurney's incision // تصل إلى الـ appendix فقط
+- Paramedian incision // لا تصل جيدًا إلى الجهة الأخرى
+- Kocher's incision // تصل إلى جهة واحدة من الأعلى
+= ==Quick, bloodless, extendable== وتصل إلى كل الـ abdomen.
+Q M2 16 ~ A {paramedian} incision may be followed by atrophy of the muscle medial to it, because it:
++ Strips the muscle from its lateral nerve and blood supply
+- Cuts the linea alba and opens the peritoneum in the midline // هذا في الـ midline
+- Opens the pleural cavity // هذا في الـ thoracoabdominal
+- Crosses the costal margin // لا يعبرها
+- Uses absorbable sutures // لا علاقة لها
+= الـ nerves والـ vessels تأتي من ==الجهة الـ lateral==.
+Q D2 12 ~ The {"roof top"} modification of Kocher's incision is also called:
++ Chevron incision
+- Gridiron incision // McBurney
+- Pfannenstiel incision // lower transverse
+- Paramedian incision // vertical
+- Lanz incision // لم تُذكر
+= ==Chevron = roof top==. إذا أضفنا خطًا للأعلى تصبح ==Mercedes Benz==.
+Q C2 17 ~ A surgeon makes a subcostal incision on the {left} side. Which organ is he most likely to reach?
++ Spleen
+- Gallbladder // على اليمين
+- Appendix // right iliac fossa
+- Bladder // pelvis
+- Prostate // pelvis
+= ==Left Kocher ← spleen==. و==right Kocher ← gallbladder==.
+Q M2 21 ~ The {thoracoabdominal} incision gives excellent exposure because it:
++ Joins the pleural and peritoneal cavities into one
+- Avoids opening the peritoneum // يفتحه
+- Avoids opening the pleura // يفتحها
+- Follows a skin crease // ليس السبب
+- Is made without cutting any of the chest muscles // يقطع muscles
+= ==One common cavity== = رؤية ممتازة.
+Q X2 14 ~ Advantages of the {midline} incision include all of the following, EXCEPT:
++ It gives the best cosmetic result
+- It is almost bloodless // ميزة
+- No nerves are injured // ميزة
+- It can be extended // ميزة
+- It is quick to open and close // ميزة
+= الشكل الأفضل مع الـ ==transverse== incisions.
+Q D2 9 ~ Which incision is classified as {vertical}?
++ Paramedian
+- Kocher's // oblique
+- Pfannenstiel // transverse
+- McBurney's // oblique
+- Chevron // oblique من الجهتين
+= ==Vertical: midline and paramedian==.
+Q D2 15 ~ In a {paramedian} incision, the skin is cut:
++ 2 to 5 cm lateral to the midline
+- Exactly in the midline // midline incision
+- 10 to 12 cm lateral to the midline // بعيد جدًا
+- Along the inguinal ligament // ليس مكانها
+- Along the costal margin // Kocher
+= ==2–5 cm lateral== فوق الجزء الـ medial من الـ rectus.
+# p3 | صفات الـ suture | 22-31
+## 5 صفات {23-29}
+==Physical structure, strength, tensile behaviour, absorbability, biological behaviour==.
+## 1. Structure {24}
+^ Monofilament ; smooth ; ok ; ينزلق في الـ tissue بلا sawing، لكن ==العقدة أصعب==.
+^ Multifilament (braided) ; easy knot ; warn ; العقدة أسهل، لكن ==platelets== تلتصق به.
+## 2. Strength وsize {25-26}
+تعتمد على المادة والـ thickness وطريقة الاستعمال.
+| USP | Metric | Diameter (mm)
+| 5–0 | 1 | 0.100–0.149
+| 4–0 | 1.5 | 0.150–0.199
+| ==3–0== | ==2== | 0.200–0.249
+| 2–0 | 3 | 0.300–0.349
+| 0 | 3.5 | 0.350–0.399
+| 1 | 4 | 0.400–0.499
+| 2 | 5 | 0.500–0.599
+? كلما زاد الرقم قبل الصفر أصبح الخيط أرفع: 5–0 أرفع من 2–0.
+## 3. Tensile behaviour {27}
+^ Elastic ; returns ; ok ; يعود إلى طوله بعد زوال الشد.
+^ Plastic ; does not return ; warn ; يبقى ممدودًا.
+## 4. Absorbability {28}
+- ==Biliary or urinary tract: absorbable==، لمنع الـ ==stones==.
+- ==Vascular anastomosis: non-absorbable monofilament==. الـ braided يسبب platelet adherence ← ==distal embolisation==.
+## 5. Biological behaviour {29}
+^ Natural (catgut) ; proteolysis ; bad ; غير متوقع، ويسبب irritation. قليل الاستعمال.
+^ Synthetic ; hydrolysis ; ok ; متوقع أكثر.
+- وجود ==pus, urine or faeces== يجعل النتيجة غير متوقعة.
+## الخيط المثالي {31}
+Easy to handle، sterile، ==secure knot==، ==minimal tissue reaction==، predictable، non-capillary، non-allergenic، non-carcinogenic، ورخيص.
+=> Bile and urine = absorbable. Vessel = non-absorbable monofilament.
+Q M2 28 ~ Sutures used in the {urinary tract} should be {absorbable} in order to:
++ Reduce the risk of stone formation
+- Reduce the duration of the operation // ليس السبب
+- Prevent platelet adherence // هذا في الـ vessels
+- Increase the scar strength // ليس السبب
+- Avoid the use of drains // ليس السبب
+= خيط دائم في الـ urine أو الـ bile = ==نواة للـ stone==.
+Q C2 28 ~ Which suture is the best choice for a {femoral artery anastomosis}?
++ Non-absorbable monofilament
+- Non-absorbable braided // platelet adherence ← embolisation
+- Absorbable braided // يفقد القوة وplatelets تلتصق
+- Plain catgut // يفقد القوة خلال أيام
+- Absorbable monofilament // يفقد القوة
+= ==Non-absorbable== للقوة الدائمة، و==monofilament== لمنع الـ emboli.
+Q D2 24 ~ Compared with braided sutures, a {monofilament} suture:
++ Slides through tissue easily but is harder to knot
+- Saws through tissue but is easier to knot // العكس
+- Always is absorbable // بعضه non-absorbable
+- Causes more platelet adherence and more infection // أقل
+- Is always natural // أغلبه synthetic
+= ==Smooth, no sawing action، لكن العقدة أصعب==.
+Q M2 29 ~ {Catgut} is seldom used today mainly because its breakdown is:
++ Unpredictable and irritating to tissues
+- Too slow, lasting for years // يفقد القوة بسرعة
+- Absent, because it is permanent // هو absorbable
+- By hydrolysis with no reaction // هذا للـ synthetic
+- Painful for the surgeon // ليس السبب
+= ==Proteolysis== غير متوقع + local irritation.
+Q M2 29 ~ Synthetic absorbable sutures disappear from the tissue by:
++ Hydrolysis
+- Proteolysis // للـ natural مثل catgut
+- Phagocytosis only // للـ catgut
+- Calcification // لا
+- Extrusion through the skin // ليست الآلية
+= ==Synthetic = hydrolysis==، وهو أكثر توقعًا.
+Q D2 26 ~ Which suture has the {smallest diameter}?
++ 5–0
+- 3–0 // 0.200–0.249 mm
+- 2–0 // 0.300–0.349 mm
+- 0 // 0.350–0.399 mm
+- 1 // 0.400–0.499 mm
+= ==5–0 = 0.100–0.149 mm==. الرقم الأكبر قبل الصفر = أرفع.
+Q D2 27 ~ A suture that {returns to its original length} after tension is released is described as:
++ Elastic
+- Plastic // لا يعود
+- Capillary // يمتص السوائل
+- Braided // structure
+- Absorbable // يختفي مع الوقت
+= ==Elastic== يعود، و==plastic== لا يعود.
+Q X2 31 ~ Desired characteristics of a suture include all of the following, EXCEPT:
++ Capillary action
+- Secure knotting // مطلوبة
+- Minimal tissue reaction // مطلوبة
+- Predictable tensile strength // مطلوبة
+- Easy handling // مطلوبة
+= المطلوب ==non-capillary==، لأن الـ capillary ينقل السوائل والـ bacteria.
+Q C2 29 ~ A synthetic suture in an {infected wound full of pus} breaks down earlier than expected. The best explanation is:
++ Pus makes the behaviour of the suture unpredictable
+- The suture was too thick // ليس السبب
+- Synthetic sutures are unpredictable in all wounds // متوقعة في الظروف العادية
+- Hydrolysis stops in pus // لا تتوقف
+- The needle was round-bodied // لا علاقة له
+= ==Pus, urine or faeces== تغير النتيجة.
+# p4 | الخيوط والـ needles | 30-47
+## شجرة الـ sutures {30}
+| | Braided | Monofilament
+| ==Absorbable== | ==Vicryl==, Vicryl rapide | ==Monocryl==, fast gut, chromic gut
+| ==Non-absorbable== | ==Silk==, Ethibond | ==Nylon (Ethilon)==
+الـ polypropylene والـ stainless steel من الـ non-absorbable أيضًا.
+## الـ absorbable: القوة والامتصاص {32-33}
+| الخيط | النوع | القوة الباقية | الامتصاص الكامل
+| Plain catgut | Natural | تضيع خلال ==7–10 days== | 7–10 days
+| Chromic catgut | Natural + chromium salts | تضيع خلال ==21–28 days== | 90 days
+| ==Polyglactin (Vicryl)== | Braided | ==60%== في 2 weeks، ==30%== في 3 weeks | ==60–90 days==
+| Polyglycolic acid | Braided | 40% في 1 week، 20% في 3 weeks | 60–90 days
+| Polyglyconate | Monofilament | 70% في 2 weeks، 55% في 3 weeks | 180 days
+| ==PDS (polydioxanone)== | ==Monofilament== | ==70%== في 2 weeks، ==50%== في 4 weeks، 14% في 8 weeks | ==180 days==
+| Polyglycaprone | Monofilament | 21 days كحد أقصى | 90–120 days
+- الـ ==catgut== أعلى tissue reaction. الـ chromium يؤخر التحلل.
+- الـ ==PDS==: لا يُستعمل مع heart valves أو synthetic grafts.
+- الـ ==Vicryl==: workhorse للـ general surgery، مثل gut anastomosis.
+! Prolene = polypropylene (non-absorbable). PDS = polydioxanone (absorbable). لا تخلط بينهما.
+## Needles {35}
+- القديمة لها eye ← ثقب أكبر. الحديثة ==eyeless (atraumatic)==، والخيط داخل الـ shank.
+- 3 أجزاء: ==shank, body, point==.
+^ Round-bodied ; separates fibres ; ok ; ==intestine and cardiovascular==.
+^ Cutting ; cuts tough tissue ; warn ; ==skin and fascia==.
+## شكل الـ needle والمكان {39}
+| الشكل | المكان
+| ==Half circle== | GIT
+| ==J-shaped== | Vagina
+| ==Quarter circle== | ==Eye==
+| ==Compound curvature== | Oral cavity
+=> Skin = cutting. Gut = round-bodied half circle. Eye = quarter circle.
+N Vicryl: القوة في 2 weeks و3 weeks ; 60% and 30% ; 32
+N Vicryl يُمتص كاملًا خلال ; 60–90 days ; 32
+N PDS: القوة في 2 weeks و4 weeks ; 70% and 50% ; 32
+N PDS يُمتص كاملًا خلال ; 180 days ; 32
+N Plain catgut يفقد قوته خلال ; 7–10 days ; 32
+N Chromic catgut يفقد قوته خلال ; 21–28 days ; 32
+Q C1 37 ~ Which needle should be used to suture {skin}?
++ Cutting needle
+- Round-bodied needle // للـ intestine والـ vessels
+- Blunt probe // ليست needle
+- Eyed round needle // ثقب أكبر
+- Quarter circle round needle // للـ eye
+= الجلد والـ fascia ==tough tissue== ← cutting needle.
+Q M2 37 ~ {Round-bodied} needles are preferred for bowel because they:
++ Separate the tissue fibres instead of cutting them
+- Have three cutting edges // هذه cutting needle
+- Leave a larger hole that closes by itself later // ثقب أصغر
+- Can be reused many times // ليس السبب
+- Do not need a needle holder // ليس السبب
+= ==Separate rather than cut== ← leak أقل.
+Q D2 39 ~ A {quarter circle} needle is typically used in surgery of the:
++ Eye
+- Vagina // J-shaped
+- Oral cavity // compound curvature
+- Intestine // half circle
+- Scalp // ليست المذكورة
+= ==Quarter circle = eye==.
+Q D2 35 ~ The main advantage of modern {eyeless} needles over eyed needles is that:
++ The hole in the tissue is not larger than needed
+- They are cheaper and easier to sterilise again // ليست الميزة المذكورة
+- They can carry two sutures // لا
+- They never need a holder // غير صحيح
+- They are used for skin only // لكل الأنسجة
+= الخيط داخل الـ shank ← ==atraumatic==، والثقب قريب من سمك الخيط.
+Q D2 32 ~ {Polyglactin (Vicryl)} retains about what percentage of its strength at 2 weeks?
++ 60%
+- 14% // PDS في 8 weeks
+- 20% // polyglycolic acid في 3 weeks
+- 30% // Vicryl في 3 weeks
+- 100% // تقل القوة
+= ==60% at 2 weeks, 30% at 3 weeks==.
+Q C2 32 ~ A surgeon needs an {absorbable monofilament} that keeps {about half of its strength at 4 weeks}. The best choice is:
++ Polydioxanone (PDS)
+- Polyglactin (Vicryl) // braided، و30% في 3 weeks
+- Plain catgut // تضيع القوة خلال 7–10 days
+- Polypropylene // non-absorbable
+- Silk // non-absorbable braided
+= ==PDS: 70% في 2 weeks، 50% في 4 weeks==.
+Q M2 32 ~ Chromium salts are added to catgut in order to:
++ Resist degradation in the tissue
+- Make it non-absorbable // لا يزال absorbable
+- Colour the suture // ليس الهدف
+- Turn it into a braided suture // لا
+- Prevent allergy // ليس الهدف المذكور
+= ==Chromic catgut==: 21–28 days بدل 7–10 days.
+Q D2 30 ~ Which of the following is a {non-absorbable braided} suture?
++ Silk
+- Vicryl // absorbable braided
+- Nylon // non-absorbable monofilament
+- Monocryl // absorbable monofilament
+- PDS // absorbable monofilament
+= ==Silk and Ethibond==.
+Q X2 30 ~ All of the following sutures are {absorbable}, EXCEPT:
++ Polypropylene
+- Polydioxanone // absorbable
+- Polyglactin // absorbable
+- Chromic catgut // absorbable
+- Polyglycolic acid // absorbable
+= ==Polypropylene (Prolene)== non-absorbable.
+Q D2 32 ~ Which absorbable suture causes the {highest tissue reaction}?
++ Plain catgut
+- Polydioxanone // mild
+- Polyglactin // mild
+- Polyglycolic acid // minimal
+- Polyglyconate // mild
+= ==Plain catgut: high==، لأنه natural collagen.
+Q D2 32 ~ {Polydioxanone} is completely absorbed in about:
++ 180 days
+- 7–10 days // plain catgut
+- 21 days // أقصى قوة للـ polyglycaprone
+- 60–90 days // polyglactin
+- It is never absorbed // هذا للـ non-absorbable
+= ==180 days==، مثل الـ polyglyconate.
+E p4 | Incisions, sutures and needles | For each situation, select the SINGLE most appropriate choice.
+o Cutting needle // skin and fascia
+o J-shaped needle // vagina
+o Kocher's incision // gallbladder
+o McBurney's incision // appendix
+o Midline incision // طوارئ
+o Pfannenstiel incision // pelvis
+o Polydioxanone // absorbable monofilament
+o Polypropylene // non-absorbable monofilament
+o Silk // non-absorbable braided
+i C2 19 ~ A 65-year-old man needs {open access to the prostate}. = Pfannenstiel incision ; ==Bladder, prostate, caesarean== = Pfannenstiel.
+i C2 28 ~ A suture is needed for an {aortic graft anastomosis}. It must be permanent and must not attract platelets. = Polypropylene ; ==Non-absorbable monofilament== للـ vascular anastomosis.
+i C2 28 ~ The {common bile duct} is closed with a monofilament that must not remain as a nidus for stones. = Polydioxanone ; ==Absorbable== في الـ biliary tract لمنع الـ stones.
+i C1 37 ~ The surgeon closes the {skin of the back}, which is thick and tough. = Cutting needle ; ==Tough tissue== ← cutting needle.
+i C1 17 ~ An obese woman is having an {open cholecystectomy}. = Kocher's incision ; ==Right subcostal== للـ gallbladder، ومفيدة في الـ obese.
