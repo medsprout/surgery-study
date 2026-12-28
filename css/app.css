@@ -288,11 +288,34 @@ a.btn{text-decoration:none}a{color:var(--pri)}
 @media(min-width:1100px){.hero .stage{-webkit-mask-image:none;mask-image:none}}
 @media print{.nav,.acts,.fig .steps,.toc,.qn{display:none!important}.sheet{padding:0}}
 
-/* the fact capsule: frosted glass between the two round buttons, over the drawing */
-.top{gap:8px;align-items:flex-start}.top .ib{flex:none}
-.fact{flex:1;min-width:0;min-height:44px;display:grid;place-items:center;padding:3px 14px;border-radius:24px;color:#fff;font-size:14px;line-height:1.28;font-weight:500;text-align:center;
- background:linear-gradient(#ffffff38,#ffffff12),#0b2f27a8;border:1px solid #ffffff47;box-shadow:inset 0 1px 0 #ffffff4d,0 6px 18px #0000002e;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
+/* the fact capsule and the small circle that opens the list: frosted glass between the two round buttons, over the drawing */
+.top{gap:6px;align-items:flex-start}.top .ib{flex:none}
+.fact,.fl:before{color:#fff;background:linear-gradient(#ffffff38,#ffffff12),#0b2f27a8;border:1px solid #ffffff47;box-shadow:inset 0 1px 0 #ffffff4d,0 6px 18px #0000002e;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
+.fact{flex:1;min-width:0;min-height:44px;display:grid;place-items:center;padding:3px 11px;border-radius:24px;font-size:14px;line-height:1.28;font-weight:500;text-align:center}
+/* 34px to see, 44px to touch */
+.fl{flex:none;position:relative;width:44px;height:44px;margin-inline:-5px;display:grid;place-items:center;color:#fff}.fl:before{content:"";position:absolute;inset:5px;border-radius:50%}.fl .ic{position:relative;width:18px;height:18px}
 .fact span{text-wrap:balance;transition:opacity .25s}.fact.out span{opacity:0}.fact mark{background:none;padding:0;color:#ffe3a3;font-weight:700}
-@media(min-width:700px){.top{gap:10px}.fact{order:-1;flex:0 1 auto;max-width:calc(50% - 118px);padding-inline:18px}}
+@media(max-width:379px){.top{gap:4px}.fl{margin-inline:-4px}.fact{font-size:13px;padding-inline:8px}}
+@media(min-width:700px){.top{gap:8px}.fact{order:-1;flex:0 1 450px;max-width:calc(50% - 150px)}.fl{order:-2}}
+@media(min-width:700px) and (max-width:799px){.fact{font-size:13px;padding-inline:8px}}
 @media(min-width:1000px){.fact{font-size:15px}}
-@media(max-width:345px){.fact{font-size:13px;padding-inline:10px}}
+
+/* the list of facts */
+.fli{list-style:none;margin:0;padding:4px 6px;background:var(--card);border-radius:22px}.fli li+li{border-top:1px solid var(--line)}
+.fli button{display:block;width:100%;min-height:48px;padding:11px 12px;text-align:left;font-size:16px;line-height:1.5;color:var(--ink);border-radius:14px}.fli mark{background:none;padding:0;color:var(--t);font-weight:700}
+
+/* the text under the drawing: title and hint together, one line, then one tidy box in two halves */
+.hero .tx .hint{margin-top:4px}.hero .tx .hint+p{margin-top:12px;font-size:15px;line-height:1.6}
+.hero .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:14px;max-width:440px;background:#0b2f2780;border-radius:22px}
+.hero .nums>*{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;min-height:76px;margin:0;padding:8px 16px;background:none;border-radius:22px;font-size:14px;font-weight:500}
+.hero .nums>*+*:before{content:"";position:absolute;inset-inline-start:0;inset-block:16px;width:1px;background:#ffffff2e}
+.hero .nums b{font-size:26px;line-height:1.35}.hero .nums span{font-size:14px;line-height:1.5}
+.hero .dt .ic{width:24px;height:24px;margin-block:5px 6px}.hero .dt.on .ic{position:absolute;left:14px;top:14px;width:20px;height:20px;margin:0;opacity:.85}
+
+/* the text under the drawing: one sheet of the same tinted glass as the capsule, lying over the lower edge of the drawing */
+.hero{background:radial-gradient(130% 70% at 85% 0,#ffffff24,#fff0 60%),radial-gradient(120% 60% at 0 100%,#0000003d,#0000 70%),var(--p-dr)}
+.hero .stage{height:auto;aspect-ratio:640/400;--p-dr:transparent}
+.hero .tx{position:relative;margin:-36px var(--pad) 0;padding:14px 16px 14px;border-radius:28px;background:linear-gradient(#ffffff38,#ffffff12),#0b2f278f;border:1px solid #ffffff40;box-shadow:inset 0 1px 0 #ffffff4d,0 10px 28px #0000002e;-webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7)}
+.hero .nums{max-width:none;border-radius:18px;background:#0b2f2773}.hero .nums>*{border-radius:18px;padding-inline:14px}
+@media(min-width:700px){.hero .tx{margin:20px var(--pad) 72px;padding:18px 22px 20px}.hero h1{font-size:clamp(38px,5vw,54px)}}
+@media(min-width:1100px){.hero .tx{margin-block:48px 100px;padding:24px 28px 26px}}

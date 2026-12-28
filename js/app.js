@@ -13,7 +13,7 @@ let S=load(KEY),QS=load(QKEY),LOG=load(LKEY),FL=load(FKEY),CD=load(CKEY);
 const app=document.getElementById("app"),live=document.getElementById("live"),root=document.documentElement;
 const svgI=d=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const TICK=svgI('<path d="M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10"/>'),HAND=svgI('<path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/>'),FWD=svgI('<path d="M15 5l-7 7 7 7"/>'),BCK=svgI('<path d="M9 5l7 7-7 7"/>'),
- FIND=svgI('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'),STAR=svgI('<path d="M7 3.5h10v17l-5-4-5 4z"/>'),HASH=svgI('<path d="M9.5 4l-2 16M16.5 4l-2 16M4.5 9h15.5M4 15h15.5"/>'),SUN=svgI('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'),
+ FIND=svgI('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'),STAR=svgI('<path d="M7 3.5h10v17l-5-4-5 4z"/>'),HASH=svgI('<path d="M9.5 4l-2 16M16.5 4l-2 16M4.5 9h15.5M4 15h15.5"/>'),LINES=svgI('<path d="M5 7.5h14M5 12h14M5 16.5h14"/>'),SUN=svgI('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'),
  DOC=svgI('<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>'),DOWN=svgI('<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>'),CAL=svgI('<path d="M4 6h16v14H4zM4 10h16M8 3.5V7M16 3.5V7"/>');
 
 /* ---------- motion: one spring, retargetable mid-flight, keeps its speed ---------- */
@@ -140,20 +140,20 @@ function lecRow(id){const l=lec(id),dn=l.parts.filter(p=>isDone([l,p])).length;
 const TOTAL=LECS.reduce((n,l)=>n+l.mm.length+l.parts.reduce((k,p)=>k+p.quiz.length,0),0)+PAPER1.q.length+PAPER1.m.length;
 const DAYS=["يوم واحد","يومان","أيام","يومًا","يوم"];
 /* the capsule at the top of the home page: the facts of every part, in a new order each visit */
-let FACTS,factAt=0;const FACT_MS=7000;
+let FACTS,factAt=0;const FACT_MS=7000,factH=f=>mk(esc(f)).replace(/(\d) (?=[a-z])/g,"$1\u00A0");
 function mountFact(b){const t=b.firstElementChild;let tm=0,sw=0,hold=false;FACTS=FACTS||shuffle(ALL.flatMap(([l,p])=>p.facts.map(f=>[l.id+"/"+p.id,f])));
- const put=()=>{const [id,f]=FACTS[factAt];t.innerHTML=mk(esc(f)).replace(/(\d) (?=[a-z])/g,"$1\u00A0");b.dataset.b=id};
+ const put=()=>{const [id,f]=FACTS[factAt];t.innerHTML=factH(f);b.dataset.b=id};
  for(const [e,v] of [["pointerenter",1],["pointerleave",0],["focus",1],["blur",0]])b.addEventListener(e,()=>{hold=!!v});
  put();tm=setInterval(()=>{if(hold||document.hidden)return;factAt=(factAt+1)%FACTS.length;if(calm())return put();b.classList.add("out");sw=setTimeout(()=>{put();b.classList.remove("out")},260)},FACT_MS);
  return {stop(){clearInterval(tm);clearTimeout(sw)}}}
 function home(){
  const d=examDays(),done=ALL.filter(isDone).length,left=ALL.length-done,nx=nextUp(),wk=weak().length,sv=savedQ().length,ex=S["exam-60"],kn=Object.values(CD).filter(x=>x>1).length;
- const day=d===0?`<div><b>اليوم</b><span>الامتحان</span></div>`:d>0?`<div><b>${d===2?"يومان":d}</b><span>${d===2?"":d%100>=3&&d%100<=10?"أيام ":d%100>10?"يومًا ":"يوم "}حتى الامتحان</span></div>`:"";
+ const day=d===0?`<b>اليوم</b><span>الامتحان</span>`:d>0?`<b>${d===2?"يومان":d}</b><span>${d===2?"":d%100>=3&&d%100<=10?"أيام ":d%100>10?"يومًا ":"يوم "}حتى الامتحان</span>`:`<span>${S._exam?"غيّر موعد الامتحان":"حدّد موعد الامتحان"}</span>`;
  const pace=left?(d>0&&left/d<=25?`بقي ${cnt(left,PARTS)}، أي ${cnt(Math.ceil(left/d),PARTS)} في اليوم.`:done?`بقي ${cnt(left,PARTS)}.`:`${cnt(LECS.length,["محاضرة واحدة","محاضرتان","محاضرات","محاضرة","محاضرة"])}، و${cnt(TOTAL,QN)}، و${cnt(Object.keys(FIG).length,["رسم تفاعلي","رسمان تفاعليان","رسوم تفاعلية","رسمًا تفاعليًا","رسم تفاعلي"])}.`):"أنهيت كل الأجزاء. ارجع إلى الأجزاء التي درجتها أقل من 80%.";
  const topic=([k,name,ids])=>{const ls=ids.map(lec),t=ls.reduce((n,l)=>n+l.parts.length,0),c=ls.reduce((n,l)=>n+l.parts.filter(p=>isDone([l,p])).length,0);
   return `<section class="topic k-${k}">${lens({op:"s11",metab:"s05",trauma:"s06",wound:"s07",skin:"s10"}[k])}<header><h2>${inlH(name)}</h2><p>${cnt(ids.length,["محاضرة واحدة","محاضرتان","محاضرات","محاضرة","محاضرة"])}<span class="xd">${c?`أنهيت ${c} من ${t}`:cnt(t,PARTS)}</span></p></header><div class="rows">${ids.map(lecRow).join("")}</div></section>`};
  const col=i=>`<div class="tc">${SECS.filter((_,j)=>COLS[j]===i).map(topic).join("")}</div>`,wide=innerWidth>=700;
- app.innerHTML=`<div class="hero"><div class="top"><button class="ib" data-b="search" aria-label="ابحث في الشرح">${FIND}</button><button class="fact" dir="ltr" lang="en"><span></span></button><button class="ib" data-th aria-label="تبديل الوضع الفاتح والداكن">${SUN}</button></div><div class="in"><div class="stage" data-hero><svg viewBox="${FVB}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Wound closure with interrupted sutures"><g></g><g></g></svg></div><div class="tx"><h1>شرح الجراحة</h1><p class="hint">${HAND}اسحب الإبرة وأغلق الجرح</p><div class="nums">${day}<div><b>${done}</b><span>المنجز من ${cnt(ALL.length,PARTS)}</span></div></div><p>${pace}</p><label class="dt">${CAL}<span>${S._exam?"غيّر موعد الامتحان":"حدّد موعد الامتحان"}</span><input type="date" data-date value="${S._exam||""}" aria-label="موعد الامتحان"></label></div></div></div>
+ app.innerHTML=`<div class="hero"><div class="top"><button class="ib" data-b="search" aria-label="ابحث في الشرح">${FIND}</button><button class="fl" data-b="facts" aria-label="قائمة الحقائق">${LINES}</button><button class="fact" dir="ltr" lang="en"><span></span></button><button class="ib" data-th aria-label="تبديل الوضع الفاتح والداكن">${SUN}</button></div><div class="in"><div class="stage" data-hero><svg viewBox="${FVB}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Wound closure with interrupted sutures"><g></g><g></g></svg></div><div class="tx"><h1>شرح الجراحة</h1><p class="hint">${HAND}اسحب الإبرة وأغلق الجرح</p><p>${pace}</p><div class="nums"><div><b>${done}</b><span>المنجز من ${cnt(ALL.length,PARTS)}</span></div><label class="dt${d>=0&&d!=null?" on":""}">${CAL}${day}<input type="date" data-date value="${S._exam||""}" aria-label="موعد الامتحان"></label></div></div></div></div>
  <main class="wrap wide">${nx?`<button class="next k-${secOf(nx[0].id)[0]}" data-b="${nx[0].id}/${nx[1].id}">${lens(nx[0].id)}<span><small class="k">${done||S._last?"تابع من هنا":"ابدأ من هنا"}</small><h2>${inlH(nx[1].title)}</h2><small><span class="lt">${esc(nx[0].title)}</span></small></span><span class="dot">${FWD}</span></button>`:`<p class="all">أنهيت كل الأجزاء، أحسنت.</p>`}
  <div class="quick"><button class="next mock k-trauma" data-b="exam"><span class="dot">${TICK}</span><span><h2>الامتحان التجريبي</h2><small>${inl("50 SBA + 10 matching في ساعتين، مثل امتحان الكلية")}</small>${ex&&ex.n?`<small class="k">أفضل درجة <span class="lt">${ex.best}/${ex.n}</span></small>`:""}${wk?`<small class="k">سجل أخطائك: ${cnt(wk,QN)}</small>`:""}</span>${FWD}</button>
  <div class="pair"><button class="sq k-metab" data-b="cards">${HASH}<h2>أرقام مهمة</h2><small>${kn?`حفظت ${kn} من ${CARDS.length}`:`${CARDS.length} بطاقة للحفظ`}</small></button><button class="sq k-op" data-b="saved">${STAR}<h2>أسئلة محفوظة</h2><small>${sv?cnt(sv,QN):"احفظ السؤال لتعود إليه"}</small></button></div></div>
@@ -362,6 +362,12 @@ function cardsView(id){
  ${c?'<p class="keys">من لوحة المفاتيح: المسافة لإظهار الرقم، ثم <span class="lt">1</span> لم أعرفه، <span class="lt">2</span> عرفته</p>':""}</main>`}
 function card(ok){const c=deck.q.shift();CD[c.k]=ok?Math.min(5,(CD[c.k]||1)+1):1;put(CKEY,CD);if(ok)deck.ok++;else deck.q.splice(Math.min(3,deck.q.length),0,c);deck.open=false;move(route,route+"/~",null,()=>paint(0))}
 
+/* ---------- every fact of the capsule in one list ---------- */
+const openF=new Set([LECS[0].id]);
+function factsView(){
+ app.innerHTML=`${nav("","قائمة الحقائق")}<main class="wrap"><div class="ph"><h1>قائمة الحقائق</h1><p class="in">${cnt(ALL.reduce((n,[,p])=>n+p.facts.length,0),["حقيقة واحدة","حقيقتان","حقائق","حقيقة","حقيقة"])}. اضغط أي حقيقة لتفتح شرحها.</p></div>${LECS.map(l=>`<details class="dk k-${secOf(l.id)[0]}" data-l="${l.id}" ${openF.has(l.id)?"open":""}><summary><span class="lt">${esc(l.title)}</span><span class="n">${l.parts.reduce((n,p)=>n+p.facts.length,0)}</span></summary><ul class="fli" dir="ltr" lang="en">${l.parts.map(p=>p.facts.map(f=>`<li><button data-b="${l.id}/${p.id}">${factH(f)}</button></li>`).join("")).join("")}</ul></details>`).join("")}</main>`;
+ app.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",()=>openF[d.open?"add":"delete"](d.dataset.l)))}
+
 /* ---------- search in every lesson ---------- */
 const fold=s=>s.toLowerCase().replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[–—]/g,"-");
 const strip=s=>plain(s).replace(/^(## |- |! |\? |=> )/,"").replace(/\s*\{[^}]*\}\s*$/,"");
@@ -427,7 +433,7 @@ function move(from,to,src,draw){
   m.sp=spring([0],([p])=>{const q=clamp(p);F.forEach(e=>{e.style.opacity=clamp((q-.15)/.7);e.style.transform=`translateX(${n1(44*dir*(1-p))}px)`});un.forEach(e=>{e.style.opacity=clamp(1-q*2.4);e.style.transform=`translateX(${n1(-30*dir*p)}px)`})},{r:.42,e:[.002],end});
   m.sp.set([0]);m.sp.to([1])}
 }
-const order2=r=>{const [a,b,c]=r.split("/"),i=a==="exam"?99:a==="cards"?97:a==="saved"?98:a==="search"?96:LECS.findIndex(x=>x.id===a);return i*1000+(b?(b==="all"?500:b==="x"?490:(parseInt(b.replace(/\D/g,""))||0)*10):0)+(c?5:0)};
+const order2=r=>{const [a,b,c]=r.split("/"),i=a==="exam"?99:a==="cards"?97:a==="saved"?98:a==="search"?96:a==="facts"?95:LECS.findIndex(x=>x.id===a);return i*1000+(b?(b==="all"?500:b==="x"?490:(parseInt(b.replace(/\D/g,""))||0)*10):0)+(c?5:0)};
 
 /* ---------- visits: a free counter service gets "one more visit" and "still here", nothing about answers or progress ----------
    Each open, visible page adds 1 to "beat" every 30 s, so what "beat" grew by in the last 30 s is the number of people here now.
@@ -471,9 +477,9 @@ async function liveOn(){if(!LNS)return;own=ls(OWN)==="1"||(ls(OWN)==null&&ls(OWN
  document.addEventListener("visibilitychange",()=>{if(document.hidden){clearTimeout(lvT);lvT=0}else wake()});
  addEventListener("hashchange",()=>ownLink().then(x=>{if(x){livePaint();tick()}}));
  tick()}
-/* ---------- routing: #s04, #s04-p2, #s04-p2-quiz, #s04-all-quiz, #exam, #exam-60-quiz, #cards-s04, #saved, #search ---------- */
+/* ---------- routing: #s04, #s04-p2, #s04-p2-quiz, #s04-all-quiz, #exam, #exam-60-quiz, #cards-s04, #saved, #search, #facts ---------- */
 const toHash=r=>r?"#"+r.replace(/\//g,"-"):"";
-const parse=h=>{h=h.replace(/^#/,"");if(h==="saved"||h==="search"||h==="cards")return h;let m=h.match(/^cards-(s\d\d)$/);if(m)return lec(m[1])?"cards/"+m[1]:"cards";
+const parse=h=>{h=h.replace(/^#/,"");if(h==="saved"||h==="search"||h==="cards"||h==="facts")return h;let m=h.match(/^cards-(s\d\d)$/);if(m)return lec(m[1])?"cards/"+m[1]:"cards";
  m=h.match(/^exam(?:-(60|30|mini|paper|saved)-quiz)?$/);if(m)return m[1]?"exam/"+m[1]+"/quiz":"exam";m=h.match(/^(s\d\d)(?:-(p\d+|all|x))?(?:-(quiz))?$/);if(!m||!lec(m[1]))return "";
  const l=lec(m[1]);if(!m[2])return m[1];if(m[2]==="all"||m[2]==="x")return m[3]?m[1]+"/"+m[2]+"/quiz":m[1];return l.parts.some(p=>p.id===m[2])?m[1]+"/"+m[2]+(m[3]?"/quiz":""):m[1]};
 function show(){
@@ -483,7 +489,7 @@ function show(){
   if(!(valid(Q)&&Q.l===a&&Q.p===pid)){const q=QS[qkey(a,pid)];if(valid(q))Q=q;else{Q=null;newQuiz(a,pid)}}
   if(!Q){route=b==="saved"?"saved":"exam";try{history.replaceState(history.state,"",toHash(route))}catch(e){}show()}else Q.done?result():quizView();return}
  Q=null;
- if(a==="exam")examView();else if(a==="saved")savedView();else if(a==="search")searchView();else if(a==="cards")cardsView(b);
+ if(a==="exam")examView();else if(a==="saved")savedView();else if(a==="search")searchView();else if(a==="cards")cardsView(b);else if(a==="facts")factsView();
  else if(!l)home();else{const p=b&&l.parts.find(x=>x.id===b);p?partView(l,p):lecView(l)}}
 const title1=()=>{if(route==="search"){const i=app.querySelector("input");if(!term)i.focus({preventScroll:true});return}const h=app.querySelector("h1");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}};
 const paint=y=>{show();scrollTo({top:y||0,behavior:"instant"});if(seek)goSeek();readBar();title1()};
