@@ -15,7 +15,7 @@ Lessons and questions are plain text in `src/`. After a change:
 
     python3 tools/build.py
 
-The script checks the questions (five options, one answer, a reason for each wrong option, slide inside the part) and writes `data/*.js`. Drawings are in `js/art.js`, the app in `js/app.js`, styles in `css/app.css`. After changing the list of files, raise the version in `sw.js`.
+The script checks the questions (five options, one answer, a reason for each wrong option, slide inside the part) and writes `data/*.js`. Drawings are in `js/art.js`, the app in `js/app.js`, styles in `css/app.css`. Run it after any change to css or js too: it marks their addresses in `index.html`, so visitors get the update at once. After changing the list of files, raise the version in `sw.js`.
 
 ## Counter
 

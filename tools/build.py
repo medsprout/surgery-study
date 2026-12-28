@@ -162,3 +162,7 @@ js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 for l in lecs: (OUT / (l['id'] + '.js')).write_text('LECS.push(' + js(l) + ');\n', 'utf8')
 (OUT / 'paper1.js').write_text('window.PAPER=' + js(dict(q=paper['parts'][0]['quiz'], m=paper['m'])) + ';\n', 'utf8')
 print('written', sum(f.stat().st_size for f in OUT.glob('*.js')) // 1024, 'KB')
+# each css/js address carries a mark of its content, so a phone never keeps an old copy after an update
+page = ROOT / 'index.html'
+mark = lambda m: f'{m[1]}?v={hashlib.sha256((ROOT / m[1]).read_bytes()).hexdigest()[:8]}"'
+page.write_text(re.sub(r'((?:css|js|data)/[\w.]+\.(?:css|js))(?:\?v=\w+)?"', mark, page.read_text('utf8')), 'utf8')
