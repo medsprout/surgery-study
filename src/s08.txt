@@ -2,6 +2,10 @@
 > 5 أجزاء: الـ compartment syndrome، ثم الـ leg ulcers، ثم الـ pressure sores، ثم الـ necrotising infections، ثم الـ scars والـ contractures.
 # p1 | Compartment syndrome والـ injection injury | 1-8
 ~ Compartment syndrome: a lost pulse is a ==late sign== {4}
+~ Compartment pressure over ==30 mmHg== needs fasciotomy {5}
+~ Compartment syndrome: ==pain on passive movement== {4}
+~ Dead muscle releases ==myoglobin==: kidney failure {7}
+~ High-pressure injection: ==tiny hole, major damage== {8}
 ## الفكرة {2-4}
 الضغط يرتفع داخل ==closed muscle compartment== فيقل الدم. يحدث غالبًا مع ==closed lower limb injuries==.
 %fig comp
@@ -80,6 +84,10 @@ Q D2 2 ~ How can the compartment pressure be {measured}?
 = ==Catheter== داخل الـ compartment متصل بـ pressure monitor.
 # p2 | Chronic wounds والـ leg ulcers | 9-17
 ~ SCC in an old ulcer is called ==Marjolin's ulcer== {16}
+~ An ulcer that resists treatment needs a ==biopsy== {16}
+~ ==Leg ulcers== are the commonest chronic wounds {11}
+~ Dead tissue in an ulcer is called ==slough== {11}
+~ Chronic wounds mostly stall in the ==inflammatory phase== {10}
 ## Chronic wound {10}
 جرح لا يلتئم في الوقت المتوقع، وهو عادةً أقل من ==3 weeks==. أكثر التأخير في الـ ==inflammatory phase==.
 ## Leg ulcers {11}
@@ -152,6 +160,10 @@ Q D2 12 ~ Which condition causes leg ulcers by {arteritis}?
 = ==Autoimmune==: rheumatoid arthritis, lupus.
 # p3 | Pressure sores | 18-30
 ~ Turn a bed-bound patient every ==2 hours== {24-26}
+~ The commonest site of pressure sores is the ==ischium== {20}
+~ In a wheelchair, lift for ==10 seconds every 10 minutes== {24-26}
+~ Pressure sores affect ==5%== of hospital patients {18-19}
+~ Skin dies if pressure stays above ==30 mmHg== {24}
 ## التعريف {18-19}
 ==Tissue necrosis with ulceration== بسبب ضغط طويل. يمكن منعها، لكنها تحدث عند ==5%== من مرضى المستشفى. الأكثر عرضة: ==paraplegic, elderly, severely ill==.
 ## الأماكن بالترتيب {20}
@@ -238,6 +250,10 @@ Q M1 26 ~ What is the {most important} part of the treatment of a pressure sore?
 = ==Treat the cause==، وإلا يعود الـ sore.
 # p4 | Necrotising soft-tissue infections | 31-34
 ~ Necrotising infection: ==pain worse than the skin looks== {33}
+~ Necrotising infection often comes ==without fever== {33}
+~ ==Dishwater pus== points to necrotising infection {33}
+~ Gas gangrene is caused by ==Clostridium== {34}
+~ Most necrotising infections are ==polymicrobial== {31-32}
 ## الفكرة {31-32}
 نادرة لكنها ==often fatal==. أغلبها ==polymicrobial==. غالبًا بعد trauma أو surgery مع contamination. ظهور ==sudden== وتقدم ==rapid==.
 ## الـ organisms {31}
@@ -306,6 +322,11 @@ Q D2 33 ~ Which of the following is a {late} sign?
 = السلايد: ==focal skin gangrene (late sign)==.
 # p5 | Scars والـ contractures | 35-49
 ~ A ==keloid== grows beyond the edges of the wound {38-45}
+~ A scar matures over ==1–2 years== {35-37}
+~ A mature scar is ==pale, soft and flat== {35-37}
+~ A ==hypertrophic scar== stays within the wound edges {38-45}
+~ Keloids ==often come back== after excision {46}
+~ Scar contractures: treat with ==multiple Z-plasties== {47-49}
 ## كيف ينضج الـ scar؟ {35-37}
 ^ Immature ; first months ; bad ; ==pink, hard, raised, itchy==.
 ^ Mature ; 1–2 years ; ok ; ==pale, soft, flat==، بلا itching، وشبه ==acellular==.

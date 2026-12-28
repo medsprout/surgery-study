@@ -2,6 +2,11 @@
 > 4 أجزاء: وظيفة كل جزء من الـ bowel، ثم آثار الـ resection، ثم الـ enteral nutrition، ثم الـ TPN ومشاكله.
 # p1 | وظيفة الـ jejunum والـ ileum والـ colon | 3-7
 ~ Up to ==50% of the small bowel== can be removed safely {3}
+~ Under ==150 cm== of small bowel: short bowel syndrome {3}
+~ Only the ==ileum== absorbs vitamin B12 and bile salts {6}
+~ The colon absorbs ==over 90%== of its water and salt {7}
+~ The small bowel receives ==5–6 litres of secretions== a day {4-5}
+~ The ileum moves ==3 times slower== than the jejunum {4-5}
 ## كم نستطيع أن نزيل؟ {3}
 - حتى ==50%== من الـ small intestine بلا ضرر دائم.
 - إذا بقي ==أقل من 150 cm== ← ==short bowel syndrome==.
@@ -76,6 +81,10 @@ Q D2 5 ~ The adult small bowel receives about how much {endogenous secretion} ea
 = ==5–6 L endogenous + 2–3 L exogenous==.
 # p2 | آثار الـ resection والـ short bowel syndrome | 8-11
 ~ Losing ==ileum== is worse than losing jejunum {9}
+~ Over ==100 cm of ileum== lost: give parenteral B12 {10}
+~ Oral ==cholestyramine== binds bile salts {10}
+~ Short bowel can cause ==gallstones and renal stones== {11}
+~ Bile salts that reach the colon cause ==diarrhoea== {9}
 ## قارن بين الاثنين {9}
 ^ Proximal jejunum ; well tolerated ; ok ; لا تغير مهم، لأن الـ ileum والـ colon ==يتأقلمان==.
 ^ Ileum ; badly tolerated ; bad ; gastric motility أسرع، وtransit أسرع، وbile salts تصل إلى الـ colon ← ==diarrhoea==.
@@ -152,6 +161,12 @@ Q M2 9 ~ Which change in {motility} follows resection of the ileum?
 = ==Enhancement of gastric motility + acceleration of transit==.
 # p3 | Enteral nutrition: الـ tubes والمشاكل | 13-29
 ~ Tube feeding for 4–6 weeks: ==PEG== beats NGT {18-27}
+~ Poor intake for ==5 days==: start nutritional support {13}
+~ Feed through the ==gut== whenever possible {15}
+~ Tube feeding starts at ==20–30 mL/h== {20}
+~ ==Post-pyloric feeding== lowers the risk of aspiration {18-27}
+~ Confirm a feeding tube's position by ==X-ray== {21-22}
+~ A fine-bore tube is under ==3 mm== wide {18-27}
 ## متى نبدأ الدعم الغذائي؟ {13}
 - المريض لم يأكل جيدًا ==5 days==، أو نتوقع ذلك.
 - قبل ذلك إذا كان لديه malnutrition.
@@ -255,6 +270,10 @@ Q D2 16 ~ Which of the following is an {immunonutrient} added to newer enteral f
 = ==Arginine and fish oils== immunonutrients. الـ glutamine والـ fibre لتغذية الـ intestine.
 # p4 | TPN: متى، من أين، وما مشاكله | 30-40
 ~ After a central line: ==chest X-ray== before TPN {34-35}
+~ Peripheral TPN can run for up to ==2 weeks== {34-35}
+~ A central TPN line ends in the ==distal SVC== {34-35}
+~ Too much glucose in TPN can cause ==hypercapnia== {37-40}
+~ ==Pneumothorax== can follow central line insertion {37-40}
 ## التعريف والـ indications {31}
 كل حاجات التغذية عن طريق الـ IV، ==بلا استعمال الـ GIT==. نستعمله إذا فشل الـ enteral أو كان مستحيلًا:
 - ==Massive small bowel resection==.

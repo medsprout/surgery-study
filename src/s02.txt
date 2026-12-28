@@ -2,6 +2,10 @@
 > 3 أجزاء: الـ homeostasis وشدة الاستجابة، ثم الـ hormones والـ cytokines التي تقودها، ثم الـ ebb and flow phases.
 # p1 | Homeostasis وشدة الاستجابة: SIRS وCARS | 2-6, 14
 ~ The worse the injury, the ==greater the response== {4-5}
+~ First cytokines after injury: ==IL-1, IL-6 and TNFα== {6}
+~ ==SIRS== is proinflammatory, ==CARS== is anti-inflammatory {6, 14}
+~ ==CARS== weakens immunity, so infection is easier {14}
+~ Minimal access surgery helps to ==preserve homeostasis== {2-3}
 ## الفكرة {2-3}
 الـ ==homeostasis== أساس الـ normal physiology. هدف الجراح أن يحافظ عليه أو يعيده.
 ^ Elective surgery ; preserve ; ok ; نحافظ عليه بـ ==minimal access surgery== و==stress-free perioperative care==.
@@ -70,6 +74,11 @@ Q M2 4 ~ The statement that "the response to injury is {graded}" means that:
 = ==The more severe the injury, the greater the response== في الـ metabolism والـ immunity.
 # p2 | Mediators: الـ hormones والـ cytokines | 8-14
 ~ ==Cortisol, glucagon, adrenaline== oppose insulin {11}
+~ ==ACTH== makes the adrenals release cortisol {9}
+~ Injury raises ==prolactin and growth hormone== {10}
+~ Cytokines act on the ==hypothalamus== to cause fever {13}
+~ Early cytokines appear within ==24 hours== of injury {13}
+~ In the chronic phase, the ==hypothalamus== is suppressed {11}
 ## الطريق العصبي {8}
 الـ pain ينتقل هكذا: ==afferent nociceptive neurones ← spinal cord ← thalamus ← hypothalamus ← pituitary==.
 ## محور الـ cortisol {9}
@@ -152,6 +161,11 @@ Q M2 8 ~ In the classical neuroendocrine pathway of the stress response, {affere
 = الترتيب: nociceptive neurones ← spinal cord ← thalamus ← ==hypothalamus== ← pituitary.
 # p3 | Ebb and flow phases | 15-24
 ~ The ebb phase lasts ==24–48 hours== {16-18}
+~ Ebb phase: BMR, cardiac output and temperature ==fall== {16-18}
+~ Flow phase: BMR, cardiac output and temperature ==rise== {19-21}
+~ The catabolic phase lasts ==3–10 days== {21}
+~ The anabolic phase lasts ==weeks== {21}
+~ Resuscitation ==limits== the ebb phase but cannot stop it {16-18}
 ## الموديل {15, 24}
 الاستجابة مرحلتان: ==ebb== (الجسم يهدأ ويوفر)، ثم ==flow== (الجسم يحرق ويصلح).
 %fig ebb

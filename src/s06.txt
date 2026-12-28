@@ -2,6 +2,11 @@
 > 4 أجزاء: الـ external bleeding والـ airway، ثم الـ breathing والـ circulation، ثم الـ GCS والـ exposure، ثم الـ damage control surgery.
 # p1 | الترتيب cABCDE: الـ bleeding ثم الـ airway | 2-13
 ~ In trauma, stop ==massive bleeding== before the airway {5}
+~ Always record the ==tourniquet time== {6-7}
+~ Every trauma patient: ==immobilise the cervical spine== {8}
+~ Limb bleeding: pressure first, then a ==tourniquet== {6-7}
+~ Open the airway with ==jaw thrust and chin lift== {8}
+~ In cABCDE, the small c means ==massive bleeding== {5}
 ## قبل الوصول {2-3}
 - التقييم يبدأ ==prehospital==: age, gender, ==mechanism of injury==, vital signs, GCS.
 - الـ trauma team يطبق مبادئ ==ATLS== لعلاج الـ life-threatening injuries في الـ ==primary survey==.
@@ -78,6 +83,12 @@ Q D2 2 ~ Early assessment of a severely injured patient should {begin}:
 = التقييم يبدأ ==prehospital==.
 # p2 | Breathing والـ circulation والـ transfusion | 14-24
 ~ Give ==TXA within 3 hours== of injury {21}
+~ Every trauma patient gets ==high-flow oxygen== {14}
+~ Transfuse red cells, plasma and platelets ==1:1:1== {19-20}
+~ Hypotension in trauma is ==hypovolaemia== until disproved {16-18}
+~ ==Whole body CT== is the gold standard to find bleeding {22-24}
+~ Too much crystalloid worsens ==coagulopathy== {19-20}
+~ In trauma, a pulse over ==100== suggests shock {16-18}
 ## B: Breathing {14}
 - كل المرضى: ==high-flow oxygen==.
 - 3 مشاكل قاتلة: ==tension pneumothorax, haemothorax, flail segment==.
@@ -187,6 +198,10 @@ Q D2 16 ~ Blood taken from a trauma patient in step {C} should be sent for cross
 = ==Venous lactate== يدل على الـ perfusion والـ resuscitation.
 # p3 | GCS والـ exposure والـ secondary survey | 25-29
 ~ The lowest possible GCS is ==3==, not 0 {26}
+~ Best GCS: ==eye 4, verbal 5, motor 6== {26}
+~ Obeying commands scores ==6 for motor== {26}
+~ Undress the trauma patient, but ==keep them warm== {27-28}
+~ The secondary survey goes from ==top to toe== {29}
 ## D: Disability {25}
 ثلاثة أشياء: ==GCS==، والـ ==pupils== (size and light reaction)، وهل ==يحرك الأطراف الأربعة==.
 ## الـ GCS {26}
@@ -258,6 +273,10 @@ Q D2 25 ~ Assessment of {disability} on admission includes GCS, limb movement an
 = ==GCS + pupils + four limbs==.
 # p4 | Damage control surgery أم early total care؟ | 30-35
 ~ Triad of death: ==acidosis, coagulopathy, hypothermia== {31}
+~ Lactate ==below 2 mmol/L== allows early total care {35}
+~ Lactate ==above 3 mmol/L== means under-resuscitated {35}
+~ Damage control surgery is ==short==, repair comes later {31-34}
+~ Good resuscitation: urine above ==30 mL/h== {34}
 ## لماذا الـ damage control؟ {31}
 العمليات الطويلة بعد الـ trauma مباشرة = trauma إضافية ونتائج سيئة.
 ! Triad of death: ==acidosis, coagulopathy, hypothermia==.

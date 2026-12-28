@@ -2,6 +2,10 @@
 > 4 أجزاء: الـ muscle wasting، ثم الـ liver والـ insulin resistance، ثم تركيب الجسم، ثم العوامل التي نستطيع منعها.
 # p1 | Hypermetabolism وفقدان الـ skeletal muscle | 2-8
 ~ In catabolism, ==cardiac muscle== is mostly spared {6-7}
+~ Most trauma patients burn ==15–25% more energy== {4}
+~ Muscle renews only ==1–2%== of its protein a day {5}
+~ Weak breathing muscles lead to ==chest infections== {6-7}
+~ ==Feeding and exercise== build muscle protein {5}
 ## الفكرة {2-3}
 الجسم يأخذ الـ protein من الـ peripheral tissues ويرسله إلى الأهم: ==liver, immune system and wounds==. الـ amino acids المنقولة أهمها ==glutamine and alanine==.
 ## Hypermetabolism {4}
@@ -72,6 +76,11 @@ Q M2 3 ~ Which amino acids are mainly {released from peripheral tissues} to supp
 = الرسم في السلايد 3: ==Gln and Ala== من الـ muscle إلى الـ liver والـ immune system والـ wound.
 # p2 | الـ liver والـ insulin resistance | 9-15
 ~ Insulin resistance can last ==2 weeks== after surgery {13-15}
+~ The liver renews ==10–20%== of its protein a day {9}
+~ ==IL-6== makes the liver produce CRP and fibrinogen {11-12}
+~ ==Albumin== is the liver's main export protein {10}
+~ After surgery the body can act like ==type II diabetes== {13-15}
+~ ==IV insulin infusion== treats post-op insulin resistance {13-15}
 ## الـ muscle مقابل الـ liver {9}
 معًا يمثلان أكثر من ==50%== من الـ daily protein turnover.
 ^ Skeletal muscle ; large mass ; n ; turnover بطيء: ==1–2% per day==.
@@ -153,6 +162,11 @@ Q M3 14 ~ Which mechanism has been suggested for {insulin resistance} after inju
 = آليتان: ==cytokines==، وضعف استجابة ==glucose transporter proteins==.
 # p3 | تركيب الجسم وفقدان الـ nitrogen | 16-19
 ~ 1 g of urinary nitrogen = ==36 g of lean tissue== {19}
+~ A 70 kg man holds about ==42 litres of water== {18}
+~ A 70 kg man has about ==13 kg of fat== {18}
+~ ==Fat== is the body's main energy reserve {19}
+~ ==Skeletal muscle== is the main protein reserve {19}
+~ Normal urine carries ==14 g of nitrogen== a day {19}
 ## رجل وزنه 70 kg {18}
 | المكوّن | الكمية
 | ==Fat== | ==13 kg==
@@ -211,6 +225,12 @@ Q D2 19 ~ In a normal adult on an ordinary diet, the approximate daily excretion
 = 70–100 g protein ← ==14 g N/day== كـ urea and ammonia.
 # p4 | عوامل نستطيع منعها | 20-30
 ~ The brain needs ==100 g of glucose== a day {27-28}
+~ Without food, glycogen lasts only ==24 hours== {27-28}
+~ In long starvation the brain uses ==ketone bodies== {27-28}
+~ Mild hypothermia: ==2–3 times more arrhythmias== {25}
+~ Pain and volume loss both release ==ADH== {22-24}
+~ Some oliguria after surgery is a ==natural response== {22-24}
+~ ==Early mobilisation== protects muscle {29}
 ## 5 عوامل تزيد الاستجابة {21}
 ==Volume loss, hypothermia, tissue oedema, starvation, immobility==.
 ## 1. Volume loss {22-24}

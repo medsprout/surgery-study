@@ -2,6 +2,12 @@
 > 3 أجزاء: كيف نكتشف الـ malnutrition، ثم الـ IV fluids، ثم كم يحتاج المريض من energy and nitrogen.
 # p1 | Malnutrition والـ starvation والتقييم | 3-10
 ~ Losing ==over 10% weight== in 6 months: poor outcome {7-8}
+~ ==30%== of surgical GI patients are malnourished {3}
+~ ==No single test== diagnoses malnutrition {6}
+~ Albumin reflects ==prognosis==, not nutrition {6}
+~ Albumin below ==30 g/L== means a poor prognosis {6}
+~ BMI below ==18.5== means nutritional impairment {7-8}
+~ Skin folds measure ==fat==, arm circumference ==muscle== {9-10}
 ## الـ malnutrition شائعة {3}
 - ==30%== من مرضى الـ GIT الجراحيين، وتصل إلى ==60%== مع البقاء الطويل في المستشفى.
 - كثيرًا ما ==لا يُنتبه لها==، وتزيد الـ complications والـ mortality.
@@ -97,6 +103,10 @@ Q M2 6 ~ Which test may show the effect of malnutrition on {immune function}?
 = ==Lymphocyte count== و==delayed hypersensitivity skin test== يضطربان في الـ malnutrition.
 # p2 | IV fluids | 11-15
 ~ ==Hartmann's== contains lactate, normal saline does not {12}
+~ Normal saline has ==154 mmol/L== of sodium {12}
+~ Hartmann's has ==131 mmol/L== of sodium {12}
+~ Most gut losses: replace with ==saline and potassium== {15}
+~ ==Gelofusine and Haemacel== are colloids {12}
 ## تركيب السوائل (mmol/L) {12}
 | السائل | Na | K | Ca | Cl | أخرى
 | ==Hartmann's== | 131 | 5 | 2 | 111 | ==Lactate 29==
@@ -173,6 +183,11 @@ Q X2 14 ~ Assessment before prescribing IV fluids includes all of the following,
 = الـ ==skin test== لتقييم الـ immunity في الـ malnutrition.
 # p3 | Requirements والمتابعة | 16-27
 ~ A stable patient needs ==20–30 kcal/kg/day== {21-25}
+~ ==Overfeeding== is the top cause of feeding complications {17-19}
+~ Vitamins ==B and C== help collagen and wound healing {25-27}
+~ Vitamins ==A, D, E and K== need bile to be absorbed {25-27}
+~ Nitrogen in hypermetabolism: ==0.20–0.25 g/kg/day== {24}
+~ ==Linoleic and linolenic acids== must come from the diet {22-23}
 ## الفكرة {17-19}
 - نزن المريض أولًا، ثم نحسب الـ energy والـ protein.
 - ==Overfeeding== هو أشيع سبب للـ complications، سواء enteral أو parenteral.

@@ -2,6 +2,11 @@
 > 4 أجزاء: مراحل الـ healing، ثم الـ bone والـ nerve والـ tendon، ثم طرق الإغلاق والعلاج، ثم الـ specific wounds.
 # p1 | العوامل والـ phases الثلاث | 2-10
 ~ As a wound matures, ==type I collagen== replaces type III {10}
+~ At ==week 12== a wound reaches 80% of skin strength {10}
+~ Fibroblasts need ==vitamin C== to make collagen {8-9}
+~ The inflammatory phase lasts ==2–3 days== {6-7}
+~ ==Macrophages== clear dead tissue and microbes {6-7}
+~ ==Smoking, steroids and diabetes== slow healing {3-4}
 ## ما هو الـ wound healing؟ {2}
 محاولة الجسم إعادة ==integrity== الجزء المصاب.
 ## عوامل تؤثر في الـ healing {3-4}
@@ -104,6 +109,11 @@ Q M2 7 ~ Histamine, serotonin and prostaglandins released after wounding cause:
 = ==Vasoactive amines== ← زيادة الـ vascular permeability.
 # p2 | Healing في الـ bone والـ nerve والـ tendon | 11-19
 ~ Nerves regrow from the ==proximal end== {16-17}
+~ A healing tendon is weak for ==3–6 weeks== {19}
+~ Distal to a nerve cut: ==Wallerian degeneration== {16-17}
+~ Badly aligned nerve ends can form a ==neuroma== {16-17}
+~ Well-fixed bone heals with ==very little callus== {12-15}
+~ A gap in a fracture risks ==nonunion== {12-15}
 ## Bone {12-15}
 - الـ periosteum والـ endosteum يكوّنان ==callus== = immature bone من ==osteoid== يعدّنه ==hydroxyapatite==.
 - في الـ remodelling تعود الـ cortex والـ medullary cavity.
@@ -178,6 +188,11 @@ Q X2 15 ~ A {gap} at a fracture site may lead to all of the following, EXCEPT:
 = الـ ==primary healing== تحتاج إلى أطراف متلامسة ومثبتة.
 # p3 | أنواع الإغلاق وعلاج الـ acute wound | 20-31
 ~ In debridement, spare ==nerves, vessels and tendons== {27-31}
+~ Healing by primary intention leaves a ==minimal scar== {21}
+~ Wound care aims to turn ==untidy into tidy== {24}
+~ Nerve repair uses ==8/0 or 10/0 nylon== {27-31}
+~ Close skin ==without tension==, or use a graft or flap {27-31}
+~ Living muscle: check ==colour, bleeding, contraction== {29}
 ## 3 طرق للـ healing {21}
 ^ Primary intention ; edges opposed ; ok ; ==minimal scar==.
 ^ Secondary intention ; left open ; bad ; granulation, contraction, epithelialisation ← ==poor scar==.
@@ -266,6 +281,12 @@ Q D2 28 ~ Why is a {tourniquet} useful when exploring a {hand} wound?
 = ==Facilitates visualisation== لأن المكان يصبح بلا دم.
 # p4 | Specific wounds: bites وdegloving وغيرها | 32-40
 ~ Closed degloving is ==far worse than it looks== {38-40}
+~ Human bites: often ==ear, tip of nose or lower lip== {33}
+~ Bites need cover for ==aerobes and anaerobes== {33}
+~ After a needle stick, think ==hepatitis and HIV== {35}
+~ Puncture wound: ==X-ray== for a retained foreign body {35}
+~ In degloving, skin that ==does not bleed== is removed {38-40}
+~ An undrained haematoma may ==calcify== {37}
 ## Bites {33}
 - نوعان: ==puncture or avulsion==. الـ small animals شائعة عند الأطفال.
 - الـ ==human bites==: ==ear, tip of nose, lower lip==.

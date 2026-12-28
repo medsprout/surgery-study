@@ -2,6 +2,11 @@
 > 4 أجزاء: أنواع الـ cysts، ثم علاماتها ومشاكلها، ثم فحص الـ ulcer، ثم الـ sinus والـ fistula.
 # p1 | True cyst أم false cyst؟ والتصنيف | 2-11
 ~ A true cyst has a ==lining==, a false cyst has none {3-4}
+~ A ==pancreatic pseudocyst== sits in the lesser sac {3-4}
+~ A blocked duct causes a ==retention cyst== {8-11}
+~ A ==hydrocele== is an exudation cyst {8-11}
+~ A ==hydatid cyst== is caused by a parasite {11}
+~ ==Cystic hygroma== is a lymphatic cyst {8-11}
 ## التعريف {3-4}
 ^ True cyst ; has lining ; ok ; مبطن بـ ==epithelium or endothelium==. مثل epidermoid, dermoid, branchial.
 ^ False cyst ; no lining ; bad ; سائل بلا بطانة. مثل ==pancreatic pseudocyst==، و==tuberculous peritonitis==، وtumour degeneration.
@@ -82,6 +87,10 @@ Q X2 3 ~ All of the following are {true} cysts, EXCEPT:
 = السائل محاط بـ ==coils of intestine==، بلا lining = false.
 # p2 | علامات الـ cyst ومشاكله | 12-16
 ~ Sudden pain in a cyst: ==bleed, torsion or infection== {12-16}
+~ A cyst with ==serous fluid== transilluminates brightly {12-13}
+~ A ==tense cyst== can feel like a solid tumour {12-13}
+~ Torsion needs a cyst with a ==vascular pedicle== {16}
+~ An ovarian cyst can cause ==varicose veins== {15}
 ## العلامات {12-13}
 - ==Smooth and spherical==.
 - ==Fluctuation== تعتمد على الضغط. الـ ==tense cyst== يشبه الـ solid tumour.
@@ -153,6 +162,13 @@ Q D2 16 ~ {Calcification} of a cyst usually follows:
 = ==Follows haemorrhage or infection==.
 # p3 | فحص الـ ulcer خطوة بخطوة | 17-27
 ~ An ulcer with an ==undermined edge== suggests TB {23}
+~ An ulcer with a ==rolled edge== suggests BCC {23}
+~ An ulcer with an ==everted edge== suggests SCC {23}
+~ An ulcer with a ==sloping edge== is healing {23}
+~ ==Blue-green discharge== suggests Pseudomonas {24}
+~ A ==neuropathic ulcer== does not hurt {17-21}
+~ A ==square ulcer== suggests dermatitis artefacta {22}
+~ An ulcer with an ==indurated base== suggests carcinoma {24}
 ## التعريف والأنواع {17-21}
 ==Break in the continuity of an epithelial surface==.
 - ==Non-specific==: infection, physical or chemical agents, irritation, varicose veins.
@@ -275,6 +291,10 @@ Q D2 25 ~ In a patient with leg ulcers, which {blood disease} should be looked f
 = General examination: cardiac failure, ==anaemia (mainly sickle-cell)==, DM.
 # p4 | Sinus أم fistula؟ | 28-39
 ~ A sinus has ==one opening==, a fistula has two {29, 37}
+~ ==Pilonidal sinus== is acquired, not congenital {29-33}
+~ A sinus is lined by ==granulation tissue== {29}
+~ A ==foreign body== can stop a sinus from healing {39}
+~ A ==sinogram== tells a sinus from a fistula {37}
 ## الفرق {29, 37}
 %fig sinus
 ^ Sinus ; blind-ending ; warn ; فتحة ==واحدة== على epithelial surface، وغالبًا تنتهي في abscess. مبطن بـ ==granulation tissue==.

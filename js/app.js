@@ -139,9 +139,9 @@ function lecRow(id){const l=lec(id),dn=l.parts.filter(p=>isDone([l,p])).length;
  return `<button class="cell" data-b="${id}">${numOf(noOf(id))}<span><h3 class="ltr">${esc(l.title)}</h3><small>${inl(l.ar)}</small><small>${dn?`أنهيت ${dn} من ${l.parts.length}`:cnt(l.parts.length,PARTS)}</small>${segs(l)}</span>${FWD}</button>`}
 const TOTAL=LECS.reduce((n,l)=>n+l.mm.length+l.parts.reduce((k,p)=>k+p.quiz.length,0),0)+PAPER1.q.length+PAPER1.m.length;
 const DAYS=["يوم واحد","يومان","أيام","يومًا","يوم"];
-/* the capsule at the top of the home page: one fact from every part, in a new order each visit */
+/* the capsule at the top of the home page: the facts of every part, in a new order each visit */
 let FACTS,factAt=0;const FACT_MS=7000;
-function mountFact(b){const t=b.firstElementChild;let tm=0,sw=0,hold=false;FACTS=FACTS||shuffle(ALL.map(([l,p])=>[l.id+"/"+p.id,p.fact]));
+function mountFact(b){const t=b.firstElementChild;let tm=0,sw=0,hold=false;FACTS=FACTS||shuffle(ALL.flatMap(([l,p])=>p.facts.map(f=>[l.id+"/"+p.id,f])));
  const put=()=>{const [id,f]=FACTS[factAt];t.innerHTML=mk(esc(f)).replace(/(\d) (?=[a-z])/g,"$1\u00A0");b.dataset.b=id};
  for(const [e,v] of [["pointerenter",1],["pointerleave",0],["focus",1],["blur",0]])b.addEventListener(e,()=>{hold=!!v});
  put();tm=setInterval(()=>{if(hold||document.hidden)return;factAt=(factAt+1)%FACTS.length;if(calm())return put();b.classList.add("out");sw=setTimeout(()=>{put();b.classList.remove("out")},260)},FACT_MS);
