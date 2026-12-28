@@ -307,11 +307,12 @@ article{font-size:18px;line-height:1.95}article h2{margin-top:46px}article li{ma
 .lec .cover{border-radius:30px;overflow:hidden;background:var(--p-bg)}.cover svg{width:100%;height:auto;aspect-ratio:640/360}.cover .lb,.cover .ld,.cover .big{display:none}
 .lec h1{font-size:clamp(26px,7.6vw,40px);direction:ltr;text-align:right;margin:20px 4px 0}.lec .in{margin:8px 4px 0;color:var(--ink2)}
 .cut{list-style:none;margin:26px 0 30px;padding:0}.cut li{position:relative}
-.cut li::before{content:"";position:absolute;inset-inline-start:21px;top:0;bottom:0;width:4px;background:light-dark(#c22a33,#e06a6d)}.cut li:first-child::before{top:36px;border-radius:4px 4px 0 0}.cut li:last-child::before{bottom:calc(100% - 40px)}
-.cut li.dn::before{width:2.5px;inset-inline-start:22px;background:light-dark(#c9a08a,#8a6a5a)}
-.cut button{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;width:100%;padding:13px 0;min-height:74px;border-radius:18px}
-.nd{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 18px/1 var(--head);background:var(--card);color:var(--t);border:2.5px solid light-dark(#c22a33,#e06a6d);direction:ltr}
-.dn .nd{background:none;border:0}.dn .nd::before{content:"";position:absolute;inset-inline:1px;top:21px;height:4.5px;border-radius:3px;background:var(--pri)}.dn .nd::after{content:"";position:absolute;inset-inline-end:3px;top:15.5px;width:15px;height:15px;border-radius:50%;background:var(--pri)}
+.cut li+li::before{content:"";position:absolute;top:0;inset-inline:66px 0;height:1px;background:var(--line)}
+.cut button{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;width:100%;padding:16px 0;min-height:74px;border-radius:18px}
+/* the part to do next is the one bright square; finished parts are a tick */
+.nd{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;font:700 22px/1 var(--head);background:var(--s);color:var(--t);direction:ltr}
+.nx .nd{background:var(--t);color:light-dark(#fff,#10151f)}.dn .nd{background:none;color:var(--pri)}
+.nd svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .cut h3{font-size:18.5px;line-height:1.45}.cut small{display:block;font-size:14.5px;color:var(--ink2);line-height:1.6;margin-top:2px}
 .more{display:grid;margin-top:8px}.more button{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 8px;font-weight:600;color:var(--pri)}.more button+button{border-top:1px solid var(--line)}
 @media(min-width:700px){.trio{max-width:620px}.lr{padding:18px 22px}.lr .lens{width:88px;height:88px}.lr{grid-template-columns:88px minmax(0,1fr);gap:20px}.lr+.lr::before{inset-inline:130px 22px}}
