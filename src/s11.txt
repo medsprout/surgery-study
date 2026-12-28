@@ -1,6 +1,7 @@
 @ s11 | Abdominal Wall Incisions & Sutures | أين تفتح، وبأي خيط تغلق | op
 > 4 أجزاء: التخطيط للـ incision، ثم الـ abdominal incisions، ثم صفات الـ suture، ثم المواد والـ needles.
 # p1 | كيف تخطط للـ skin incision | 2-7
+~ Incisions along ==Langer's lines== leave better scars {3-5}
 ## 4 عوامل {3-5}
 | العامل | القاعدة
 | ==Skin tension lines== | موازية لـ ==Langer's lines== = scar أفضل
@@ -49,6 +50,7 @@ Q X2 7 ~ Planning an {abdominal} incision should consider all of the following, 
 - Cosmetic outcome // عامل
 = العوامل الأربعة: ==access, landmarks, pain control, cosmetic==.
 # p2 | Abdominal incisions | 8-21
+~ A midline incision cuts ==no muscle or nerve== {14}
 ## التصنيف {9-10}
 | المجموعة | الأنواع
 | ==Vertical== | Midline, paramedian
@@ -143,6 +145,7 @@ Q D2 15 ~ In a {paramedian} incision, the skin is cut:
 - Along the costal margin // Kocher
 = ==2–5 cm lateral== فوق الجزء الـ medial من الـ rectus.
 # p3 | صفات الـ suture | 22-31
+~ Biliary and urinary sutures should be ==absorbable== {28}
 ## 5 صفات {23-29}
 ==Physical structure, strength, tensile behaviour, absorbability, biological behaviour==.
 ## 1. Structure {24}
@@ -236,6 +239,7 @@ Q C2 29 ~ A synthetic suture in an {infected wound full of pus} breaks down earl
 - The needle was round-bodied // لا علاقة له
 = ==Pus, urine or faeces== تغير النتيجة.
 # p4 | الخيوط والـ needles | 30-47
+~ ==PDS== is fully absorbed in 180 days {32-33}
 ## شجرة الـ sutures {30}
 | | Braided | Monofilament
 | ==Absorbable== | ==Vicryl==, Vicryl rapide | ==Monocryl==, fast gut, chromic gut

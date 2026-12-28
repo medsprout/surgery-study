@@ -1,6 +1,7 @@
 @ s07 | Wounds, Healing & Tissue Repair | كيف يلتئم الجرح وكيف نعالجه | wound
 > 4 أجزاء: مراحل الـ healing، ثم الـ bone والـ nerve والـ tendon، ثم طرق الإغلاق والعلاج، ثم الـ specific wounds.
 # p1 | العوامل والـ phases الثلاث | 2-10
+~ As a wound matures, ==type I collagen== replaces type III {10}
 ## ما هو الـ wound healing؟ {2}
 محاولة الجسم إعادة ==integrity== الجزء المصاب.
 ## عوامل تؤثر في الـ healing {3-4}
@@ -102,6 +103,7 @@ Q M2 7 ~ Histamine, serotonin and prostaglandins released after wounding cause:
 - Mineralisation of osteoid // في الـ bone
 = ==Vasoactive amines== ← زيادة الـ vascular permeability.
 # p2 | Healing في الـ bone والـ nerve والـ tendon | 11-19
+~ Nerves regrow from the ==proximal end== {16-17}
 ## Bone {12-15}
 - الـ periosteum والـ endosteum يكوّنان ==callus== = immature bone من ==osteoid== يعدّنه ==hydroxyapatite==.
 - في الـ remodelling تعود الـ cortex والـ medullary cavity.
@@ -175,6 +177,7 @@ Q X2 15 ~ A {gap} at a fracture site may lead to all of the following, EXCEPT:
 - Secondary healing // هذا ما يحدث مع الـ gap
 = الـ ==primary healing== تحتاج إلى أطراف متلامسة ومثبتة.
 # p3 | أنواع الإغلاق وعلاج الـ acute wound | 20-31
+~ In debridement, spare ==nerves, vessels and tendons== {27-31}
 ## 3 طرق للـ healing {21}
 ^ Primary intention ; edges opposed ; ok ; ==minimal scar==.
 ^ Secondary intention ; left open ; bad ; granulation, contraction, epithelialisation ← ==poor scar==.
@@ -262,6 +265,7 @@ Q D2 28 ~ Why is a {tourniquet} useful when exploring a {hand} wound?
 - It replaces debridement // لا يعوض عنه
 = ==Facilitates visualisation== لأن المكان يصبح بلا دم.
 # p4 | Specific wounds: bites وdegloving وغيرها | 32-40
+~ Closed degloving is ==far worse than it looks== {38-40}
 ## Bites {33}
 - نوعان: ==puncture or avulsion==. الـ small animals شائعة عند الأطفال.
 - الـ ==human bites==: ==ear, tip of nose, lower lip==.

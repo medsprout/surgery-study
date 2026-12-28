@@ -1,6 +1,7 @@
 @ s06 | Early Management of Severe Trauma | أول ساعة مع مريض الـ trauma | trauma
 > 4 أجزاء: الـ external bleeding والـ airway، ثم الـ breathing والـ circulation، ثم الـ GCS والـ exposure، ثم الـ damage control surgery.
 # p1 | الترتيب cABCDE: الـ bleeding ثم الـ airway | 2-13
+~ In trauma, stop ==massive bleeding== before the airway {5}
 ## قبل الوصول {2-3}
 - التقييم يبدأ ==prehospital==: age, gender, ==mechanism of injury==, vital signs, GCS.
 - الـ trauma team يطبق مبادئ ==ATLS== لعلاج الـ life-threatening injuries في الـ ==primary survey==.
@@ -76,6 +77,7 @@ Q D2 2 ~ Early assessment of a severely injured patient should {begin}:
 - In the operating theatre // متأخر
 = التقييم يبدأ ==prehospital==.
 # p2 | Breathing والـ circulation والـ transfusion | 14-24
+~ Give ==TXA within 3 hours== of injury {21}
 ## B: Breathing {14}
 - كل المرضى: ==high-flow oxygen==.
 - 3 مشاكل قاتلة: ==tension pneumothorax, haemothorax, flail segment==.
@@ -184,6 +186,7 @@ Q D2 16 ~ Blood taken from a trauma patient in step {C} should be sent for cross
 - Tumour markers // لا علاقة لها
 = ==Venous lactate== يدل على الـ perfusion والـ resuscitation.
 # p3 | GCS والـ exposure والـ secondary survey | 25-29
+~ The lowest possible GCS is ==3==, not 0 {26}
 ## D: Disability {25}
 ثلاثة أشياء: ==GCS==، والـ ==pupils== (size and light reaction)، وهل ==يحرك الأطراف الأربعة==.
 ## الـ GCS {26}
@@ -254,6 +257,7 @@ Q D2 25 ~ Assessment of {disability} on admission includes GCS, limb movement an
 - Lumbar puncture // ليست في الـ primary survey
 = ==GCS + pupils + four limbs==.
 # p4 | Damage control surgery أم early total care؟ | 30-35
+~ Triad of death: ==acidosis, coagulopathy, hypothermia== {31}
 ## لماذا الـ damage control؟ {31}
 العمليات الطويلة بعد الـ trauma مباشرة = trauma إضافية ونتائج سيئة.
 ! Triad of death: ==acidosis, coagulopathy, hypothermia==.

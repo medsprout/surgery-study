@@ -1,6 +1,7 @@
 @ s05 | Intestinal Resection & Artificial Nutrition | ماذا يحدث بعد قص الـ bowel، وكيف نغذي المريض | metab
 > 4 أجزاء: وظيفة كل جزء من الـ bowel، ثم آثار الـ resection، ثم الـ enteral nutrition، ثم الـ TPN ومشاكله.
 # p1 | وظيفة الـ jejunum والـ ileum والـ colon | 3-7
+~ Up to ==50% of the small bowel== can be removed safely {3}
 ## كم نستطيع أن نزيل؟ {3}
 - حتى ==50%== من الـ small intestine بلا ضرر دائم.
 - إذا بقي ==أقل من 150 cm== ← ==short bowel syndrome==.
@@ -74,6 +75,7 @@ Q D2 5 ~ The adult small bowel receives about how much {endogenous secretion} ea
 - 100 mL // هذا ما يصل إلى نهاية الـ colon
 = ==5–6 L endogenous + 2–3 L exogenous==.
 # p2 | آثار الـ resection والـ short bowel syndrome | 8-11
+~ Losing ==ileum== is worse than losing jejunum {9}
 ## قارن بين الاثنين {9}
 ^ Proximal jejunum ; well tolerated ; ok ; لا تغير مهم، لأن الـ ileum والـ colon ==يتأقلمان==.
 ^ Ileum ; badly tolerated ; bad ; gastric motility أسرع، وtransit أسرع، وbile salts تصل إلى الـ colon ← ==diarrhoea==.
@@ -149,6 +151,7 @@ Q M2 9 ~ Which change in {motility} follows resection of the ileum?
 - Complete paralytic ileus // ليس نتيجة دائمة للـ resection
 = ==Enhancement of gastric motility + acceleration of transit==.
 # p3 | Enteral nutrition: الـ tubes والمشاكل | 13-29
+~ Tube feeding for 4–6 weeks: ==PEG== beats NGT {18-27}
 ## متى نبدأ الدعم الغذائي؟ {13}
 - المريض لم يأكل جيدًا ==5 days==، أو نتوقع ذلك.
 - قبل ذلك إذا كان لديه malnutrition.
@@ -251,6 +254,7 @@ Q D2 16 ~ Which of the following is an {immunonutrient} added to newer enteral f
 - Lactose // carbohydrate
 = ==Arginine and fish oils== immunonutrients. الـ glutamine والـ fibre لتغذية الـ intestine.
 # p4 | TPN: متى، من أين، وما مشاكله | 30-40
+~ After a central line: ==chest X-ray== before TPN {34-35}
 ## التعريف والـ indications {31}
 كل حاجات التغذية عن طريق الـ IV، ==بلا استعمال الـ GIT==. نستعمله إذا فشل الـ enteral أو كان مستحيلًا:
 - ==Massive small bowel resection==.

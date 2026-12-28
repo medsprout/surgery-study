@@ -1,6 +1,7 @@
 @ s10 | Skin & Subcutaneous Tissue | من الـ impetigo إلى الـ melanoma | skin
 > 5 أجزاء: وظائف الـ skin والـ benign lesions، ثم الالتهابات، ثم BCC، ثم SCC، ثم melanoma.
 # p1 | وظائف الـ skin والـ benign lesions | 3-12, 24-26
+~ A ==Mongolian spot== disappears before age 7 {26}
 ## وظائف الـ skin {3}
 - ==Barrier== ضد trauma, radiation, pathogens.
 - ==Temperature and water== homeostasis.
@@ -85,6 +86,7 @@ Q X1 3 ~ Functions of the {skin} include all of the following, EXCEPT:
 - Barrier to pathogens // وظيفة
 = الـ RBCs تُصنع في الـ ==bone marrow==.
 # p2 | الالتهابات والـ skin infections | 13-22
+~ A ==honey-coloured crust== points to impetigo {18-22}
 ## Hidradenitis suppurativa {13}
 - ==Axillae and groins==، لأن فيها ==apocrine glands==.
 - النساء ==4 مرات== أكثر. مرتبط بـ ==obesity and smoking==.
@@ -180,6 +182,7 @@ Q D2 15 ~ Pyoderma gangrenosum may be secondary to all these conditions. Which o
 - Leprosy // ليست association مذكورة
 = ==Inflammatory bowel disease==: Crohn's disease أو ulcerative colitis.
 # p3 | Basal cell carcinoma | 27-29
+~ ==90% of BCCs== appear on the face {27}
 ## ما هو؟ {27}
 - Slow-growing و==locally invasive==. من خلايا الـ ==basal epidermis and hair follicles==.
 - ==90%== على الـ face فوق خط من ==lobe of ear إلى corner of mouth==.
@@ -258,6 +261,7 @@ Q D2 27 ~ Most BCCs (95%) occur in which {age} group?
 - Above 90 years only // ليس المذكور
 = ==95% بين 40 و80 years==، والرجال أكثر.
 # p4 | Squamous cell carcinoma | 30-34
+~ Follow up SCC for ==5 years== {34}
 ## من يصاب؟ {30}
 - الثاني بعد الـ BCC، و==أقل منه 4 مرات==. كبار السن، والرجال مرتان أكثر.
 - ==Cumulative sun exposure==.
@@ -355,6 +359,7 @@ Q D2 30 ~ How common is SCC compared with BCC?
 - Hundred times less common // مبالغ فيه
 = ==SCC is four times less common than BCC==.
 # p5 | Malignant melanoma | 35-47
+~ Melanoma deeper than 1 mm needs a ==2 cm margin== {46}
 ## لماذا هو خطير؟ {35}
 - Cancer من الـ ==melanocytes==. أقل من ==5%== من الـ skin cancers، لكنه سبب أكثر من ==75%== من وفياتها.
 - قد يظهر في bowel mucosa, retina, leptomeninges.

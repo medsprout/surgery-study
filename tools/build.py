@@ -46,6 +46,12 @@ def parse(path):
             a = [x.strip() for x in r.split('|')]
             part = dict(id=a[0], title=a[1], sl=a[2].replace(' ', ''), body=[], quiz=[], cards=[]); lec['parts'].append(part)
             text_ok(w, a[1])
+        elif t == '~':  # one English fact for the capsule at the top of the home page
+            m = re.search(r' \{([\d, -]+)\}$', r)
+            if not m or not slides(m[1]) <= slides(part['sl']): err(w, 'fact without a slide of its own part')
+            if part.get('fact'): err(w, 'second fact')
+            part['fact'] = re.sub(r' \{[^}]*\}$', '', r); text_ok(w, part['fact'])
+            if re.search(f'[{AR}]', part['fact']) or len(part['fact'].replace('==', '')) > 56: err(w, 'a fact is English and at most 56 letters')
         elif t == 'Q':
             m = HEAD.match(s)
             if not m: err(w, 'bad question line'); continue
@@ -108,6 +114,9 @@ def parse(path):
 
 lecs = [parse(p) for p in sorted(SRC.glob('s*.txt'))]
 paper = parse(SRC / 'x1.txt')
+for l in lecs:
+    for p in l['parts']:
+        if not p.get('fact'): err(l['id'] + ' ' + p['id'], 'no fact')
 seen, longest, total, kinds, lv = {}, 0, 0, {}, {}
 def part_of(sid, sl):
     l = next(x for x in lecs if x['id'] == sid); need = slides(sl)

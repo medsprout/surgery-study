@@ -1,6 +1,7 @@
 @ s04 | Nutrition & Fluid Therapy | التغذية والسوائل | metab
 > 3 أجزاء: كيف نكتشف الـ malnutrition، ثم الـ IV fluids، ثم كم يحتاج المريض من energy and nitrogen.
 # p1 | Malnutrition والـ starvation والتقييم | 3-10
+~ Losing ==over 10% weight== in 6 months: poor outcome {7-8}
 ## الـ malnutrition شائعة {3}
 - ==30%== من مرضى الـ GIT الجراحيين، وتصل إلى ==60%== مع البقاء الطويل في المستشفى.
 - كثيرًا ما ==لا يُنتبه لها==، وتزيد الـ complications والـ mortality.
@@ -95,6 +96,7 @@ Q M2 6 ~ Which test may show the effect of malnutrition on {immune function}?
 - Early morning urine specific gravity // للـ hydration
 = ==Lymphocyte count== و==delayed hypersensitivity skin test== يضطربان في الـ malnutrition.
 # p2 | IV fluids | 11-15
+~ ==Hartmann's== contains lactate, normal saline does not {12}
 ## تركيب السوائل (mmol/L) {12}
 | السائل | Na | K | Ca | Cl | أخرى
 | ==Hartmann's== | 131 | 5 | 2 | 111 | ==Lactate 29==
@@ -170,6 +172,7 @@ Q X2 14 ~ Assessment before prescribing IV fluids includes all of the following,
 - Urine output // جزء من التقييم
 = الـ ==skin test== لتقييم الـ immunity في الـ malnutrition.
 # p3 | Requirements والمتابعة | 16-27
+~ A stable patient needs ==20–30 kcal/kg/day== {21-25}
 ## الفكرة {17-19}
 - نزن المريض أولًا، ثم نحسب الـ energy والـ protein.
 - ==Overfeeding== هو أشيع سبب للـ complications، سواء enteral أو parenteral.

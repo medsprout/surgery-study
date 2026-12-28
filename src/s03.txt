@@ -1,6 +1,7 @@
 @ s03 | Key Catabolic Elements of the Flow Phase | ماذا يفقد الجسم بعد الإصابة | metab
 > 4 أجزاء: الـ muscle wasting، ثم الـ liver والـ insulin resistance، ثم تركيب الجسم، ثم العوامل التي نستطيع منعها.
 # p1 | Hypermetabolism وفقدان الـ skeletal muscle | 2-8
+~ In catabolism, ==cardiac muscle== is mostly spared {6-7}
 ## الفكرة {2-3}
 الجسم يأخذ الـ protein من الـ peripheral tissues ويرسله إلى الأهم: ==liver, immune system and wounds==. الـ amino acids المنقولة أهمها ==glutamine and alanine==.
 ## Hypermetabolism {4}
@@ -70,6 +71,7 @@ Q M2 3 ~ Which amino acids are mainly {released from peripheral tissues} to supp
 - Leucine and valine // لم تُذكرا في الرسم
 = الرسم في السلايد 3: ==Gln and Ala== من الـ muscle إلى الـ liver والـ immune system والـ wound.
 # p2 | الـ liver والـ insulin resistance | 9-15
+~ Insulin resistance can last ==2 weeks== after surgery {13-15}
 ## الـ muscle مقابل الـ liver {9}
 معًا يمثلان أكثر من ==50%== من الـ daily protein turnover.
 ^ Skeletal muscle ; large mass ; n ; turnover بطيء: ==1–2% per day==.
@@ -150,6 +152,7 @@ Q M3 14 ~ Which mechanism has been suggested for {insulin resistance} after inju
 - Antibodies against insulin // لم تُذكر
 = آليتان: ==cytokines==، وضعف استجابة ==glucose transporter proteins==.
 # p3 | تركيب الجسم وفقدان الـ nitrogen | 16-19
+~ 1 g of urinary nitrogen = ==36 g of lean tissue== {19}
 ## رجل وزنه 70 kg {18}
 | المكوّن | الكمية
 | ==Fat== | ==13 kg==
@@ -207,6 +210,7 @@ Q D2 19 ~ In a normal adult on an ordinary diet, the approximate daily excretion
 - 100 g // هذا مقدار الـ protein أو الـ glucose
 = 70–100 g protein ← ==14 g N/day== كـ urea and ammonia.
 # p4 | عوامل نستطيع منعها | 20-30
+~ The brain needs ==100 g of glucose== a day {27-28}
 ## 5 عوامل تزيد الاستجابة {21}
 ==Volume loss, hypothermia, tissue oedema, starvation, immobility==.
 ## 1. Volume loss {22-24}

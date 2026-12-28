@@ -287,3 +287,12 @@ a.btn{text-decoration:none}a{color:var(--pri)}
 @media(min-width:700px){.top{padding-top:16px;justify-content:flex-end;gap:10px}.quick{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.quick .next.mock{height:100%}.pair{gap:12px}.find{max-width:none}.hero .stage{-webkit-mask-image:none;mask-image:none}.fc{min-height:340px}.fc p{font-size:24px}.opts.many{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1100px){.hero .stage{-webkit-mask-image:none;mask-image:none}}
 @media print{.nav,.acts,.fig .steps,.toc,.qn{display:none!important}.sheet{padding:0}}
+
+/* the fact capsule: frosted glass between the two round buttons, over the drawing */
+.top{gap:8px;align-items:flex-start}.top .ib{flex:none}
+.fact{flex:1;min-width:0;min-height:44px;display:grid;place-items:center;padding:3px 14px;border-radius:24px;color:#fff;font-size:14px;line-height:1.28;font-weight:500;text-align:center;
+ background:linear-gradient(#ffffff38,#ffffff12),#0b2f27a8;border:1px solid #ffffff47;box-shadow:inset 0 1px 0 #ffffff4d,0 6px 18px #0000002e;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
+.fact span{text-wrap:balance;transition:opacity .25s}.fact.out span{opacity:0}.fact mark{background:none;padding:0;color:#ffe3a3;font-weight:700}
+@media(min-width:700px){.top{gap:10px}.fact{order:-1;flex:0 1 auto;max-width:calc(50% - 118px);padding-inline:18px}}
+@media(min-width:1000px){.fact{font-size:15px}}
+@media(max-width:345px){.fact{font-size:13px;padding-inline:10px}}

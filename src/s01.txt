@@ -1,6 +1,7 @@
 @ s01 | Introduction to Surgery | تعريف الجراحة وأنواعها ورعاية المريض | op
 > 3 أجزاء: تعريف الـ surgery وتصنيفها، ثم تجهيز المريض والفريق قبل العملية، ثم ما يحدث أثناء العملية وبعدها.
 # p1 | Definition وأنواع الـ surgery | 2-12
+~ The oldest known operation: ==burr holes== {6}
 ## ما هي الـ surgery؟ {2}
 فرع من الطب يعتمد على ==physical manipulation== لجزء من الجسم، والهدف واحد من ثلاثة: ==diagnose, prevent or cure==.
 ## 3 عقبات قديمة {4}
@@ -73,6 +74,7 @@ Q D2 10 ~ "Minor, medium, major and {super-major}" is a classification of surger
 - Type of anaesthesia // هذا: general, spinal, regional, local
 = هذه درجات الـ ==risk (magnitude, extent)==.
 # p2 | Pre-operative care: المريض والفريق | 13-19
+~ Scrub for at least ==4 minutes== before surgery {16}
 ## 3 مراحل للرعاية {13}
 ==Pre-operative== ← ==per-operative== ← ==post-operative==.
 ## تجهيز المريض {14-15}
@@ -145,6 +147,7 @@ Q X2 14 ~ Pre-operative care of the patient includes all of the following, EXCEP
 - Preparing blood if significant loss is expected // خطوة pre-operative
 = الـ ==post-anaesthesia care unit== بعد انتهاء العملية، أي post-operative.
 # p3 | أثناء العملية وبعدها: الـ procedures | 20-32
+~ ==Debridement== removes dead tissue from a wound {21-23}
 ## خطوات العملية {20}
 - ==Incision== للوصول إلى المكان.
 - الـ blood vessels: ==clamped or cauterized== لمنع الـ bleeding.

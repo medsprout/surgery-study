@@ -1,6 +1,7 @@
 @ s09 | Cysts, Ulcers & Sinuses | كيف تفحص swelling أو ulcer أو sinus | skin
 > 4 أجزاء: أنواع الـ cysts، ثم علاماتها ومشاكلها، ثم فحص الـ ulcer، ثم الـ sinus والـ fistula.
 # p1 | True cyst أم false cyst؟ والتصنيف | 2-11
+~ A true cyst has a ==lining==, a false cyst has none {3-4}
 ## التعريف {3-4}
 ^ True cyst ; has lining ; ok ; مبطن بـ ==epithelium or endothelium==. مثل epidermoid, dermoid, branchial.
 ^ False cyst ; no lining ; bad ; سائل بلا بطانة. مثل ==pancreatic pseudocyst==، و==tuberculous peritonitis==، وtumour degeneration.
@@ -80,6 +81,7 @@ Q X2 3 ~ All of the following are {true} cysts, EXCEPT:
 - Thyroglossal cyst in the midline of the neck // له epithelial lining
 = السائل محاط بـ ==coils of intestine==، بلا lining = false.
 # p2 | علامات الـ cyst ومشاكله | 12-16
+~ Sudden pain in a cyst: ==bleed, torsion or infection== {12-16}
 ## العلامات {12-13}
 - ==Smooth and spherical==.
 - ==Fluctuation== تعتمد على الضغط. الـ ==tense cyst== يشبه الـ solid tumour.
@@ -150,6 +152,7 @@ Q D2 16 ~ {Calcification} of a cyst usually follows:
 - A high-calcium diet // ليس السبب
 = ==Follows haemorrhage or infection==.
 # p3 | فحص الـ ulcer خطوة بخطوة | 17-27
+~ An ulcer with an ==undermined edge== suggests TB {23}
 ## التعريف والأنواع {17-21}
 ==Break in the continuity of an epithelial surface==.
 - ==Non-specific==: infection, physical or chemical agents, irritation, varicose veins.
@@ -271,6 +274,7 @@ Q D2 25 ~ In a patient with leg ulcers, which {blood disease} should be looked f
 - Thrombocytosis // لم تُذكر
 = General examination: cardiac failure, ==anaemia (mainly sickle-cell)==, DM.
 # p4 | Sinus أم fistula؟ | 28-39
+~ A sinus has ==one opening==, a fistula has two {29, 37}
 ## الفرق {29, 37}
 %fig sinus
 ^ Sinus ; blind-ending ; warn ; فتحة ==واحدة== على epithelial surface، وغالبًا تنتهي في abscess. مبطن بـ ==granulation tissue==.
