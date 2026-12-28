@@ -4,7 +4,7 @@ Interactive surgery revision site for third-year medical students (Al-Ameed Univ
 
 - 11 lectures in 43 short parts, 14 draggable drawings, 2 calculators
 - 420 questions in the lessons plus Paper 1 (60 questions, also as a PDF)
-- Mock exam in the college format: 50 SBA + 10 matching in 2 hours
+- Mock exam in the college format: 50 SBA + 10 matching, with answers after each question or a timed Exam Mode (2 hours)
 - Mistake log, saved questions, number cards, search, light and dark mode, works offline
 
 No framework and no server. Progress is stored in the browser only (`localStorage`, keys `surgStudy.*`).

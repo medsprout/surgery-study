@@ -57,7 +57,8 @@ function mountFig(el,id,at=0,free){
   const over=slide.x[0];if(over)slide.to([0],[vx*.3]);go(t,over?null:V[i].map((q,k)=>(V[i+1][k]-q)*clamp(vf,-14,14)))};
  st.addEventListener("pointerup",up);st.addEventListener("pointercancel",up);
  let ro;if(th){ro=new ResizeObserver(()=>{measure();on(sp.x)});ro.observe(el)}
- return {stop(){sp.stop();slide.stop();ro&&ro.disconnect()},go,get cur(){return cur}}}
+ const mix=f=>{const i=Math.min(n-2,f|0);return V[i].map((a,k)=>lerp(a,V[i+1][k],f-i))};
+ return {at(f){sp.set(mix(f))},to(f){sp.to(mix(f))},stop(){sp.stop();slide.stop();ro&&ro.disconnect()},go,get cur(){return cur}}}
 /* ---------- text ---------- */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const LU="(?:&[#a-z0-9]+;|[A-Za-z0-9\u00B2\u00B3\u00B5\u00B9\u00C0-\u024F\u0370-\u03FF\u2070-\u209F])";
@@ -136,25 +137,24 @@ const nav=(back,title,side="",rp="")=>`<div class="nav"><div class="wrap"><butto
 const lens=(id,cls="")=>`<div class="lens ${cls}" aria-hidden="true">${still(...LENS[id])}</div>`;
 const numOf=(lab,cls="")=>`<span class="no${lab.length>2?" s":""}${cls}">${lab}</span>`;
 function lecRow(id){const l=lec(id),dn=l.parts.filter(p=>isDone([l,p])).length;
- return `<button class="cell" data-b="${id}">${numOf(noOf(id))}<span><h3 class="ltr">${esc(l.title)}</h3><small>${inl(l.ar)}</small><small>${dn?`أنهيت ${dn} من ${l.parts.length}`:cnt(l.parts.length,PARTS)}</small>${segs(l)}</span>${FWD}</button>`}
+ return `<button class="lr" data-b="${id}">${lens(id)}<span><h3 class="ltr">${noOf(id)}. ${esc(l.title)}</h3><small>${inl(l.ar)}</small>${segs(l)}</span><span class="sr">${dn?`أنهيت ${dn} من ${l.parts.length}`:cnt(l.parts.length,PARTS)}</span></button>`}
 const TOTAL=LECS.reduce((n,l)=>n+l.mm.length+l.parts.reduce((k,p)=>k+p.quiz.length,0),0)+PAPER1.q.length+PAPER1.m.length;
 const DAYS=["يوم واحد","يومان","أيام","يومًا","يوم"];
 function home(){
  const d=examDays(),done=ALL.filter(isDone).length,left=ALL.length-done,nx=nextUp(),wk=weak().length,sv=savedQ().length,ex=S["exam-60"],kn=Object.values(CD).filter(x=>x>1).length;
  const day=d===0?`<div><b>اليوم</b><span>الامتحان</span></div>`:d>0?`<div><b>${d===2?"يومان":d}</b><span>${d===2?"":d%100>=3&&d%100<=10?"أيام ":d%100>10?"يومًا ":"يوم "}حتى الامتحان</span></div>`:"";
- const pace=left?(d>0&&left/d<=25?`بقي ${cnt(left,PARTS)}، أي ${cnt(Math.ceil(left/d),PARTS)} في اليوم.`:done?`بقي ${cnt(left,PARTS)}.`:`${cnt(LECS.length,["محاضرة واحدة","محاضرتان","محاضرات","محاضرة","محاضرة"])}، و${cnt(TOTAL,QN)}، و${cnt(Object.keys(FIG).length,["رسم تفاعلي","رسمان تفاعليان","رسوم تفاعلية","رسمًا تفاعليًا","رسم تفاعلي"])}.`):"أنهيت كل الأجزاء. ارجع إلى الأجزاء التي درجتها أقل من 80%.";
+ const pace=left?(d>0&&left/d<=25?`بقي ${cnt(left,PARTS)}، أي ${cnt(Math.ceil(left/d),PARTS)} في اليوم.`:done?`بقي ${cnt(left,PARTS)}.`:""):"";
  const topic=([k,name,ids])=>{const ls=ids.map(lec),t=ls.reduce((n,l)=>n+l.parts.length,0),c=ls.reduce((n,l)=>n+l.parts.filter(p=>isDone([l,p])).length,0);
-  return `<section class="topic k-${k}">${lens({op:"s11",metab:"s05",trauma:"s06",wound:"s07",skin:"s10"}[k])}<header><h2>${inlH(name)}</h2><p>${cnt(ids.length,["محاضرة واحدة","محاضرتان","محاضرات","محاضرة","محاضرة"])}<span class="xd">${c?`أنهيت ${c} من ${t}`:cnt(t,PARTS)}</span></p></header><div class="rows">${ids.map(lecRow).join("")}</div></section>`};
+  return `<section class="grp k-${k}"><h2>${inlH(name)}</h2><div class="lrs">${ids.map(lecRow).join("")}</div></section>`};
  const col=i=>`<div class="tc">${SECS.filter((_,j)=>COLS[j]===i).map(topic).join("")}</div>`,wide=innerWidth>=700;
- app.innerHTML=`<div class="hero"><div class="top"><button class="ib" data-b="search" aria-label="ابحث في الشرح">${FIND}</button><button class="ib" data-th aria-label="تبديل الوضع الفاتح والداكن">${SUN}</button></div><div class="in"><div class="stage" data-hero><svg viewBox="${FVB}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Wound closure with interrupted sutures"><g></g><g></g></svg></div><div class="tx"><h1>شرح الجراحة</h1><p class="hint">${HAND}اسحب الإبرة وأغلق الجرح</p><div class="nums">${day}<div><b>${done}</b><span>المنجز من ${cnt(ALL.length,PARTS)}</span></div></div><p>${pace}</p><label class="dt">${CAL}<span>${S._exam?"غيّر موعد الامتحان":"حدّد موعد الامتحان"}</span><input type="date" data-date value="${S._exam||""}" aria-label="موعد الامتحان"></label></div></div></div>
- <main class="wrap wide">${nx?`<button class="next k-${secOf(nx[0].id)[0]}" data-b="${nx[0].id}/${nx[1].id}">${lens(nx[0].id)}<span><small class="k">${done||S._last?"تابع من هنا":"ابدأ من هنا"}</small><h2>${inlH(nx[1].title)}</h2><small><span class="lt">${esc(nx[0].title)}</span></small></span><span class="dot">${FWD}</span></button>`:`<p class="all">أنهيت كل الأجزاء، أحسنت.</p>`}
- <div class="quick"><button class="next mock k-trauma" data-b="exam"><span class="dot">${TICK}</span><span><h2>الامتحان التجريبي</h2><small>${inl("50 SBA + 10 matching في ساعتين، مثل امتحان الكلية")}</small>${ex&&ex.n?`<small class="k">أفضل درجة <span class="lt">${ex.best}/${ex.n}</span></small>`:""}${wk?`<small class="k">سجل أخطائك: ${cnt(wk,QN)}</small>`:""}</span>${FWD}</button>
- <div class="pair"><button class="sq k-metab" data-b="cards">${HASH}<h2>أرقام مهمة</h2><small>${kn?`حفظت ${kn} من ${CARDS.length}`:`${CARDS.length} بطاقة للحفظ`}</small></button><button class="sq k-op" data-b="saved">${STAR}<h2>أسئلة محفوظة</h2><small>${sv?cnt(sv,QN):"احفظ السؤال لتعود إليه"}</small></button></div></div>
+ app.innerHTML=`<div class="hero"><div class="top"><button class="ib" data-b="search" aria-label="ابحث في الشرح">${FIND}</button><button class="ib" data-th aria-label="تبديل الوضع الفاتح والداكن">${SUN}</button></div><div class="in"><div class="stage" data-hero><svg viewBox="${FVB}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Wound closure with interrupted sutures"><g></g><g></g></svg></div><div class="tx"><h1>شرح الجراحة</h1><p class="lead">${left?"كل جزء تنهيه يغلق الجرح أكثر.":"أغلقت الجرح كله، أحسنت."}</p><div class="nums">${day}<div><b>${done}</b><span>المنجز من ${cnt(ALL.length,PARTS)}</span></div></div>${pace?`<p>${pace}</p>`:""}<label class="dt">${CAL}<span>${S._exam?"غيّر موعد الامتحان":"حدّد موعد الامتحان"}</span><input type="date" data-date value="${S._exam||""}" aria-label="موعد الامتحان"></label></div></div></div>
+ <main class="wrap wide">${nx?`<button class="next k-${secOf(nx[0].id)[0]}" data-b="${nx[0].id}/${nx[1].id}">${lens(nx[0].id)}<span><small class="k">${done||S._last?"تابع من هنا":"ابدأ من هنا"}</small><h2>${inlH(nx[1].title)}</h2><small><span class="lt">${esc(nx[0].title)}</span></small></span><span class="dot">${FWD}</span></button>`:`<p class="all">ارجع إلى الأجزاء التي درجتها أقل من 80%.</p>`}
+ <div class="trio"><button data-b="exam">${TICK}<b>الامتحان</b><small>${ex&&ex.n?`أفضل درجة <span class="lt">${ex.best}/${ex.n}</span>`:"60 سؤالًا"}</small></button><button data-b="cards">${HASH}<b>البطاقات</b><small>${kn?`حفظت ${kn} من ${CARDS.length}`:`${CARDS.length} رقم للحفظ`}</small></button><button data-b="saved">${STAR}<b>المحفوظة</b><small>${sv?cnt(sv,QN):"لا شيء بعد"}</small></button></div>
  <div class="topics">${wide?col(0)+col(1):SECS.map(topic).join("")}</div>
  <p class="note">${inlS("النص ==المظلل== نقطة مهمة، وصندوق High yield يجمع أهم نقاط الجزء. رقم السلايد مكتوب بجانب كل عنوان وكل سؤال، لتعود إلى المحاضرة نفسها. إذا اختلف رقم بين محاضرتين، فقد كُتب كلاهما. يُحفظ تقدمك على هذا الجهاز فقط.")}</p>
  <footer>${cnt(TOTAL,QN)} من محاضرات <span class="lt">Surgery</span>، جامعة العميد، المرحلة الثالثة</footer></main>`;
  livePaint();
- figs.push(mountFig(app.querySelector("[data-hero]"),"stitch",2));
+ {const f=mountFig(app.querySelector("[data-hero]"),"stitch",0),w=done/ALL.length*5,w0=clamp(S._w??w,0,w);figs.push(f);f.at(w0);if(w>w0)setTimeout(()=>f.to(w),450);if(S._w!==w){S._w=w;put(KEY,S)}}
  app.querySelector("[data-date]").addEventListener("change",e=>{S._exam=e.target.value;put(KEY,S);const y=scrollY;show();scrollTo({top:y,behavior:"instant"})});
 }
 const hasFig=p=>p.body.some(x=>x&&x.fig),hasTool=p=>p.body.some(x=>x&&x.tool);
@@ -163,10 +163,11 @@ const partTags=(l,p)=>{const r=rec(l.id,p.id),t=p.quiz.length,sv=saved(l.id,p.id
 const XN=20;
 function lecView(l){
  const k=secOf(l.id)[0],all=l.parts.reduce((n,p)=>n+p.quiz.length,0)+l.mm.length,a=rec(l.id,"all"),sv=saved(l.id,null),x=saved(l.id,"x"),xr=rec(l.id,"x"),nc=l.parts.reduce((n,p)=>n+p.cards.length,0);
- app.innerHTML=`${nav("",`المحاضرة <span class="lt">${noOf(l.id)}</span>`)}<main class="wrap two-col k-${k}"><div class="lh stick">${lens(l.id)}<p class="k">${inl(secOf(l.id)[1])}</p><h1>${esc(l.title)}</h1><p class="in">${inl(l.intro||"")}</p><div class="tags"><span class="tg">${cnt(l.parts.length,PARTS)}</span><span class="tg">${cnt(all,QN)}</span></div></div>
- <div class="main"><h2 class="gh">الأجزاء</h2><div class="rows">${l.parts.map((p,i)=>`<button class="cell" data-b="${l.id}/${p.id}">${numOf(i+1+"",isDone([l,p])?" ok":"")}<span><h3>${inlH(p.title)}</h3>${partTags(l,p)}</span>${FWD}</button>`).join("")}</div>
- <h2 class="gh">امتحان المحاضرة</h2><p class="in">${inlS(`${cnt(XN,QN)} مختلفة في كل مرة: 15 SBA ثم 5 matching. الأسئلة التي لم تجب عنها تأتي أولًا.`)}</p>${modeSw("ml",0)}
- <div class="acts"><button class="btn" data-b="${l.id}/x/quiz">${x?`تابع الامتحان القصير · السؤال ${x.i+1} من ${x.items.length}`:`امتحان قصير · ${cnt(XN,QN)}`}</button>${x?`<button class="btn sec2" data-new="${l.id}/x">امتحان جديد</button>`:""}${xr.best!=null&&xr.n?`<p class="note mxn">أفضل درجة في الامتحان القصير: <span class="lt">${xr.best}/${xr.n}</span></p>`:""}<button class="btn sec2" data-b="${l.id}/all/quiz">${sv?`تابع الامتحان الشامل · السؤال ${sv.i+1} من ${sv.items.length}`:`كل أسئلة المحاضرة · ${cnt(all,QN)}`}</button>${sv?`<button class="btn sec2" data-new="${l.id}/all">ابدأ من جديد</button>`:""}${a.best!=null?`<p class="note mxn">أفضل درجة في كل الأسئلة: <span class="lt">${a.best}/${a.n||all}</span></p>`:""}${nc?`<button class="btn sec2" data-b="cards/${l.id}">أرقام المحاضرة · ${cnt(nc,["بطاقة واحدة","بطاقتان","بطاقات","بطاقة","بطاقة"])}</button>`:""}</div></div></main>`;
+ app.innerHTML=`${nav("",`المحاضرة <span class="lt">${noOf(l.id)}</span>`)}<main class="wrap two-col lec k-${k}"><div class="stick"><div class="cover">${still(LENS[l.id][0],LENS[l.id][1],FVB)}</div><h1>${esc(l.title)}</h1><p class="in">${inl(l.intro||"")}</p></div>
+ <div class="main"><ol class="cut">${l.parts.map((p,i)=>{const b=rec(l.id,p.id).best,dn=b!=null,q=saved(l.id,p.id);return `<li class="${dn?"dn":""}"><button data-b="${l.id}/${p.id}"><i class="nd">${dn?"":i+1}</i><span><h3>${inlH(p.title)}</h3><small>${dn?`أفضل درجة <span class="lt">${Math.min(b,p.quiz.length)}/${p.quiz.length}</span>`:q?`وصلت إلى السؤال ${q.i+1}`:cnt(p.quiz.length,QN)}${hasFig(p)?" · رسم تفاعلي":""}${hasTool(p)?" · حاسبة":""}</small></span></button></li>`}).join("")}</ol>
+ <button class="btn" data-b="${l.id}/x/quiz">${x?`تابع امتحان المحاضرة · السؤال ${x.i+1} من ${x.items.length}`:`امتحان المحاضرة · ${cnt(XN,QN)}`}</button>
+ <div class="more"><button data-b="${l.id}/all/quiz">${sv?`تابع كل الأسئلة · ${sv.i+1} من ${sv.items.length}`:`كل الأسئلة · ${all}`}${FWD}</button>${nc?`<button data-b="cards/${l.id}">أرقام المحاضرة · ${nc}${FWD}</button>`:""}${x?`<button data-new="${l.id}/x">امتحان جديد${FWD}</button>`:""}${sv?`<button data-new="${l.id}/all">كل الأسئلة من البداية${FWD}</button>`:""}</div>
+ ${xr.best!=null&&xr.n?`<p class="note mxn">أفضل درجة في امتحان المحاضرة: <span class="lt">${xr.best}/${xr.n}</span></p>`:""}</div></main>`;
 }
 function setHide(){const m=app.querySelector("main"),b=app.querySelector("[data-h]");m.classList.toggle("hide",hideMarks);b.setAttribute("aria-pressed",hideMarks);b.textContent=hideMarks?"إظهار المهم":"اختبر نفسك";
  m.querySelectorAll("article mark").forEach(x=>{x.classList.remove("on");if(hideMarks){x.tabIndex=0;x.setAttribute("role","button");x.setAttribute("aria-label","نص مخفي، اضغط ليظهر")}else["tabindex","role","aria-label"].forEach(a=>x.removeAttribute(a))})}
@@ -234,7 +235,7 @@ function drawMini(miss,seen=[]){const no=new Set(seen.concat(miss).map(it=>key(i
  return out}
 const paperItems=()=>[...PAPER1.q.map((_,i)=>["q",i,0,"paper"]),...PAPER1.m.map((_,i)=>["m",i,0,"paper"])];
 /* correction time: ml for a lecture, me for the mock exam; 1 = corrected at the end. _t: use the clock */
-const modeOf=l=>l==="exam"?(S._me??1):(S._ml??0);
+const modeOf=l=>l==="exam"?(S._me??0):0;
 function make(l,p,items,m,sub){Q={l,p,sub:!!sub,i:0,picks:[],done:false,m:m?1:0,used:0,lim:l==="exam"&&m&&MIN[p]&&(S._t??1)?MIN[p]*6e4:0,items:deal(items)};keep()}
 function newQuiz(l,p){
  if(l==="exam"){if(p==="mini")return weak().length&&make(l,p,mix(drawMini(weak())),0);if(p==="saved")return savedQ().length&&make(l,p,mix(savedQ()),0);if(p==="paper")return make(l,p,paperItems(),modeOf(l));return make(l,p,mix(drawExam(+p)),modeOf(l))}
@@ -327,7 +328,7 @@ function examView(){
  const w=weak(),wt=new Map();w.forEach(it=>{const L=home2(it)[0];wt.set(L.id,(wt.get(L.id)||0)+1)});const mx=Math.max(1,...wt.values()),sm=saved("exam","mini");
  const row=(id,lab,t,d)=>{const sv=saved("exam",id);return `<button class="cell" data-b="exam/${id}/quiz">${numOf(lab)}<span><h3>${t}</h3><small>${inl(d)}</small><span class="tags">${sv?`<span class="tg mid">تابع من السؤال ${sv.i+1}${sv.lim?` · بقي <span class="lt">${clock(sv.lim-sv.used)}</span>`:""}</span>`:""}${bestTag(S["exam-"+id])}</span></span>${FWD}</button>${sv?`<button class="btn sec2" data-new="exam/${id}">${id==="paper"?"ابدأ من جديد":"امتحان جديد"}</button>`:""}`};
  app.innerHTML=`${nav("","الامتحان التجريبي")}<main class="wrap k-trauma"><div class="ph"><h1>الامتحان التجريبي</h1><p class="in">${inlS("بنظام امتحان الكلية: 50 SBA ثم 10 matching في مجموعتين، خلال ساعتين. لم تنشر الكلية توزيع الأسئلة على المحاضرات، لذلك وُزعت بالتساوي على 11 محاضرة. كل امتحان جديد مختلف، وتأتي الأسئلة التي لم تجب عنها أولًا.")}</p></div>
- ${modeSw("me",1)}${sw2("المؤقت في Exam Mode","t",1,"بلا مؤقت","مع مؤقت","tm")}
+ ${modeSw("me",0)}${sw2("المؤقت في Exam Mode","t",1,"بلا مؤقت","مع مؤقت","tm")}
  <div class="rows">${row("60","60","امتحان كامل","50 SBA + 10 matching · ساعتان")}${row("30","30","نصف امتحان","25 SBA + 5 matching · ساعة واحدة")}${row("paper","P1",'<span class="lt">Paper 1</span>',"60 سؤالًا ثابتًا، وهي نفسها في ملف الـ PDF · ساعتان")}</div>
  <a class="btn sec2" href="${PDF}" download>${DOWN}<span style="margin-inline-start:8px">${inl("تنزيل Paper 1 بصيغة PDF")}</span></a>
  <h2 class="gh">نقاط ضعفك</h2>${w.length?`<p class="in">لديك ${cnt(w.length,QN)} في سجل الأخطاء. يخرج السؤال من السجل بعد إجابتين صحيحتين متتاليتين.</p>
@@ -433,7 +434,7 @@ const lvCall=(m,k)=>fetch(LAPI+"/"+m+"/"+LNS+"/"+k,{cache:"no-store",credentials
 /* the owner's devices are never counted, also after #v-off, which only hides the numbers */
 const mine=()=>own||ls(OWN)!=null||ls(OWN0)!=null;
 const dayKey=()=>"day-"+new Date(Date.now()+108e5).toISOString().slice(0,10); /* Baghdad date */
-function livePaint(){let e=app.querySelector("[data-live]");const b=app.querySelector(".next.mock");if(!(own||lvOff)||!b){e&&e.remove();return}
+function livePaint(){let e=app.querySelector("[data-live]");const b=app.querySelector(".trio button");if(!(own||lvOff)||!b){e&&e.remove();return}
  if(!e){e=document.createElement("section");e.className="live";e.dataset.live="";b.parentNode.after(e)}
  if(!own){e.innerHTML="<p>هذا الجهاز لا يُحسب، والأرقام مخفية فيه.</p>";return}
  const n=x=>`<b class="lt">${x==null?"…":x.toLocaleString("en")}</b>`;
