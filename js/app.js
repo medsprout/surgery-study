@@ -6,7 +6,7 @@ const COLS=[0,1,0,1,0];
 /* the drawing, step and window shown in the round picture of each lecture */
 const LENS={s01:["stitch",2,"150 70 250 250"],s02:["ebb",2,"190 20 250 250"],s03:["fuel",0,"190 70 250 250"],s04:["feed",1,"195 30 250 250"],s05:["bowel",0,"190 100 270 270"],s06:["trauma",3,"20 70 240 240"],s07:["heal",1,"200 60 230 230"],s08:["comp",0,"56 10 360 360"],s09:["sinus",0,"195 45 250 250"],s10:["mela",2,"175 60 250 250"],s11:["incis",0,"150 30 330 330"]};
 const FULL=60,HALF=30,MIN={60:120,30:60,paper:120};
-const KEY="surgStudy.v1",QKEY="surgStudy.quiz.v1",LKEY="surgStudy.log.v1",FKEY="surgStudy.saved.v1",CKEY="surgStudy.cards.v1";
+const KEY="surgStudy.v1",QKEY="surgStudy.quiz.v1",LKEY="surgStudy.log.v1",FKEY="surgStudy.saved.v1",CKEY="surgStudy.cards.v1",HKEY="surgStudy.facts.v1";
 const load=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return {}}};
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let S=load(KEY),QS=load(QKEY),LOG=load(LKEY),FL=load(FKEY),CD=load(CKEY);
@@ -140,11 +140,17 @@ function lecRow(id){const l=lec(id),dn=l.parts.filter(p=>isDone([l,p])).length;
 const TOTAL=LECS.reduce((n,l)=>n+l.mm.length+l.parts.reduce((k,p)=>k+p.quiz.length,0),0)+PAPER1.q.length+PAPER1.m.length;
 const DAYS=["يوم واحد","يومان","أيام","يومًا","يوم"];
 /* the capsule at the top of the home page: the facts of every part, in a new order each visit */
-let FACTS,factAt=0;const FACT_MS=7000,factH=f=>mk(esc(f)).replace(/(\d) (?=[a-z])/g,"$1\u00A0");
-function mountFact(b){const t=b.firstElementChild;let tm=0,sw=0,hold=false;FACTS=FACTS||shuffle(ALL.flatMap(([l,p])=>p.facts.map(f=>[l.id+"/"+p.id,f])));
- const put=()=>{const [id,f]=FACTS[factAt];t.innerHTML=factH(f);b.dataset.b=id};
- for(const [e,v] of [["pointerenter",1],["pointerleave",0],["focus",1],["blur",0]])b.addEventListener(e,()=>{hold=!!v});
- put();tm=setInterval(()=>{if(hold||document.hidden)return;factAt=(factAt+1)%FACTS.length;if(calm())return put();b.classList.add("out");sw=setTimeout(()=>{put();b.classList.remove("out")},260)},FACT_MS);
+let FACTS,SHOWN,factAt=-1;const FACT_MS=7000,factH=f=>mk(esc(f)).replace(/(\d) (?=[a-z])/g,"$1\u00A0");
+/* the device remembers which facts it has shown: every visit goes on with the others, and all of them start again only when none is left. The first fact of each part is the oldest one, so on a new device it waits for the second round. */
+const factK=f=>{let h=5381;for(let i=0;i<f.length;i++)h=(h*33^f.charCodeAt(i))>>>0;return h.toString(36)};
+function nextFact(){const now=FACTS&&FACTS[factAt];if(!FACTS||++factAt>=FACTS.length){const all=ALL.flatMap(([l,p])=>p.facts.map((f,i)=>[l.id+"/"+p.id,f,i]));SHOWN=SHOWN||load(HKEY);if(!SHOWN._){SHOWN={_:1};all.forEach(x=>{if(!x[2])SHOWN[factK(x[1])]=1})}
+  let left=all.filter(x=>!SHOWN[factK(x[1])]);if(!left.length){SHOWN={_:1};left=all}FACTS=shuffle(left);factAt=0;if(now&&FACTS.length>1&&FACTS[0][1]===now[1])FACTS.push(FACTS.shift())}
+ const x=FACTS[factAt];SHOWN[factK(x[1])]=1;put(HKEY,SHOWN);return x}
+function mountFact(b){let tm=0,sw=0,hold=false;
+ /* a new element each time, so nothing of the last fact can stay on the glass */
+ const next=()=>{const [id,f]=nextFact(),t=document.createElement("span");t.innerHTML=factH(f);b.replaceChildren(t);b.dataset.b=id};
+ for(const [e,v] of [["pointerenter",1],["pointerleave",0],["focus",1],["blur",0]])b.addEventListener(e,x=>{if(x.pointerType!=="touch")hold=!!v});
+ next();tm=setInterval(()=>{if(hold||document.hidden)return;if(calm())return next();b.classList.add("out");sw=setTimeout(()=>{next();b.offsetWidth;b.classList.remove("out")},320)},FACT_MS);
  return {stop(){clearInterval(tm);clearTimeout(sw)}}}
 function home(){
  const d=examDays(),done=ALL.filter(isDone).length,left=ALL.length-done,nx=nextUp(),wk=weak().length,sv=savedQ().length,ex=S["exam-60"],kn=Object.values(CD).filter(x=>x>1).length;
@@ -161,7 +167,7 @@ function home(){
  <p class="note">${inlS("النص ==المظلل== نقطة مهمة، وصندوق High yield يجمع أهم نقاط الجزء. رقم السلايد مكتوب بجانب كل عنوان وكل سؤال، لتعود إلى المحاضرة نفسها. إذا اختلف رقم بين محاضرتين، فقد كُتب كلاهما. يُحفظ تقدمك على هذا الجهاز فقط.")}</p>
  <footer>${cnt(TOTAL,QN)} من محاضرات <span class="lt">Surgery</span>، جامعة العميد، المرحلة الثالثة</footer></main>`;
  livePaint();
- figs.push(mountFig(app.querySelector("[data-hero]"),"stitch",2),mountFact(app.querySelector(".fact")));
+ figs.push(mountFig(app.querySelector("[data-hero]"),"stitch",2),mountFact(app.querySelector(".fact")));renew();
  app.querySelector("[data-date]").addEventListener("change",e=>{S._exam=e.target.value;put(KEY,S);const y=scrollY;show();scrollTo({top:y,behavior:"instant"})});
 }
 const hasFig=p=>p.body.some(x=>x&&x.fig),hasTool=p=>p.body.some(x=>x&&x.tool);
@@ -542,5 +548,12 @@ addEventListener("keydown",e=>{
  if(Q.m&&(e.key==="ArrowLeft"||e.key==="ArrowRight"))return step(Q.i+(e.key==="ArrowLeft"?1:-1),e.key==="ArrowRight");
  const k=e.key.toLowerCase(),j=k.length===1?"abcdefghij".indexOf(k):-1,o=Q.items[Q.i][2];if(j>=0&&j<o.length)answer(o[j])});
 addEventListener("pagehide",()=>{if(Q&&!Q.done)keep()});
+/* a page left open since an older version loads the new one when it is opened again: from the home page only, and once for each version */
+const stamps=s=>(s.match(/\?v=[0-9a-f]+/g)||[]).join(""),HERE=stamps([...document.querySelectorAll("link[href*='?v='],script[src*='?v=']")].map(e=>e.getAttribute("href")||e.getAttribute("src")).join(" "));let newAt=Date.now(),newV="";
+const renew=()=>{if(!newV||route!=="")return;try{if(sessionStorage.getItem("surgStudy.new")===newV)return;sessionStorage.setItem("surgStudy.new",newV)}catch(e){return}location.reload()};
+const askNew=()=>{if(document.hidden||!HERE||Date.now()-newAt<6e4)return;newAt=Date.now();fetch(location.pathname,{cache:"no-cache"}).then(r=>r.ok?r.text():"").then(t=>{const v=stamps(t);if(v&&v!==HERE){newV=v;renew()}}).catch(()=>{})};
+document.addEventListener("visibilitychange",askNew);addEventListener("pageshow",e=>{if(e.persisted)askNew()});
+/* the bold letters are fetched at once: arriving late, they left some columns too narrow in Safari */
+if(document.fonts)for(const w of [500,600,700])document.fonts.load(w+' 16px "IBM Plex Sans Arabic"',"aع").catch(()=>{});
 route=parse(location.hash);show();liveOn();
 if("serviceWorker" in navigator&&location.protocol==="https:"&&location.hostname.endsWith("github.io"))navigator.serviceWorker.register("sw.js").catch(()=>{});

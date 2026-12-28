@@ -290,14 +290,16 @@ a.btn{text-decoration:none}a{color:var(--pri)}
 
 /* the fact capsule and the small circle that opens the list: frosted glass between the two round buttons, over the drawing */
 .top{gap:6px;align-items:flex-start}.top .ib{flex:none}
-.fact,.fl:before{color:#fff;background:linear-gradient(#ffffff38,#ffffff12),#0b2f27a8;border:1px solid #ffffff47;box-shadow:inset 0 1px 0 #ffffff4d,0 6px 18px #0000002e;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
-.fact{flex:1;min-width:0;min-height:44px;display:grid;place-items:center;padding:3px 11px;border-radius:24px;font-size:14px;line-height:1.28;font-weight:500;text-align:center}
+.fact:before,.fl:before{background:linear-gradient(#ffffff38,#ffffff12),#0b2f27a8;border:1px solid #ffffff47;box-shadow:inset 0 1px 0 #ffffff4d,0 6px 18px #0000002e;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
+.fact{position:relative;flex:1;min-width:0;min-height:44px;color:#fff;display:grid;place-items:center;padding:4px 12px;border-radius:24px;font-size:14px;line-height:1.28;font-weight:500;text-align:center}
 /* 34px to see, 44px to touch */
 .fl{flex:none;position:relative;width:44px;height:44px;margin-inline:-5px;display:grid;place-items:center;color:#fff}.fl:before{content:"";position:absolute;inset:5px;border-radius:50%}.fl .ic{position:relative;width:18px;height:18px}
-.fact span{text-wrap:balance;transition:opacity .25s}.fact.out span{opacity:0}.fact mark{background:none;padding:0;color:#ffe3a3;font-weight:700}
-@media(max-width:379px){.top{gap:4px}.fl{margin-inline:-4px}.fact{font-size:13px;padding-inline:8px}}
+/* the glass is a layer of its own behind the text: Safari kept the last fact painted on it when both were one layer */
+.fact:before{content:"";position:absolute;inset:0;border-radius:inherit}
+.fact span{position:relative;text-wrap:balance;will-change:opacity;transition:opacity .25s}.fact.out span{opacity:0}.fact mark{background:none;padding:0;color:#ffe3a3;font-weight:700}
+@media(max-width:379px){.top{gap:4px}.fl{margin-inline:-4px}.fact{font-size:13px;padding-inline:9px}}
 @media(min-width:700px){.top{gap:8px}.fact{order:-1;flex:0 1 450px;max-width:calc(50% - 150px)}.fl{order:-2}}
-@media(min-width:700px) and (max-width:799px){.fact{font-size:13px;padding-inline:8px}}
+@media(min-width:700px) and (max-width:799px){.fact{font-size:13px;padding-inline:9px}}
 @media(min-width:1000px){.fact{font-size:15px}}
 
 /* the list of facts */
